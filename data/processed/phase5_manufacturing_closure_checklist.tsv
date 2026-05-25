@@ -1,0 +1,7 @@
+closure_step	core_question	first_evidence_to_check	why_separate	evidence_refs	status
+design_to_manufacturing	论文结构能不能变成可重复的工艺流程？	工艺流程、样品批次、良率、返工率、关键设备和外协边界。	同一条技术路线，实验室结构和量产结构可能完全不同。	S175;S176	needs_primary_process_evidence
+alignment_sealing_cleanroom	液晶取向、cell gap、密封、雾度和污染能不能稳定控制？	对准层、密封材料、洁净等级、湿热/热循环、雾度和样品间一致性。	很多路线死在可重复性，不死在第一次成像。	S175;S187	needs_reliability_data
+metrology_and_quality_gate	每片器件出厂前怎样判定合格？	MTF、wavefront、haze、响应时间、光焦度、电压、FOV 和抽检/全检规则。	没有检测口径，就无法区分“样机可用”和“批量可交付”。	S175;S161	needs_measurement_sop
+driver_calibration_integration	光学件、驱动 IC、软件标定、温漂补偿和功耗能不能一起闭合？	驱动电压/频率、通道数、校准时间、温度漂移、EMI、功耗和客户接口。	液晶透镜不是孤立镜片，进入产品后会变成系统工程。	S175;S178;S189	needs_system_test
+fto_supply_customer_acceptance	能不能合法、稳定、按客户指标交付？	专利 claim chart、关键材料供应、测试协议、客户验收标准和付费样品记录。	有专利和有产品不是一回事；有样机和有客户验收也不是一回事。	S187;S199;S200	needs_customer_and_fto_evidence
+after_sales_failure_responsibility	坏了以后谁判断原因、谁返修、谁承担成本？	失效模式、保修条款、退货率、维修流程、渠道培训和服务成本。	眼镜、AR/VR 和工业客户都会把可靠性问题转化成服务责任。	S171;S178;S185	needs_service_records

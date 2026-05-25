@@ -1,0 +1,14 @@
+dimension	option	title	contents	core_question	main_bottleneck	evidence_refs	status
+spatial_distribution	refractive_grin	连续折射/GRIN	连续折射率或相位梯度形成近似透镜波前，通常依赖非均匀电场、同心环电极、孔电极、电阻网络或微透镜阵列。	能否在目标孔径、光焦度和响应时间下保持可用像质？	孔径增大后光程差和响应时间矛盾放大，边缘场、偏振依赖和像差会进入系统。	S002;S003;S019;S026;S161	supported_but_metric_extraction_needed
+spatial_distribution	fresnel_diffractive_segmented_phase	菲涅耳/衍射/分段相位	Fresnel phase reset、衍射级次或取向图案把连续相位折叠成级次或区域，以较薄液晶层、轻薄堆叠或更快响应服务系统。	相位折叠带来的薄、快和轻，是否抵得过雾度、色差、鬼像、效率、偏振依赖、多区驱动和校准成本？	它不是新材料方向，也不是独立控制方式；它把厚度和响应问题转移成衍射/级次效率、雾度、色差、鬼像、制造公差和校准问题。	S005;S161;S163;S164;S197;S200	supported_research_metric_extraction_needed
+spatial_distribution	lc_embedded_metasurface	LC-嵌入式超表面	液晶作为可调谐介质改变介质超表面单元的相位响应，目标是超薄和平面集成。	能否从小口径离散切换走向有效率、可制造、连续或多焦的产品级器件？	口径、效率、制造放大、连续变焦和系统可靠性仍未证明。	S028	research_option_only
+control	electrode_voltage_drive	电极/电压驱动	以透明电极、电压、频率和驱动波形改变液晶分子方向，是当前主流控制端。	驱动复杂度、功耗、热、校准和温漂能否进入产品系统？	大孔径和多区相位需要复杂电极/驱动，产品端还要处理 IC、功耗和可靠性。	S002;S028	mainstream_control_path
+control	multi_zone_fresnel_drive	多区/Fresnel 驱动	用分区电压、多路驱动和标定去逼近目标相位，常和 Fresnel 或分段相位空间分布绑定。	通道数、相位误差、串扰、批量校准和边缘视场能否收敛？	能做样机不等于能做系统；相位误差和校准复杂度会吞掉薄型优势。	S161;S197;S200	control_path_needs_metric_extraction
+control	pb_alignment_geometric_phase	PB/取向写入	PB/几何相位通过液晶取向图案和偏振态写入相位，属于控制/取向写入维度，通常与菲涅耳/衍射/分段相位空间形态配对。	偏振转换效率、取向精度、宽谱效率、多层堆叠和可切换性是否足够？	PB 解释轻薄，不自动解决色差、效率、偏振依赖和量产取向精度。	S005;S163;S164	supported_research_not_standalone_route
+control	optical_write_control	光控/光写入	通过光敏染料、胆甾相或光致异构材料改变液晶取向或相位，公开文献中数量较少。	光照控制是否比电控更容易集成，还是只适合实验或特殊显示结构？	响应、稳定性、可重复性、曝光条件和系统集成证据不足。	S096;S150	candidate_not_core
+control	hybrid_calibration_feedback	混合校准闭环	预写取向、电控切换、软件校准、温漂补偿、检测设备和客户验收构成产品级控制闭环。	制造、检测、返修、客户验收和售后责任能否闭合？	论文常省略这一层，但它可能决定公司能不能交付。	S175;S176;S187	productization_filter
+material	nematic_high_birefringence	向列相/高双折射	普通向列相和高双折射材料为透镜提供相位延迟、光焦度和相对成熟的供应基础。	相位延迟、温度窗口、粘滞、电压、吸收、雾度和供应稳定性是否同时可接受？	相位够了，响应和电压可能不够；材料指标不能脱离结构判断。	S002	material_baseline
+material	dual_frequency_fast_response	双频/快响应	双频液晶、低粘滞体系和快响应材料试图降低响应时间。	更快响应是否会用更高电压、更窄温度窗口、更难工艺或更小孔径换来？	速度提升常伴随粘滞、电压、稳定性、连续光焦度或大面积一致性问题。	S002	material_route_not_product_proof
+material	blue_phase_polymer_stabilized	蓝相/聚合物稳定	蓝相、聚合物稳定或 LC-聚合物复合结构试图获得更快响应、更稳取向或更薄形态。	驱动电压、滞后、温度稳定、连续可调性和制程窗口是否可产品化？	论文速度快，不等于产品可低压、大口径、低雾度、长寿命。	S002	research_option_metric_extraction_needed
+material	flexible_lightweight_substrate	柔性/轻量基底	TAC、生物塑料或其他柔性薄膜基底把 LC 光学推向轻薄、弯曲和头戴形态。	柔性是否只解决外形，还是同时满足像质、密封、寿命和批量一致性？	公司关联证据多，独立测试和可靠性数据不足。	S029;S030	company_route_needs_independent_validation
+material	packaging_reliability_materials	封装/可靠性材料	对准层、封装、密封、胶材、洁净制程、雾度和衍射效率检测决定材料体系能否进入制造。	材料和工艺能否从单片样机变成批量可测、可返修、可担责的产品？	制造良率、长期稳定、客户验收和售后责任数据不足。	S175;S176;S187	productization_filter

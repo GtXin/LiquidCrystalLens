@@ -1,0 +1,1364 @@
+<!doctype html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>液晶镜片调查</title>
+        <style>*, *::before, *::after { box-sizing: border-box; } body { margin: 0; color: #1f1f1f; background: #fff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; line-height: 1.72; } a, code { overflow-wrap: anywhere; } header, main, footer { max-width: 940px; margin: 0 auto; padding: 32px 20px; } header { border-bottom: 2px solid #222; } h1, h2, h3, h4 { line-height: 1.28; font-weight: 700; } h1 { margin: 0 0 12px; font-size: 2rem; } h2 { margin-top: 44px; padding-top: 20px; border-top: 1px solid #d8d8d8; font-size: 1.45rem; } h3 { margin-top: 24px; font-size: 1.08rem; } h4 { margin: 18px 0 8px; font-size: 0.98rem; } p { margin: 8px 0 12px; } ul { margin: 8px 0 18px; padding-left: 1.4rem; } code { padding: 1px 4px; background: #f1f1f1; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; } pre { overflow-x: auto; padding: 12px 14px; border: 1px solid #d7d7d7; background: #f7f7f7; } pre code { padding: 0; background: transparent; } table { width: 100%; margin: 16px 0 24px; border-collapse: collapse; font-size: 0.95rem; } caption { caption-side: top; padding: 0 0 8px; color: #333; font-weight: 700; text-align: left; line-height: 1.45; } th, td { padding: 9px 10px; border: 1px solid #d7d7d7; vertical-align: top; text-align: left; } th { background: #f3f3f3; } .dimension-matrix { font-size: 0.88rem; } .dimension-matrix th:first-child, .dimension-matrix td:first-child { width: 92px; min-width: 92px; font-weight: 700; } .company-table { width: 100%; table-layout: fixed; font-size: 0.9rem; } .company-table col.company-mini { width: 40%; } .company-table col.company-story { width: 60%; } .company-table tbody td[data-label="公司/地区"] { background: #fafafa; color: #111; font-size: 0.96rem; font-weight: 800; } .company-mini-title { display: block; color: #111; font-size: 1.02rem; font-weight: 800; line-height: 1.35; } .company-mini-meta { display: block; margin-top: 6px; color: #555; font-size: 0.84rem; font-weight: 600; line-height: 1.45; } .company-story p { margin: 0 0 8px; padding-left: 5.4em; text-indent: -5.4em; } .company-story p:last-child { margin-bottom: 0; } .company-story p strong { display: inline-block; width: 5.4em; text-indent: 0; white-space: nowrap; } .note { color: #555; font-size: 0.95rem; } figure { margin: 22px 0 28px; padding: 0; } figure img { display: block; width: 100%; height: auto; border: 1px solid #d7d7d7; background: #fff; } figcaption { margin-top: 8px; color: #555; font-size: 0.9rem; line-height: 1.55; } .cite { color: #174f7a; text-decoration: none; border-bottom: 1px solid #98b8cc; } .evidence-callout { margin: 18px 0; padding: 12px 14px; border-left: 4px solid #2f6f9f; background: #f6f8f9; } .decision-highlight { margin: 18px 0 20px; padding: 14px 16px; border: 1px solid #b78f36; border-left: 5px solid #b78f36; background: #fff9ea; overflow-wrap: anywhere; } .decision-highlight strong { display: block; margin-bottom: 4px; } details.dimension-hidden-toggle, details.route-hidden-toggle { margin: 12px 0 18px; padding: 10px 12px; border: 1px solid #d7d7d7; background: #fafafa; } details.dimension-hidden-toggle summary, details.route-hidden-toggle summary { cursor: pointer; font-weight: 700; } .section-bridge { max-width: 940px; margin: 0 auto; padding: 12px 20px 0; color: #444; font-size: 0.95rem; } .toc { max-width: 940px; margin: 0 auto; padding: 18px 20px 6px; border-bottom: 1px solid #d8d8d8; } .toc h2 { margin: 0 0 8px; padding: 0; border: 0; font-size: 1rem; } .toc ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 4px 18px; margin: 0; padding-left: 1.2rem; font-size: 0.92rem; } .toc a, .reference-list a { color: #174f7a; } .reference-list { padding-left: 1.5rem; } .reference-list li { margin-bottom: 16px; } .reference-list p { margin: 3px 0; } .ana-reference { overflow-wrap: anywhere; word-break: break-word; } @media (max-width: 860px) { html, body {  width: 100%;  overflow-x: hidden; }  header, main, footer, .toc {  width: 100%;  max-width: 100%; }  .section-bridge {  width: 100%;  max-width: 100%; }  p, li, td, th {  overflow-wrap: anywhere;  word-break: break-word; }  table:not(.responsive-rows) {  display: block;  width: 100%;  max-width: 100%;  overflow-x: auto;  table-layout: fixed; }  table:not(.responsive-rows) th, table:not(.responsive-rows) td {  min-width: 0;  overflow-wrap: anywhere; }  table.responsive-rows, table.responsive-rows caption, table.responsive-rows thead, table.responsive-rows tbody, table.responsive-rows tr, table.responsive-rows td {  display: block;  width: 100%; }  table.responsive-rows caption {  white-space: normal; }  table.responsive-rows thead {  position: absolute;  width: 1px;  height: 1px;  overflow: hidden;  clip: rect(0 0 0 0); }  table.responsive-rows tr {  margin: 0 0 14px;  border: 1px solid #d7d7d7; }  table.responsive-rows td {  border: 0;  border-top: 1px solid #e4e4e4; }  table.responsive-rows td:first-child {  border-top: 0;  background: #f3f3f3;  font-weight: 700; }  table.responsive-rows.company-table {  width: 100%;  margin-left: 0;  transform: none;  table-layout: auto; }  table.responsive-rows.company-table tr {  display: flex;  flex-direction: column; }  table.responsive-rows.company-table td[data-label="公司/地区"] {  order: -2;  border-top: 0;  background: #f3f3f3;  font-size: 1.02rem;  font-weight: 800; }  table.responsive-rows.company-table td[data-label="公司/地区"]::before {  display: none; }  table.responsive-rows.company-table td[data-label="调查内容"] {  order: -1; }  .company-story p {  padding-left: 0;  text-indent: 0; }  .company-story p strong {  display: inline;  width: auto;  white-space: normal; }  .dimension-matrix th:first-child, .dimension-matrix td:first-child {  width: 100%;  min-width: 0; }  table.responsive-rows td::before {  content: attr(data-label);  display: block;  margin-bottom: 2px;  color: #666;  font-size: 0.78rem;  font-weight: 700;  line-height: 1.35; }  table.responsive-rows td:first-child::before {  display: none; } } @media print { body {  font-size: 11pt; }  .toc {  break-after: page; }  figure, table {  break-inside: avoid; } }</style>
+    </head>
+    <body>
+        <header>
+            <h1>液晶镜片调查</h1>
+            <p>魏欣 博士，Eyegorithm LLC.</p>
+        </header>
+        <nav class="toc" aria-label="报告目录">
+            <h2>目录</h2>
+            <ol>
+                <li>
+                    <a href="#technology-options">一、液晶透镜的技术沿革</a>
+                </li>
+                <li>
+                    <a href="#manufacturing-process">二、液晶镜片的制造流程综述</a>
+                </li>
+                <li>
+                    <a href="#institutes-grants">三、液晶镜片的研究</a>
+                </li>
+                <li>
+                    <a href="#company-survey">四、液晶镜片的产品化</a>
+                </li>
+                <li>
+                    <a href="#rd-organization-history">五、技术从学校到公司怎样走</a>
+                </li>
+                <li>
+                    <a href="#china-path">六、在中国做，先查哪几件事</a>
+                </li>
+                <li>
+                    <a href="#ideal-company">最后判断：什么样的公司能做成</a>
+                </li>
+                <li>
+                    <a href="#references">参考文献</a>
+                </li>
+            </ol>
+        </nav>
+        <p class="section-bridge">本版按“技术路线 → 制造闭环 → 研究机构 → 公司产品化 → 组织路径 → 中国落地 → 理想公司”推进。每一章只回答一个主问题，上一章的判断成为下一章的筛选口径。</p>
+        <main>
+            <section id="technology-options" class="">
+                <h2 class="">一、液晶透镜的技术沿革</h2>
+                <p class="">液晶是一种会&ldquo;认方向&rdquo;的透明材料。普通玻璃从各个方向看折射率差不多，液晶不同：它的分子排列有方向，偏振光穿过时会看到不同的折射率，这叫各向异性。给液晶层上下电极加电压，分子方向会转，光看到的等效折射率也跟着变；折射率一变，光走过这一层后的相位就变。如果只让整片液晶一起变，它只是一个可调延迟片；如果让中心和边缘的相位变化不一样，出射光就会像通过透镜一样会聚或发散，这就是光焦度。液晶透镜的核心不是把玻璃磨成弧面，而是用电压在薄材料里写出一个可变的折射率和相位分布。</p>
+                <figure>
+                    <img src="assets/media/figures/mdpi_fast_response_lc_microlens_fig1.png" alt="液晶透镜工作原理图：显示液晶分子方向、偏振相关折射率、均匀液晶盒、加电取向、有效折射率和正负液晶透镜。">
+                    <figcaption>图一 液晶透镜工作原理。图据《Fast-Response Liquid Crystal Microlens》Figure 1，显示各向异性折射率、加电取向、有效折射率，以及正负液晶透镜怎样由折射率和相位分布形成。<a class="cite" href="#ref-2" title="见本页参考文献第2条">[2]</a>
+                    </figcaption>
+                </figure>
+                <p>液晶镜片技术路径纷繁，可根据以下三维度来梳理。第一个维度是空间分布，也就是液晶层把折射率或相位写成什么形状，折射，衍射，超表面。第二个维度是控制端，电控或光控；第三个维度是材料，经典材料和各类创新材料。<b>液晶镜片消费品级，技术路线三维度中：面型为折射最佳，衍射其次。控制为电，材料为强鲁棒性高折射率变化材料。</b><b>面型选择尤为重要，衍射面型或超表面技术路线选择需谨慎，可关注诺瞳或欧普旗下相关光写镜片项目的可行性。</b></p>
+                <figure>
+                    <img src="assets/media/figures/nature_metalens_refractive_diffractive_fig1.png" alt="三类透镜截面示意：传统折射透镜、径向分区的衍射或菲涅耳透镜、带纳米天线的 metalens 或超表面透镜。">
+                    <figcaption>图二 折射、菲涅耳/衍射、超表面三类空间写相位方式。图据 Nature Communications 2020 文章《The advantages of metalenses over diffractive lenses》Figure 1：a 为传统折射透镜，b 为分区衍射/菲涅耳透镜，c 为 metalens/超表面透镜。<a class="cite" href="#ref-201" title="见本页参考文献第201条">[201]</a>
+                    </figcaption>
+                </figure>
+                <h3>技术维度拆解 （可略读）</h3>
+                <details class="dimension-hidden-toggle">
+                    <summary>展开三个维度拆解表</summary>
+                    <h4>空间维度：相位在空间里怎样写出来</h4>
+                    <table class="responsive-rows dimension-matrix">
+                        <caption>表一 空间维度：相位在空间里怎样写出来</caption>
+                        <thead>
+                            <tr>
+                                <th>判断项</th>
+                                <th>连续折射/GRIN</th>
+                                <th>菲涅耳/衍射/分段相位</th>
+                                <th>LC-嵌入式超表面</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-label="判断项">技术本质</td>
+                                <td data-label="连续折射/GRIN">用连续折射率梯度或连续相位梯度形成透镜波前，常见于孔电极、环形电极、电阻网络和微透镜阵列。<a class="cite" href="#ref-2" title="见本页参考文献第2条">[2]</a><a class="cite" href="#ref-3" title="见本页参考文献第3条">[3]</a></td>
+                                <td data-label="菲涅耳/衍射/分段相位">把透镜相位做 phase reset、分区级次或取向图案，降低厚度和响应压力；它是空间相位折叠，不是材料方向。</td>
+                                <td data-label="LC-嵌入式超表面">超表面单元承担相位函数，液晶作为可调介质改变局部光学响应。<a class="cite" href="#ref-28" title="见本页参考文献第28条">[28]</a></td>
+                            </tr>
+                            <tr>
+                                <td data-label="判断项">核心问题</td>
+                                <td data-label="连续折射/GRIN">目标孔径、光焦度、响应时间和像质能不能同时成立？</td>
+                                <td data-label="菲涅耳/衍射/分段相位">相位折叠带来的薄、快和轻，能不能抵得过雾度、色差、鬼像、效率、偏振依赖和多区校准？</td>
+                                <td data-label="LC-嵌入式超表面">小口径前沿样机能不能走向有效率、可制造、可连续变焦的产品级器件？</td>
+                            </tr>
+                            <tr>
+                                <td data-label="判断项">先查证据</td>
+                                <td data-label="连续折射/GRIN">孔径、光焦度、响应时间、电压、边缘场、偏振依赖和像质。<a class="cite" href="#ref-19" title="见本页参考文献第19条">[19]</a><a class="cite" href="#ref-26" title="见本页参考文献第26条">[26]</a></td>
+                                <td data-label="菲涅耳/衍射/分段相位">厘米级样机、MTF、雾度、相位边界、多区驱动、大视场、宽光谱效率、色差、ghost image、偏振转换效率和系统架构。<a class="cite" href="#ref-5" title="见本页参考文献第5条">[5]</a><a class="cite" href="#ref-161" title="见本页参考文献第161条">[161]</a><a class="cite" href="#ref-163" title="见本页参考文献第163条">[163]</a><a class="cite" href="#ref-164" title="见本页参考文献第164条">[164]</a><a class="cite" href="#ref-197" title="见本页参考文献第197条">[197]</a><a class="cite" href="#ref-200" title="见本页参考文献第200条">[200]</a></td>
+                                <td data-label="LC-嵌入式超表面">实验口径、效率、焦距状态、连续或离散切换、驱动电压、制造方法和后续引用。</td>
+                            </tr>
+                            <tr>
+                                <td data-label="判断项">主要风险</td>
+                                <td data-label="连续折射/GRIN">口径一放大，光程差、响应时间、像差和边缘场会一起变坏。</td>
+                                <td data-label="菲涅耳/衍射/分段相位">薄和快换来衍射/级次效率、雾度、色差、鬼像、相位断点、校准和制造公差。</td>
+                                <td data-label="LC-嵌入式超表面">现在更像前沿入口，口径、效率和制造放大还不足以判断。</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <h4>控制维度：相位由谁写入、谁来切换</h4>
+                    <table class="responsive-rows dimension-matrix">
+                        <caption>表二 控制维度：相位由谁写入、谁来切换</caption>
+                        <thead>
+                            <tr>
+                                <th>判断项</th>
+                                <th>电极/电压驱动</th>
+                                <th>多区/Fresnel 驱动</th>
+                                <th>PB/取向写入</th>
+                                <th>光控/光写入</th>
+                                <th>混合校准闭环</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-label="判断项">技术本质</td>
+                                <td data-label="电极/电压驱动">用透明电极、电压和频率改变分子方向，是目前最接近产品系统的控制端。</td>
+                                <td data-label="多区/Fresnel 驱动">用分区电压、多路驱动和标定去逼近目标相位，常和菲涅耳空间分布绑定。</td>
+                                <td data-label="PB/取向写入">通过液晶取向图案和偏振态写入几何相位；它是控制/取向写入问题，不是单独材料路线。</td>
+                                <td data-label="光控/光写入">用光敏染料、偶氮材料、胆甾相或光致异构改变取向或相位。<a class="cite" href="#ref-96" title="见本页参考文献第96条">[96]</a><a class="cite" href="#ref-150" title="见本页参考文献第150条">[150]</a></td>
+                                <td data-label="混合校准闭环">预写取向、电控切换、软件校准、温漂补偿和检测流程绑在一起，产品上很难省掉。</td>
+                            </tr>
+                            <tr>
+                                <td data-label="判断项">核心问题</td>
+                                <td data-label="电极/电压驱动">驱动复杂度、功耗、热、校准和温漂能不能进入产品系统？</td>
+                                <td data-label="多区/Fresnel 驱动">通道数、串扰、相位误差和批量标定能不能收敛？</td>
+                                <td data-label="PB/取向写入">取向精度、偏振转换效率、宽谱效率和可切换性是否够用？</td>
+                                <td data-label="光控/光写入">光照控制是系统优势，还是只能停在实验和特殊显示结构？</td>
+                                <td data-label="混合校准闭环">制造、检测、返修、客户验收和售后责任能不能闭合？</td>
+                            </tr>
+                            <tr>
+                                <td data-label="判断项">先查证据</td>
+                                <td data-label="电极/电压驱动">电压、功耗、响应、热、驱动 IC、透明电极电阻和长期稳定。</td>
+                                <td data-label="多区/Fresnel 驱动">通道数、相位误差、批量校准、串扰、边缘视场和控制延迟。</td>
+                                <td data-label="PB/取向写入">偏振转换效率、取向精度、宽谱效率、多层堆叠和是否可电控切换。<a class="cite" href="#ref-5" title="见本页参考文献第5条">[5]</a><a class="cite" href="#ref-164" title="见本页参考文献第164条">[164]</a></td>
+                                <td data-label="光控/光写入">曝光条件、重复性、可逆性、热/光稳定性和系统集成。</td>
+                                <td data-label="混合校准闭环">检测设备、标定时间、良率、返修、客户验收和售后责任。<a class="cite" href="#ref-175" title="见本页参考文献第175条">[175]</a><a class="cite" href="#ref-176" title="见本页参考文献第176条">[176]</a></td>
+                            </tr>
+                            <tr>
+                                <td data-label="判断项">主要风险</td>
+                                <td data-label="电极/电压驱动">路线成熟，但大孔径、多区和低功耗很容易互相冲突。</td>
+                                <td data-label="多区/Fresnel 驱动">能做样机不等于能做系统；相位误差和校准复杂度会吞掉薄型优势。</td>
+                                <td data-label="PB/取向写入">它解释轻薄，但不自动解释色差、效率、偏振依赖和量产取向精度。</td>
+                                <td data-label="光控/光写入">研究价值有，产品控制证据弱，暂不作为产业化中心路线。</td>
+                                <td data-label="混合校准闭环">这部分常被论文省略，却可能决定公司能不能交付。</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <h4>材料维度：材料到底替哪一个指标让路</h4>
+                    <table class="responsive-rows dimension-matrix">
+                        <caption>表三 材料维度：材料到底替哪一个指标让路</caption>
+                        <thead>
+                            <tr>
+                                <th>判断项</th>
+                                <th>向列相/高双折射</th>
+                                <th>双频/快响应</th>
+                                <th>蓝相/聚合物稳定</th>
+                                <th>柔性/轻量基底</th>
+                                <th>封装/可靠性材料</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-label="判断项">技术本质</td>
+                                <td data-label="向列相/高双折射">用更大的双折射或更合适的向列相体系提供相位延迟和光焦度。</td>
+                                <td data-label="双频/快响应">通过双频、低粘滞或高双折射设计缩短响应时间。</td>
+                                <td data-label="蓝相/聚合物稳定">用蓝相、聚合物稳定或 LC-聚合物复合结构争取更快响应或更稳形态。</td>
+                                <td data-label="柔性/轻量基底">TAC、生物塑料或柔性薄膜把液晶光学推向头戴和可贴合形态。<a class="cite" href="#ref-29" title="见本页参考文献第29条">[29]</a><a class="cite" href="#ref-30" title="见本页参考文献第30条">[30]</a></td>
+                                <td data-label="封装/可靠性材料">对准层、密封、胶材、洁净制程和检测窗口决定器件能不能批量稳定。</td>
+                            </tr>
+                            <tr>
+                                <td data-label="判断项">核心问题</td>
+                                <td data-label="向列相/高双折射">材料能不能在相位延迟、响应、电压、温度窗口和雾度之间取到可用平衡？</td>
+                                <td data-label="双频/快响应">更快响应是不是用更高电压、更窄温区、更难工艺或更小孔径换来的？</td>
+                                <td data-label="蓝相/聚合物稳定">快响应和稳定形态能不能同时满足低压、大口径、低雾度和长寿命？</td>
+                                <td data-label="柔性/轻量基底">柔性是否只解决形态，还是同时满足像质、密封、寿命和批量一致性？</td>
+                                <td data-label="封装/可靠性材料">材料和工艺能不能从单片样机变成批量可测、可返修、可担责的产品？</td>
+                            </tr>
+                            <tr>
+                                <td data-label="判断项">先查证据</td>
+                                <td data-label="向列相/高双折射">相位延迟、温度窗口、粘滞、电压、吸收、雾度和供应稳定性。</td>
+                                <td data-label="双频/快响应">响应时间是否在目标孔径和光焦度下成立，而不是只在小样片成立。<a class="cite" href="#ref-2" title="见本页参考文献第2条">[2]</a></td>
+                                <td data-label="蓝相/聚合物稳定">驱动电压、滞后、温度稳定、连续可调性和制程窗口。</td>
+                                <td data-label="柔性/轻量基底">弯折后对准、密封、雾度、寿命、客户样机和独立测试。</td>
+                                <td data-label="封装/可靠性材料">良率、湿热、热循环、跌落/振动、批间一致性和售后失效模式。</td>
+                            </tr>
+                            <tr>
+                                <td data-label="判断项">主要风险</td>
+                                <td data-label="向列相/高双折射">相位够了，响应和电压可能不够；材料指标不能脱离结构判断。</td>
+                                <td data-label="双频/快响应">快可能用高电压、窄温区、工艺难度或更小孔径换来。</td>
+                                <td data-label="蓝相/聚合物稳定">论文速度快，不等于产品可低压、大口径、低雾度、长寿命。</td>
+                                <td data-label="柔性/轻量基底">柔性先解决形态，不自动解决像质和可靠性。</td>
+                                <td data-label="封装/可靠性材料">这不是附属问题；PixelOptics 类失败常死在对准、封装、检测和服务责任，不死在原理。<a class="cite" href="#ref-187" title="见本页参考文献第187条">[187]</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </details>
+                <h3>可查典型路线清单 （可略读）</h3>
+                <details class="route-hidden-toggle">
+                    <summary>展开可查典型路线清单</summary>
+                    <p>路线清单应先按&ldquo;相位怎样在空间里写出来&rdquo;来排，再把控制方式和材料取舍放进同一行里判断。这样不会把 Fresnel/衍射、PB、超表面、快响应、柔性这些不同层级的词混成一堆。下面只列真正需要继续追证据的路线；快响应材料不单独冒充路线，而作为每条路线的材料约束。制造问题不放在路线表里，第二章单独说。</p>
+                    <table class="responsive-rows">
+                        <caption>表四 路线清单：六条路线的三维组合</caption>
+                        <thead>
+                            <tr>
+                                <th>路线</th>
+                                <th>维度组合</th>
+                                <th>优先入口</th>
+                                <th>先查证据</th>
+                                <th>不能误判</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-label="路线">折射/GRIN 电控</td>
+                                <td data-label="维度组合">空间维度是连续折射率或相位梯度；控制维度是电极、电压、同心环或电阻网络；材料维度多从向列相、高双折射或双频体系里取舍。</td>
+                                <td data-label="优先入口">小口径可调焦、传感器/相机模块、自适应光学、眼镜概念验证。</td>
+                                <td data-label="先查证据">孔径、光焦度、响应时间、电压、边缘场、偏振依赖和像质数据。<a class="cite" href="#ref-2" title="见本页参考文献第2条">[2]</a><a class="cite" href="#ref-3" title="见本页参考文献第3条">[3]</a><a class="cite" href="#ref-19" title="见本页参考文献第19条">[19]</a><a class="cite" href="#ref-26" title="见本页参考文献第26条">[26]</a></td>
+                                <td data-label="不能误判">它最容易解释原理，但不自动适合大口径。口径一放大，光程差、响应和像质一起恶化。</td>
+                            </tr>
+                            <tr>
+                                <td data-label="路线">菲涅耳/衍射分段相位电控</td>
+                                <td data-label="维度组合">空间维度是 phase reset、Fresnel 分段或衍射级次；控制维度多为多区电压；材料和结构为薄液晶层、大孔径和响应速度服务。</td>
+                                <td data-label="优先入口">AR/VR 变焦、HMD、厘米级可调光焦度样机、智能眼镜专利路线。</td>
+                                <td data-label="先查证据">5 cm 样机、1 cm Fresnel LC lens、中国智能眼镜专利、MTF/雾度/边缘视场和多路驱动数据。<a class="cite" href="#ref-161" title="见本页参考文献第161条">[161]</a><a class="cite" href="#ref-197" title="见本页参考文献第197条">[197]</a><a class="cite" href="#ref-200" title="见本页参考文献第200条">[200]</a></td>
+                                <td data-label="不能误判">菲涅耳/衍射是折中，不是魔法。它换来薄和快，也换来级次效率、雾度、相位边界和校准复杂度。</td>
+                            </tr>
+                            <tr>
+                                <td data-label="路线">PB/几何相位取向写入</td>
+                                <td data-label="维度组合">空间维度仍属菲涅耳/衍射/分段相位；控制维度是 PB/取向写入、偏振选择和可能的电控切换；材料维度服务于薄型、多层堆叠和效率。</td>
+                                <td data-label="优先入口">AR/VR 近眼显示、偏振选择光学、消色差衍射 LC optics、轻薄光学堆叠。</td>
+                                <td data-label="先查证据">宽光谱效率、色差、ghost image、偏振转换效率、FOV、层数和系统架构。<a class="cite" href="#ref-5" title="见本页参考文献第5条">[5]</a><a class="cite" href="#ref-163" title="见本页参考文献第163条">[163]</a><a class="cite" href="#ref-164" title="见本页参考文献第164条">[164]</a></td>
+                                <td data-label="不能误判">薄不是全部。单色光、单片器件或漂亮相位图不能证明宽光谱显示系统可用。</td>
+                            </tr>
+                            <tr>
+                                <td data-label="路线">LC-嵌入式超表面</td>
+                                <td data-label="维度组合">空间维度由超表面单元承担，液晶作为可调介质；控制维度主要是电控；材料维度服务于低电压、超薄和平面集成。</td>
+                                <td data-label="优先入口">平面可调光学、薄型 varifocal 元件、未来近眼或芯片级光学集成。</td>
+                                <td data-label="先查证据">实验口径、效率、焦距状态、连续/离散切换、驱动电压、制造方法和后续引用。<a class="cite" href="#ref-28" title="见本页参考文献第28条">[28]</a></td>
+                                <td data-label="不能误判">这是前沿入口，不是现成产业路线。低电压或超薄样机不能替代口径、效率和制造放大证据。</td>
+                            </tr>
+                            <tr>
+                                <td data-label="路线">光控/光写入液晶</td>
+                                <td data-label="维度组合">空间维度常借 Fresnel、胆甾相或取向结构；控制维度由光敏染料、偶氮材料或光致异构主导；材料本身就是控制器。</td>
+                                <td data-label="优先入口">实验性可调透镜、特殊显示、可重写或可擦写光学元件。</td>
+                                <td data-label="先查证据">曝光条件、重复性、响应、热/光稳定性、可逆性和系统集成。<a class="cite" href="#ref-96" title="见本页参考文献第96条">[96]</a><a class="cite" href="#ref-150" title="见本页参考文献第150条">[150]</a></td>
+                                <td data-label="不能误判">光能控制液晶不等于能做产品控制。它暂列支线，不作为产业化中心路线。</td>
+                            </tr>
+                            <tr>
+                                <td data-label="路线">柔性/轻量液晶光学</td>
+                                <td data-label="维度组合">空间维度常接近 Fresnel 或薄膜相位器件；控制维度多为电控；材料维度以 TAC、生物塑料或柔性 LC 光学平台为核心。</td>
+                                <td data-label="优先入口">AR/VR 头戴、人因敏感的眼镜形态、可弯曲或可贴合 LC optics。</td>
+                                <td data-label="先查证据">独立测试、弯折后对准、密封、雾度、温湿度寿命、批量一致性和客户样机。<a class="cite" href="#ref-29" title="见本页参考文献第29条">[29]</a><a class="cite" href="#ref-30" title="见本页参考文献第30条">[30]</a></td>
+                                <td data-label="不能误判">柔性是材料/载体路线，不是新的成像原理。它首先解决形态，不能自动解决像质和可靠性。</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </details>
+                <h3>关键指标</h3>
+                <p class="note">液晶镜片关键指标依次为孔径、光焦度、响应时间、像质和色差。<b>最主要考虑因素为可调度数和光学区孔径大小的制约：可调度数大，则孔径小，反之亦然。菲涅耳面型是折射面型的折中，但会影响周边视野，没有两全其美之法。</b></p>
+                <table class="responsive-rows">
+                    <caption>表五 关键指标</caption>
+                    <thead>
+                        <tr>
+                            <th>指标</th>
+                            <th>现在看到的事实</th>
+                            <th>为什么重要</th>
+                            <th>待核实事项</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="指标">孔径</td>
+                            <td data-label="现在看到的事实" class="">5 cm 口径 LC lens 已有 Kent State/Reality Labs 会议论文样机。<a class="cite" href="#ref-161" title="见本页参考文献第161条">[161]</a></td>
+                            <td data-label="为什么重要">AR/VR 和眼镜不是微透镜问题，必须看厘米级通光口径。</td>
+                            <td data-label="待核实事项">可靠性、量产一致性、边缘视场像质。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="指标">光焦度</td>
+                            <td data-label="现在看到的事实">5 cm 样机展示 0 D 到 1.6 D 连续可调；双层电极摘要给出 15-40 V 下 1.41 cm 到 0.29 cm 焦距变化。<a class="cite" href="#ref-19" title="见本页参考文献第19条">[19]</a><a class="cite" href="#ref-161" title="见本页参考文献第161条">[161]</a></td>
+                            <td data-label="为什么重要">光焦度必须和孔径、响应、像质一起看，不能孤立比较。</td>
+                            <td data-label="待核实事项">不同论文单位和测量条件不统一。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="指标">响应时间</td>
+                            <td data-label="现在看到的事实">传统 NLC 透镜常在 100 ms 或秒级；5 cm 分段样机称可控制在 500 ms 内。<a class="cite" href="#ref-2" title="见本页参考文献第2条">[2]</a><a class="cite" href="#ref-161" title="见本页参考文献第161条">[161]</a></td>
+                            <td data-label="为什么重要">VAC 方案需要和眼动追踪、显示刷新一起闭环。</td>
+                            <td data-label="待核实事项">需要统一 rise/decay 定义和光焦度切换条件。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="指标">像质/雾度</td>
+                            <td data-label="现在看到的事实">相位重置可提升大孔径响应，但边界散射会造成 haze、MTF 下降和边缘视场退化。<a class="cite" href="#ref-161" title="见本页参考文献第161条">[161]</a></td>
+                            <td data-label="为什么重要">能调焦不等于能进入显示系统。</td>
+                            <td data-label="待核实事项">需要可比较 MTF、haze、ghost image 数据。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="指标">色差/鬼像</td>
+                            <td data-label="现在看到的事实">UCF/Goertek 论文展示消色差衍射 LC optics，但仍讨论鬼像和偏振转换效率等问题。<a class="cite" href="#ref-163" title="见本页参考文献第163条">[163]</a></td>
+                            <td data-label="为什么重要">衍射/PB 路线的轻薄优势会被色彩和杂散光问题抵消。</td>
+                            <td data-label="待核实事项">需要宽光谱、不同 FOV 和真实显示源测试。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="指标">驱动复杂度</td>
+                            <td data-label="现在看到的事实" class="has-menu">5 cm 样机使用多路电压和 28 个 phase resets；LC metasurface 摘要给出 3.2 Vpp 离散焦距切换。<a class="cite" href="#ref-28" title="见本页参考文献第28条">[28]</a><a class="cite" href="#ref-161" title="见本页参考文献第161条">[161]</a></td>
+                            <td data-label="为什么重要" class="">驱动电路、功耗和校准复杂度会影响产品结构。</td>
+                            <td data-label="待核实事项">缺少功耗、温漂、老化和 IC 集成证据。</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="decision-highlight">
+                    <strong>主要结论</strong>
+                    <p>液晶镜片技术路径百花争鸣。面型以折射为优先，衍射/菲涅耳作为折中；控制端优先看电控；材料端优先看鲁棒性强、折射率变化足够且能进入封装和可靠性闭环的平台。这个判断只是后文筛选机构、公司和中国入口的技术口径，制造闭环仍在第二章单独判断。</p>
+                </div>
+            </section>
+            <section id="manufacturing-process">
+                <h2 class="">二、液晶镜片的制造流程综述</h2>
+                <p>液晶镜片是一个小型显示器件压进光学镜片：基板、电极、取向层、液晶材料、间隔物、封边、驱动、校准和检测都要同时成立。<b>目前无成功实现量产现实</b>。TTP/PixelOptics 给了一个负例：曲面 ITO、衍射结构、LC 层、雾度/对准计量和 clean-room 转移都进入了制造问题。UCF 的消色差 diffractive LC optics 论文给出样机级 PBOE 材料和 photoalignment 工艺。BOE/深圳专利给出液晶镜片结构、取向、密封、多层 cell 等权利要求线索。<a class="cite" href="#ref-10" title="见本页参考文献第10条">[10]</a><a class="cite" href="#ref-11" title="见本页参考文献第11条">[11]</a><a class="cite" href="#ref-163" title="见本页参考文献第163条">[163]</a><a class="cite" href="#ref-175" title="见本页参考文献第175条">[175]</a><a class="cite" href="#ref-199" title="见本页参考文献第199条">[199]</a><a class="cite" href="#ref-200" title="见本页参考文献第200条">[200]</a></p>
+                <p>PixelOptics 和 TTP 案例说明，液晶眼镜并不是只卡在原理。对准、雾度、ITO 图案、衍射效率、涂层、洁净制程、检测、处方实验室流程、渠道服务和售后责任都会进入成败。一个路线如果没有制造闭环证据，只能叫样机路线，不能叫产业路线。<a class="cite" href="#ref-175" title="见本页参考文献第175条">[175]</a><a class="cite" href="#ref-176" title="见本页参考文献第176条">[176]</a><a class="cite" href="#ref-187" title="见本页参考文献第187条">[187]</a>&nbsp;</p>
+                <p>虽然 PixelOptics是一个失败的例子，然以此项目为基础，可看出评估液晶镜片制造成熟度的关键节点如下：</p>
+                <table class="responsive-rows">
+                    <caption>表六 制造闭环关键节点</caption>
+                    <thead>
+                        <tr>
+                            <th>闭环环节</th>
+                            <th>核心问题</th>
+                            <th>先查证据</th>
+                            <th>为什么单列</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="闭环环节">设计转制造</td>
+                            <td data-label="核心问题">论文结构能不能变成可重复的工艺流程？</td>
+                            <td data-label="先查证据">工艺流程、样品批次、良率、返工率、关键设备和外协边界。</td>
+                            <td data-label="为什么单列">同一条技术路线，实验室结构和量产结构可能完全不同。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="闭环环节">对准、封装和洁净</td>
+                            <td data-label="核心问题">液晶取向、cell gap、密封、雾度和污染能不能稳定控制？</td>
+                            <td data-label="先查证据">对准层、密封材料、洁净等级、湿热/热循环、雾度和样品间一致性。</td>
+                            <td data-label="为什么单列">很多路线死在可重复性，不死在第一次成像。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="闭环环节">检测和计量</td>
+                            <td data-label="核心问题">每片器件出厂前怎样判定合格？</td>
+                            <td data-label="先查证据">MTF、wavefront、haze、响应时间、光焦度、电压、FOV 和抽检/全检规则。</td>
+                            <td data-label="为什么单列">没有检测口径，就无法区分&ldquo;样机可用&rdquo;和&ldquo;批量可交付&rdquo;。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="闭环环节">驱动、校准和系统集成</td>
+                            <td data-label="核心问题">光学件、驱动 IC、软件标定、温漂补偿和功耗能不能一起闭合？</td>
+                            <td data-label="先查证据">驱动电压/频率、通道数、校准时间、温度漂移、EMI、功耗和客户接口。</td>
+                            <td data-label="为什么单列">液晶透镜不是孤立镜片，进入产品后会变成系统工程。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="闭环环节">FTO、供应链和客户验收</td>
+                            <td data-label="核心问题">能不能合法、稳定、按客户指标交付？</td>
+                            <td data-label="先查证据">专利 claim chart、关键材料供应、测试协议、客户验收标准和付费样品记录。</td>
+                            <td data-label="为什么单列">有专利和有产品不是一回事；有样机和有客户验收也不是一回事。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="闭环环节">售后和失效责任</td>
+                            <td data-label="核心问题">坏了以后谁判断原因、谁返修、谁承担成本？</td>
+                            <td data-label="先查证据">失效模式、保修条款、退货率、维修流程、渠道培训和服务成本。</td>
+                            <td data-label="为什么单列">眼镜、AR/VR 和工业客户都会把可靠性问题转化成服务责任。</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p><b>若没有这场表的结构可作为融资评估、中国落地和理想公司的技术评估清单。</b></p>
+                <p>具体而言，制造可以先按七步看，第一步是把光学设计变成可制造堆栈；第二步是基板和透明电极；第三步是取向或相位写入；第四步是 cell gap、间隔物、封边和灌晶；第五步是驱动、连接和校准；第六步是光学检测；第七步是可靠性和售后闭环。任何一步断掉，样机都可能还会亮、还会调焦，但不能成为产品。</p>
+                <table class="responsive-rows">
+                    <caption>表七 液晶镜片制造流程：每一步在问什么</caption>
+                    <thead>
+                        <tr>
+                            <th>环节</th>
+                            <th>要做的事</th>
+                            <th>路线差异</th>
+                            <th>最先暴露的风险</th>
+                            <th>必须要的证据</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="环节">设计转制造</td>
+                            <td data-label="要做的事">把孔径、光焦度、相位分布、电极、液晶材料、cell gap、封装、驱动和检测写成一张可执行工艺表。</td>
+                            <td data-label="路线差异">GRIN 看电极和连续相位；菲涅耳/衍射看相位分区；PB/取向写入看取向图案；超表面还要纳米结构集成。</td>
+                            <td data-label="最先暴露的风险">论文结构能成像，但公差、成本、曲率或口径不让它批量做。</td>
+                            <td data-label="必须要的证据">堆栈图、工艺流程、设计规则、关键公差和良率假设。<a class="cite" href="#ref-2" title="见本页参考文献第2条">[2]</a><a class="cite" href="#ref-3" title="见本页参考文献第3条">[3]</a><a class="cite" href="#ref-162" title="见本页参考文献第162条">[162]</a><a class="cite" href="#ref-163" title="见本页参考文献第163条">[163]</a></td>
+                        </tr>
+                        <tr>
+                            <td data-label="环节">基板和透明电极</td>
+                            <td data-label="要做的事">选玻璃、塑料或曲面镜片基底，做 ITO 或其他透明电极图案，并留出边缘连接。</td>
+                            <td data-label="路线差异">平板近眼模组可借显示工艺；处方眼镜面对曲面、度数、边缘厚度和镜片加工。</td>
+                            <td data-label="最先暴露的风险">曲面 ITO 图案、片电阻、透过率、裂纹、边缘接触和成本一起变成瓶颈。</td>
+                            <td data-label="必须要的证据">电极 mask、片电阻图、透过率、弯曲/曲率兼容性和供应商窗口。<a class="cite" href="#ref-175" title="见本页参考文献第175条">[175]</a><a class="cite" href="#ref-200" title="见本页参考文献第200条">[200]</a></td>
+                        </tr>
+                        <tr>
+                            <td data-label="环节">取向和相位写入</td>
+                            <td data-label="要做的事">做摩擦取向或光取向层，或者写入 PB/几何相位的空间取向图案。</td>
+                            <td data-label="路线差异">连续电控路线要求基线取向均匀；PB/衍射路线要求空间取向精确；光写入路线还要控制曝光和材料稳定。</td>
+                            <td data-label="最先暴露的风险">取向误差会变成雾度、鬼像、偏振泄漏、焦度不均和批间差异。</td>
+                            <td data-label="必须要的证据">取向工艺、曝光/摩擦条件、retardance map、缺陷图和偏振效率。<a class="cite" href="#ref-5" title="见本页参考文献第5条">[5]</a><a class="cite" href="#ref-163" title="见本页参考文献第163条">[163]</a><a class="cite" href="#ref-164" title="见本页参考文献第164条">[164]</a><a class="cite" href="#ref-175" title="见本页参考文献第175条">[175]</a></td>
+                        </tr>
+                        <tr>
+                            <td data-label="环节">cell gap、封边和灌晶</td>
+                            <td data-label="要做的事">用 spacer/gasket 控制液晶层厚度，封边、灌晶、封口，并控制颗粒、气泡和污染。</td>
+                            <td data-label="路线差异">厚 cell 有利于相位量但拖慢响应；薄膜 PB/聚合物路线强调涂布均匀；多层 cell 增加叠合公差。</td>
+                            <td data-label="最先暴露的风险">cell gap 不均、泄漏、气泡、封边失效和温漂会直接变成光学差异。</td>
+                            <td data-label="必须要的证据">cell-gap map、泄漏测试、颗粒/气泡检查、湿热/热循环和批次追踪。<a class="cite" href="#ref-163" title="见本页参考文献第163条">[163]</a><a class="cite" href="#ref-200" title="见本页参考文献第200条">[200]</a></td>
+                        </tr>
+                        <tr>
+                            <td data-label="环节">驱动、连接和校准</td>
+                            <td data-label="要做的事">把电极接到驱动板，建立电压/频率表，逐片或逐批校准焦度、相位和温漂。</td>
+                            <td data-label="路线差异">多区 GRIN/菲涅耳需要更多通道；PB/聚合物可能被动或离散切换；眼镜还要把电源、芯片和触点塞进镜架。</td>
+                            <td data-label="最先暴露的风险">光学样片可工作，但电压、功耗、热、EMI、触点或校准时间不让它变成便携产品。</td>
+                            <td data-label="必须要的证据">驱动原理图、通道数、电压/频率、功耗、温升、校准时间和温度补偿。<a class="cite" href="#ref-161" title="见本页参考文献第161条">[161]</a><a class="cite" href="#ref-169" title="见本页参考文献第169条">[169]</a><a class="cite" href="#ref-200" title="见本页参考文献第200条">[200]</a></td>
+                        </tr>
+                        <tr>
+                            <td data-label="环节">光学检测</td>
+                            <td data-label="要做的事">测 wavefront、光焦度、MTF、雾度、衍射效率、鬼像、响应时间、电压、FOV 和偏振依赖。</td>
+                            <td data-label="路线差异">菲涅耳/衍射/PB 路线必须特别看 haze、ghost image 和效率；眼镜还要看处方实验室流程。</td>
+                            <td data-label="最先暴露的风险">没有检测口径，就无法区分&ldquo;演示样片&rdquo;和&ldquo;可交付批次&rdquo;。</td>
+                            <td data-label="必须要的证据">SOP、校准设备、原始日志、样本量、合格线和 lot statistics。<a class="cite" href="#ref-5" title="见本页参考文献第5条">[5]</a><a class="cite" href="#ref-161" title="见本页参考文献第161条">[161]</a><a class="cite" href="#ref-163" title="见本页参考文献第163条">[163]</a><a class="cite" href="#ref-175" title="见本页参考文献第175条">[175]</a></td>
+                        </tr>
+                        <tr>
+                            <td data-label="环节">可靠性和服务闭环</td>
+                            <td data-label="要做的事">做湿热、热循环、跌落/振动、清洁、电老化、封边、连接器和用户使用测试，并把失效接回设计。</td>
+                            <td data-label="路线差异">消费眼镜多了清洁、配镜、处方实验室、镜架、电池和售后责任；工业/AR 模组更重客户验收指标。</td>
+                            <td data-label="最先暴露的风险">产品不是死在第一次调焦，而是死在可靠性、渠道服务、返修责任和下一代资金。</td>
+                            <td data-label="必须要的证据">可靠性矩阵、失效分析、退货/现场数据、保修条款和返修流程。<a class="cite" href="#ref-169" title="见本页参考文献第169条">[169]</a><a class="cite" href="#ref-171" title="见本页参考文献第171条">[171]</a><a class="cite" href="#ref-175" title="见本页参考文献第175条">[175]</a><a class="cite" href="#ref-177" title="见本页参考文献第177条">[177]</a><a class="cite" href="#ref-186" title="见本页参考文献第186条">[186]</a><a class="cite" href="#ref-187" title="见本页参考文献第187条">[187]</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="decision-highlight">
+                    <strong>主要结论</strong>
+                    <p>液晶镜片制造的核心不是&ldquo;有没有一片样机&rdquo;，而是七个环节能不能闭合：电极、取向、cell gap、封装、驱动、检测、可靠性。对眼镜和近眼产品来说，最危险的不是单项指标低，而是没有办法把每片器件测出来、校准出来、封起来、交付出去，并在失效后追责。生产工艺是前提；有主意和能生产是两码事。真正能做成的，不是只有单点发明人的小团队，而是能把材料、工艺、设备、检测、驱动、质量、客户和售后连起来的集团型平台。</p>
+                </div>
+            </section>
+            <section id="institutes-grants">
+                <h2>三、液晶镜片的研究</h2>
+                <p>能长期研究它的机构，大体有两种底子：<b>一种是光学和光子学背景，关心成像、波前、近眼显示和系统指标，UCF 是这一类；另一种是液晶材料和器件背景，关心取向、相位、预倾角、cell 和大口径样机，Kent State 是这一类。只看学校名气没有用，真正要看它有没有连续课题、资助或企业牵引、专利和样机输出。</b></p>
+                <p>所以这一章不是把机构排成榜单，而是先抓两类根子。Kent State 这一线，先看它能不能把材料、取向、cell 和大口径器件往样机推；UCF 这一线，先看它能不能把液晶相位器件放进成像、近眼显示和系统指标里。北航要单独放出来，因为它关系到中国有没有可接住的研究入口；但现在材料只能说明有项目题目，还不能说明已经有可交付样片。Laval、Durham/Edinburgh/CORDIS 这些线索，则先作源头和旁证处理：它们说明液晶透镜不是新概念，却不能替今天的产业判断背书。</p>
+                <table class="responsive-rows">
+                    <caption>表八 液晶镜片研究机构：连续研究、资助和产业牵引</caption>
+                    <thead>
+                        <tr>
+                            <th>机构/团队</th>
+                            <th>地区</th>
+                            <th>主问题</th>
+                            <th>看到的材料</th>
+                            <th>证据强度</th>
+                            <th>下一步核验</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="机构/团队">Kent State AMLCI / CSU Sacramento / Reality Labs 线索</td>
+                            <td data-label="地区">美国</td>
+                            <td data-label="主问题">材料和器件背景更强：可变预倾角 LC optics、大口径分段相位液晶透镜、AR/VR 调焦。</td>
+                            <td data-label="看到的材料">Kent/CSU 技术转移 PDF 记录 KSU 356、US8654281、发明人和应用；Kent/Reality Labs 会议论文记录 5 cm 口径、0-1.6 D 可调 LC 透镜样机。<a class="cite" href="#ref-39" title="见本页参考文献第39条">[39]</a><a class="cite" href="#ref-161" title="见本页参考文献第161条">[161]</a></td>
+                            <td data-label="证据强度">技术转移材料 + 会议论文；样机证据强于产品证据，企业牵引线索值得优先查。</td>
+                            <td data-label="下一步核验">查专利权属、许可、Reality Labs 资助关系、2022 年后的后续论文或内部化情况。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="机构/团队">UCF CREOL / College of Optics and Photonics</td>
+                            <td data-label="地区">美国</td>
+                            <td data-label="主问题">光学和光子学背景更强：自适应液晶透镜、LC 衍射光学、近眼显示光学。</td>
+                            <td data-label="看到的材料">UCF STARS 记录 US6859333 专利、申请和授权日期、UCFRF 权属；ExpertNet 列出 Meta、Apple、GoerTek、CSOT、Kent Optronics 等项目线索。<a class="cite" href="#ref-6" title="见本页参考文献第6条">[6]</a><a class="cite" href="#ref-7" title="见本页参考文献第7条">[7]</a><a class="cite" href="#ref-22" title="见本页参考文献第22条">[22]</a><a class="cite" href="#ref-163" title="见本页参考文献第163条">[163]</a></td>
+                            <td data-label="证据强度">已核实机构记录；项目细节仍需赞助方或论文核验。</td>
+                            <td data-label="下一步核验">把 ExpertNet 项目拆成&ldquo;液晶透镜&rdquo;&ldquo;LCOS/波导/光阀&rdquo;&ldquo;相邻显示技术&rdquo;，逐项查论文、专利和赞助合同线索。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="机构/团队">北航显示与成像研究室</td>
+                            <td data-label="地区">中国</td>
+                            <td data-label="主问题">中国路径入口：大口径高光焦度液晶透镜，另有全息近眼、3D 显示、液体透镜、LC 材料相关项目。</td>
+                            <td data-label="看到的材料">实验室项目页列出国家自然科学基金青年项目&ldquo;大口径高光焦度液晶透镜&rdquo;（62105012，2022-2024）等项目。<a class="cite" href="#ref-8" title="见本页参考文献第8条">[8]</a></td>
+                            <td data-label="证据强度">单源机构页面；能证明有课题入口，不能证明有可产业化样机。</td>
+                            <td data-label="下一步核验">查 NSFC、CNKI、CNIPA、学生论文、合作企业和项目结题成果。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="机构/团队">Universite Laval / COPL</td>
+                            <td data-label="地区">加拿大</td>
+                            <td data-label="主问题">大学源头 IP 和公司化边线：表面编程、分子光学、LensVector 起源线索。</td>
+                            <td data-label="看到的材料">LensVector 称原始技术来自 Laval/COPL 并独占许可；LensVector 专利页标出 Laval 许可专利；Google Patents 记录 Galstian/LensVector family。<a class="cite" href="#ref-9" title="见本页参考文献第9条">[9]</a><a class="cite" href="#ref-14" title="见本页参考文献第14条">[14]</a><a class="cite" href="#ref-31" title="见本页参考文献第31条">[31]</a></td>
+                            <td data-label="证据强度">公司说法 + 专利线索；缺独立 Laval 技转记录。</td>
+                            <td data-label="下一步核验">查 Laval/COPL 公告、技术转移文件、Galstian 论文和加拿大公司/IP 记录。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="机构/团队">University of Durham / University of Edinburgh / CORDIS INTAS</td>
+                            <td data-label="地区">英国 / 欧盟</td>
+                            <td data-label="主问题">早期欧洲项目边线：modal LC wavefront corrector 和 modal adaptive LC lens。</td>
+                            <td data-label="看到的材料">CORDIS 项目 INTAS-1999-00523 记录 1999-2002 年项目、协调方和参与方；Edinburgh 记录 2004 SPIE 论文，焦距从无穷远到 70 cm，切换约 1 秒。<a class="cite" href="#ref-23" title="见本页参考文献第23条">[23]</a><a class="cite" href="#ref-165" title="见本页参考文献第165条">[165]</a></td>
+                            <td data-label="证据强度">已核实历史项目和会议记录。</td>
+                            <td data-label="下一步核验">找项目成果、专利和是否形成后续公司；这一路线更像早期学术积累，不是直接产业证据。</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="decision-highlight">
+                    <strong>主要结论</strong>
+                    <p>液晶镜片研究的重点不是学校排名，而是谁同时有历史经验、机构经验和产业经验。这样的机构不多。现在看，最平衡的是 Kent State：它有液晶材料和器件底子，又能接到大口径样机、技术转移和企业牵引线索；其次是 UCF，它的光学系统和近眼显示背景强，但材料/器件到产业样片的链条还要继续核。中国高校和研究机构大部分仍停留在研发阶段，能证明有课题、方向和人才储备，不能直接证明已有产业化能力。</p>
+                </div>
+            </section>
+            <section id="company-survey">
+                <h2>四、液晶镜片的产品化</h2>
+                <p>过去二十年，直接或间接做过、想做液晶镜片的公司很多，来源也不同：有些从科研孵化出来，把技术和产业链组合起来；有些从产品和用户出发；有些从制造技术平台而来。下面按目前材料里能抓到的关键公开证据年份枚举，不按名气、融资额或网页包装排。</p>
+                <table class="responsive-rows company-table">
+                    <caption>表九 公司线索：按关键公开证据年份枚举</caption>
+                    <colgroup>
+                        <col class="company-mini">
+                        <col class="company-story">
+                    </colgroup>
+                    <thead>
+                        <tr>
+                            <th>公司/地区</th>
+                            <th>调查内容</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="公司/地区"><span class="company-mini-title">Olympus Optical</span><span class="company-mini-meta">日本｜1985 / 1988｜早期液晶眼镜专利</span></td>
+                            <td data-label="调查内容" class="company-story"> <p><strong>创立模式：</strong>不是创业公司，而是日本光学/仪器公司内部的专利线。它说明日本公司很早就把 liquid-crystal spectacles 当成可保护的问题来处理，不能把日本线空过去。</p> <p><strong>融资阶段：</strong>目前材料只支持内部 R&amp;D 和专利投入，没有外部融资、客户、产品线或出货证据。</p> <p><strong>技术路径：</strong>公开专利题名就是 liquid crystal spectacles，申请主体为 Olympus Optical Co., Ltd.；这是一条早期公司专利线，不是今天的产品证据。<a class="cite" href="#ref-215" title="见本页参考文献第215条">[215]</a></p> <p><strong>进展情况：</strong>现在抓到的是 1988 年公开的专利记录；还没看到后续商品、渠道、可靠性、量产或继承 IP 的证据。</p> <p><strong>成功经验：</strong>它把日本光学公司放回地图：早期产业玩家已经意识到电子控制眼镜可以成为独立技术问题。</p> <p><strong>失败教训：</strong>老专利只能当 prior art、FTO 和历史路线看。没有产品和制造证据，不能把 Olympus 写成产品化成功。</p> </td>
+                        </tr>
+                        <tr>
+                            <td data-label="公司/地区"><span class="company-mini-title">Casio</span><span class="company-mini-meta">日本｜2009 / 2011｜蓝相液晶可变焦眼镜专利</span></td>
+                            <td data-label="调查内容" class="company-story"> <p><strong>创立模式：</strong>Casio 是消费电子/光学应用公司内部专利线，不是 LC lens 创业公司。它从产品公司角度把液晶镜片放进多种应用场景。</p> <p><strong>融资阶段：</strong>目前只见到公司专利记录，没有融资、客户、样机发布或产品收入材料。</p> <p><strong>技术路径：</strong>J-GLOBAL 记录的题名同时写到 liquid-crystal lens、focus-variable eyeglasses、optical pickup、optical switch、lens array 和 3D display，路线包含 blue-phase liquid crystal lens 的公司专利想象。<a class="cite" href="#ref-216" title="见本页参考文献第216条">[216]</a></p> <p><strong>进展情况：</strong>材料支持 Casio 有焦距可变眼镜相关专利；但没有看到商品页、量产、第三方测试或售后体系。</p> <p><strong>成功经验：</strong>Casio 比纯论文更接近消费电子入口，说明日本公司不是只在学术端想这个问题。</p> <p><strong>失败教训：</strong>一个专利把很多应用写在一起，常常说明还在探索边界。后续必须查 J-PlatPat、家族专利、法律状态和是否进入产品。</p> </td>
+                        </tr>
+                        <tr>
+                            <td data-label="公司/地区"><span class="company-mini-title">PixelOptics</span><span class="company-mini-meta">美国｜2001-2013｜大学 IP 到产品上市，再到 Chapter 7</span></td>
+                            <td data-label="调查内容" class="company-story"> <p><strong>创立模式：</strong>不是单纯实验室样机，而是把 University of Arizona / Johnson &amp; Johnson 许可链、眼科渠道、电子镜架和镜片制造拉到一起的产品公司。它一开始就想进处方眼镜，不是只卖一个光学元件。</p> <p><strong>融资阶段：</strong>材料里能看到 2011 年 4500 万美元融资、Safeguard 投资、奖项和渠道启动；这说明资源并不少，不能把失败解释成&ldquo;没钱小公司&rdquo;。<a class="cite" href="#ref-174" title="见本页参考文献第174条">[174]</a><a class="cite" href="#ref-179" title="见本页参考文献第179条">[179]</a><a class="cite" href="#ref-181" title="见本页参考文献第181条">[181]</a><a class="cite" href="#ref-182" title="见本页参考文献第182条">[182]</a></p> <p><strong>技术路径：</strong>emPower 是透明液晶 / electro-active 层加电子框架、微芯片、加速度计和充电电池的处方眼镜系统。TTP 后来把难规模化的曲面 ITO / 衍射结构问题改造成更可制造的结构，这恰好说明产品化关口在工艺和检测。<a class="cite" href="#ref-168" title="见本页参考文献第168条">[168]</a><a class="cite" href="#ref-175" title="见本页参考文献第175条">[175]</a></p> <p><strong>进展情况：</strong>它真正发布过、进过实验室和分销渠道，也卖出过一批；随后 Gen1 停止分销，2013 年破产，资产和专利又进入后续流转。<a class="cite" href="#ref-171" title="见本页参考文献第171条">[171]</a><a class="cite" href="#ref-172" title="见本页参考文献第172条">[172]</a><a class="cite" href="#ref-173" title="见本页参考文献第173条">[173]</a><a class="cite" href="#ref-180" title="见本页参考文献第180条">[180]</a><a class="cite" href="#ref-187" title="见本页参考文献第187条">[187]</a></p> <p><strong>成功经验：</strong>它证明液晶眼镜不是纯论文题，可以组织 IP、镜片坯料、电子框架、处方实验室和渠道一起推进。</p> <p><strong>失败教训：</strong>产品常常不是死在&ldquo;能不能调焦&rdquo;，而是死在可靠性、处方加工、售后、价格、渠道责任和资本连续性。中国路线必须逐项回答 PixelOptics 没回答完的问题。</p> </td>
+                        </tr>
+                        <tr>
+                            <td data-label="公司/地区"><span class="company-mini-title">LensVector</span><span class="company-mini-meta">美国 / 加拿大研发｜2008-2010｜大学源头 IP 公司化</span></td>
+                            <td data-label="调查内容" class="company-story"> <p><strong>创立模式：</strong>公司说法指向 Laval / COPL 技术源头和许可路线，属于大学源头 IP 进入公司的典型模式。它不是先从终端眼镜起步，而是先把 LC lens 作为可制造光学元件来讲。</p> <p><strong>融资阶段：</strong>已打开材料没有给出完整融资轮次或客户付款证据；目前只能写成 IP/公司化阶段，不能写成商业闭环阶段。</p> <p><strong>技术路径：</strong>表面编程 / 固态 LC 单元，公开材料写到 15-65 mm LC lenses、LCD 产线制造、照明和 AR/VR 方向。<a class="cite" href="#ref-9" title="见本页参考文献第9条">[9]</a><a class="cite" href="#ref-10" title="见本页参考文献第10条">[10]</a><a class="cite" href="#ref-14" title="见本页参考文献第14条">[14]</a><a class="cite" href="#ref-31" title="见本页参考文献第31条">[31]</a></p> <p><strong>进展情况：</strong>有公司页、专利页和 patent family；但客户、出货、良率、成本和原始许可文件还没看到。</p> <p><strong>成功经验：</strong>它把大学 IP、专利族和制造叙事放在一条线上，是后来查技术转移和 FTO 的好入口。</p> <p><strong>失败教训：</strong>技术源头和专利故事不等于市场成功；没有客户、数据表、料号和批量证据，公司化仍可能停在&ldquo;有路线&rdquo;。</p> </td>
+                        </tr>
+                        <tr>
+                            <td data-label="公司/地区"><span class="company-mini-title">Samsung / Samsung Display</span><span class="company-mini-meta">韩国｜2009-2016｜显示面板 LC lens 专利线</span></td>
+                            <td data-label="调查内容" class="company-story"> <p><strong>创立模式：</strong>这不是创业公司，而是显示厂内部把 LC lens panel、制造方法和 display device 纳入专利布局。</p> <p><strong>融资阶段：</strong>没有外部创业融资问题，更多是集团内部研发和专利投入；所以不能用融资新闻判断它的产品化意图。</p> <p><strong>技术路径：</strong>LC lens panel 和显示器件路线，主要指向 2D/3D 或显示面板侧的液晶透镜结构。<a class="cite" href="#ref-207" title="见本页参考文献第207条">[207]</a><a class="cite" href="#ref-208" title="见本页参考文献第208条">[208]</a></p> <p><strong>进展情况：</strong>材料目前停在专利层面；还没看到它连接到眼镜、头显调焦产品或具体显示产品采用。</p> <p><strong>成功经验：</strong>显示厂早就把 LC lens 当成制造和权利要求问题处理，这对后来公司做 FTO 和工艺边界有价值。</p> <p><strong>失败教训：</strong>显示厂专利不能直接写成眼镜产品。把 panel 里的 LC lens 推到人戴的眼镜上，中间还隔着像质、舒适性、处方、可靠性和客户验收。</p> </td>
+                        </tr>
+                        <tr>
+                            <td data-label="公司/地区"><span class="company-mini-title">Osaka University / JST START</span><span class="company-mini-meta">日本｜2016-2019｜大学项目到创业验证线</span></td>
+                            <td data-label="调查内容" class="company-story"> <p><strong>创立模式：</strong>这不是已确认公司，而是大学/JST START 项目线。它把大口径菲涅耳液晶透镜直接拉到&ldquo;度数可变型眼镜&rdquo;问题，比一般材料论文更靠近眼镜入口。</p> <p><strong>融资阶段：</strong>目前支持的是公共科研和创业验证支持，不是 VC 融资、产品收入或客户订单。</p> <p><strong>技术路径：</strong>大阪大学线索是大口径菲涅耳 LC lens，用分段相位取得可变光焦度；J-STAGE 页面给出 30 mm 口径和正负 4D 级调焦结果，JST 项目页把它接到度数可变眼镜开发。<a class="cite" href="#ref-217" title="见本页参考文献第217条">[217]</a><a class="cite" href="#ref-218" title="见本页参考文献第218条">[218]</a></p> <p><strong>进展情况：</strong>有会议论文和官方项目页；但还没有确认公司成立、产品发布、客户样片、镜片坯料、可靠性或验配体系。</p> <p><strong>成功经验：</strong>这条日本线比很多宽泛 LC optics 项目更值得查，因为它直接面对眼镜口径、屈光度和菲涅耳结构。</p> <p><strong>失败教训：</strong>项目页写到创业目标，不等于创业成功。下一步要查 360ip Japan、JST 后续、专利权属、样片批次和是否有眼科/眼镜渠道。</p> </td>
+                        </tr>
+                        <tr>
+                            <td data-label="公司/地区"><span class="company-mini-title">Liqxtal / Himax</span><span class="company-mini-meta">台湾 / 大中华｜2015 / 2025｜集团内部化后重新露出</span></td>
+                            <td data-label="调查内容" class="company-story"> <p><strong>创立模式：</strong>Liqxtal 不是孤立讲概念，而是被 Himax 这类显示/驱动平台吸收，变成集团内部的一条 LC optics 线。</p> <p><strong>融资阶段：</strong>材料里最明确的是收购和集团内部化，不是 VC 轮次；后续要查的是收入、客户、料号和是否形成独立产品线。<a class="cite" href="#ref-167" title="见本页参考文献第167条">[167]</a></p> <p><strong>技术路径：</strong>tunable LC devices、ophthalmic LC lens、LC nanoimprinting lens、LC geometric phase components，以及 LQ001 LC lens driver，说明它同时碰光学件和驱动。<a class="cite" href="#ref-11" title="见本页参考文献第11条">[11]</a><a class="cite" href="#ref-12" title="见本页参考文献第12条">[12]</a></p> <p><strong>进展情况：</strong>有产品页、CES 2025 露出和年报中的收购/技术说明；但具体数据表、客户、量产规模、监管路径和大陆供应链角色还缺。</p> <p><strong>成功经验：</strong>它说明 LC lens 可能需要进集团型平台：驱动、显示、制造和客户关系都在同一个组织里更容易闭合。</p> <p><strong>失败教训：</strong>集团页面也可能只是技术储备。没有客户和出货，不能因为&ldquo;集团内部化&rdquo;就推定产品成熟。</p> </td>
+                        </tr>
+                        <tr>
+                            <td data-label="公司/地区"><span class="company-mini-title">Meta / Oculus</span><span class="company-mini-meta">美国｜2016-2024｜头显平台的 LC 调焦专利储备</span></td>
+                            <td data-label="调查内容" class="company-story"> <p><strong>创立模式：</strong>这不是从 LC lens 创业起步，而是头显平台公司在内部拆 varifocal 系统问题。</p> <p><strong>融资阶段：</strong>属于平台公司内部战略研发和专利投入；不能按普通创业融资轮次理解。</p> <p><strong>技术路径：</strong>一条线把 liquid lens 和 liquid crystal lens 串联，另一条线用 hybrid / stacked LC lens 做 varifocal。<a class="cite" href="#ref-204" title="见本页参考文献第204条">[204]</a><a class="cite" href="#ref-205" title="见本页参考文献第205条">[205]</a></p> <p><strong>进展情况：</strong>专利证据比收购新闻硬，但还没看到产品采用、原型参数、量产工艺或对外数据表。</p> <p><strong>成功经验：</strong>Meta 的价值在问题拆解：它没有只问&ldquo;镜片会不会变焦&rdquo;，而是把调焦、组合光学、系统架构和专利控制一起考虑。</p> <p><strong>失败教训：</strong>大厂专利不是出货证据。对创业公司来说，它更像 FTO 压力和系统要求清单，而不是市场已经打开的证明。</p> </td>
+                        </tr>
+                        <tr>
+                            <td data-label="公司/地区"><span class="company-mini-title">Deep Optics</span><span class="company-mini-meta">以色列｜2017｜创业公司样机展示</span></td>
+                            <td data-label="调查内容" class="company-story"> <p><strong>创立模式：</strong>应用创业路线，从 AR/VR 自动调焦和 adaptive eyewear 的痛点出发，把 LC electronic lens 放到系统故事里。</p> <p><strong>融资阶段：</strong>本轮已读材料只看到 2017 年展示新闻，融资、客户和后续资本阶段还没有形成可引用链条。</p> <p><strong>技术路径：</strong>LC electronic tunable lenses，目标是 AR/VR HMD 和自动变焦眼镜。<a class="cite" href="#ref-33" title="见本页参考文献第33条">[33]</a></p> <p><strong>进展情况：</strong>目前只可写成历史样机展示线索；当前产品、专利、客户、监管或临床证据都未闭合。</p> <p><strong>成功经验：</strong>它选的入口对：AR/VR 和自适应眼镜确实需要调焦问题的系统解法。</p> <p><strong>失败教训：</strong>展示新闻不能替代长期进展。没有后续客户、规格、量产和用户测试，样机只能留在线索层。</p> </td>
+                        </tr>
+                        <tr>
+                            <td data-label="公司/地区"><span class="company-mini-title">BOE</span><span class="company-mini-meta">中国｜2017 / 2024｜显示厂的 LC lens / 液晶眼镜专利线</span></td>
+                            <td data-label="调查内容" class="company-story"> <p><strong>创立模式：</strong>不是 LC 镜片创业公司，而是中国显示厂用专利把液晶镜片、液晶眼镜、display device 和 driving method 覆盖起来。</p> <p><strong>融资阶段：</strong>集团内部研发和专利布局；外部融资不是重点，重点是它到底有没有样片、批次、客户和产品线。</p> <p><strong>技术路径：</strong>从&ldquo;液晶镜片和液晶眼镜&rdquo;到 &ldquo;Liquid crystal lens, display device and driving method therefor&rdquo;，横跨眼镜词汇和显示器件驱动。<a class="cite" href="#ref-200" title="见本页参考文献第200条">[200]</a><a class="cite" href="#ref-206" title="见本页参考文献第206条">[206]</a></p> <p><strong>进展情况：</strong>目前可写成专利和制造组织线索；还不能写成眼镜出货、客户验证或制造闭环。</p> <p><strong>成功经验：</strong>BOE 说明中国并不是没有显示/液晶制造组织可以接这类问题，后续查中国落地绕不开它。</p> <p><strong>失败教训：</strong>专利边界越宽，越要查 CNIPA、权利要求、样机和客户。否则&ldquo;显示厂能做&rdquo;会变成一句空话。</p> </td>
+                        </tr>
+                        <tr>
+                            <td data-label="公司/地区"><span class="company-mini-title">Apple</span><span class="company-mini-meta">美国｜2018-2025｜眼镜/头显 LC 可调焦专利储备</span></td>
+                            <td data-label="调查内容" class="company-story"> <p><strong>创立模式：</strong>Apple 不是 LC lens 公司，而是产品平台公司把调焦、眼动、像差和用户差异放进未来眼镜/头显系统。</p> <p><strong>融资阶段：</strong>内部研发和专利储备；融资不是观察口，专利权项、供应链和产品采用才是观察口。</p> <p><strong>技术路径：</strong>LC adjustable lens 与 fluid-filled 或 Alvarez lens 叠加；被动矩阵电极、多层 LC cell、眼动/波前传感和用户特异相位控制。<a class="cite" href="#ref-202" title="见本页参考文献第202条">[202]</a><a class="cite" href="#ref-203" title="见本页参考文献第203条">[203]</a></p> <p><strong>进展情况：</strong>材料目前是专利层面的强信号；未看到 Apple 产品采用、样机数据、供应链或制造闭环。</p> <p><strong>成功经验：</strong>Apple 的写法说明真正的眼镜机会不是单片透镜，而是用户、眼动、相位、像差和系统校准一起设计。</p> <p><strong>失败教训：</strong>对创业公司来说，大厂专利可能是机会地图，也可能是围墙。不能只看&ldquo;Apple 也在想&rdquo;，还要查自由实施。</p> </td>
+                        </tr>
+                        <tr>
+                            <td data-label="公司/地区"><span class="company-mini-title">ImagineOptix / Meta</span><span class="company-mini-meta">美国｜2021｜平台公司吸收光学能力</span></td>
+                            <td data-label="调查内容" class="company-story"> <p><strong>创立模式：</strong>ImagineOptix 是稀缺光学能力被平台公司吸收的线索，不是传统镜片公司路线。</p> <p><strong>融资阶段：</strong>目前材料能写的是收购/吸收线索；原始交易文件、融资历史和 Meta 官方确认仍缺。</p> <p><strong>技术路径：</strong>Patterned LC polymer、PBPL、GPL optics，偏 AR/VR 光学平台能力。<a class="cite" href="#ref-13" title="见本页参考文献第13条">[13]</a><a class="cite" href="#ref-154" title="见本页参考文献第154条">[154]</a><a class="cite" href="#ref-157" title="见本页参考文献第157条">[157]</a></p> <p><strong>进展情况：</strong>有二手收购报道和技术分析；没有 Meta 原始交易文件、归档数据表或产品采用证明。</p> <p><strong>成功经验：</strong>平台公司会买下稀缺光学能力，说明 LC/polymer optics 的战略价值可能高于短期产品收入。</p> <p><strong>失败教训：</strong>收购会让外部证据更少。技术被买走，不等于技术已经进入产品，也不等于外部创业公司还有同样窗口。</p> </td>
+                        </tr>
+                        <tr>
+                            <td data-label="公司/地区"><span class="company-mini-title">FlexEnable</span><span class="company-mini-meta">英国｜2023-2024｜柔性 LC optics 平台露出</span></td>
+                            <td data-label="调查内容" class="company-story"> <p><strong>创立模式：</strong>制造/材料平台路线，不是从眼镜终端起步。它先讲柔性基板、可弯曲集成和 LC optics 平台。</p> <p><strong>融资阶段：</strong>本轮材料没有完整融资链；应按平台公司技术成熟度查客户、样品和制造数据，而不是只查融资新闻。</p> <p><strong>技术路径：</strong>柔性 TAC 基板 LC tunable lenses，100 micron 级、30 mm+ aperture、可堆叠、可弯曲集成。<a class="cite" href="#ref-29" title="见本页参考文献第29条">[29]</a><a class="cite" href="#ref-30" title="见本页参考文献第30条">[30]</a><a class="cite" href="#ref-158" title="见本页参考文献第158条">[158]</a></p> <p><strong>进展情况：</strong>公司应用页、公司关联论文和第三方观察互相支撑，但独立测试、客户、可靠性、热成型后均匀性和 MTF/雾度数据还没闭合。</p> <p><strong>成功经验：</strong>它提示材料和封装平台可能比单一透镜结构更重要，尤其是眼镜和近眼产品需要轻薄、柔性和可集成。</p> <p><strong>失败教训：</strong>柔性和薄并不自动等于高像质。没有光学计量和可靠性数据，柔性平台仍可能只是漂亮方向。</p> </td>
+                        </tr>
+                        <tr>
+                            <td data-label="公司/地区"><span class="company-mini-title">Huawei</span><span class="company-mini-meta">中国｜2023 / 2025｜系统公司的近视防控 LC lens 线索</span></td>
+                            <td data-label="调查内容" class="company-story"> <p><strong>创立模式：</strong>系统公司从应用问题切入，不是 LC 镜片创业公司。它更像把近视防控、optical defocus 和液晶透镜层放进产品问题定义。</p> <p><strong>融资阶段：</strong>集团内部研发和专利布局；融资不构成判断口，临床、监管、供应链和产品采用才构成判断口。</p> <p><strong>技术路径：</strong>一条是电子科大/华为的电调菲涅耳 LC lens 论文；一条是 Huawei optical defocus lens 专利，把液晶透镜层、电场控制折射率和近视防控写进权利要求。<a class="cite" href="#ref-197" title="见本页参考文献第197条">[197]</a><a class="cite" href="#ref-209" title="见本页参考文献第209条">[209]</a></p> <p><strong>进展情况：</strong>论文和专利已经很值得查；但还没有华为产品采用、样机参数、临床路径、制造批次或用户测试证据。</p> <p><strong>成功经验：</strong>Huawei 的线索比一般显示专利更接近眼镜入口，因为它直接问近视防控和 optical defocus。</p> <p><strong>失败教训：</strong>眼科应用不是只靠专利。没有临床、监管、镜片坯料、验配和售后闭环，不能写成产品化。</p> </td>
+                        </tr>
+                        <tr>
+                            <td data-label="公司/地区"><span class="company-mini-title">IXI</span><span class="company-mini-meta">芬兰 / 国际资本｜2025｜眼镜应用重新融资</span></td>
+                            <td data-label="调查内容" class="company-story"> <p><strong>创立模式：</strong>典型应用创业，从老花和处方自动调焦眼镜痛点出发，把 eye tracking 和 LC lens 组合起来讲。</p> <p><strong>融资阶段：</strong>2025 年报道融资 3650 万美元，投资方包括 Amazon Alexa Fund；同一报道也说明当时没有可售产品。<a class="cite" href="#ref-151" title="见本页参考文献第151条">[151]</a></p> <p><strong>技术路径：</strong>眼动追踪 + 液晶透镜，用于自动调焦处方眼镜和老花问题。</p> <p><strong>进展情况：</strong>资本和应用入口很热，但公司技术披露、专利、样机参数、法规分类、制造伙伴、临床/用户测试都还要补。</p> <p><strong>成功经验：</strong>它把问题重新拉回真实用户：老花、轻量眼镜、自动调焦，这比泛泛讲 AR 更清楚。</p> <p><strong>失败教训：</strong>IXI 不能只讲&ldquo;PixelOptics 之后又有人融资&rdquo;。它必须证明自己不会重演 PixelOptics 的可靠性、渠道、价格和售后问题。</p> </td>
+                        </tr>
+                        <tr>
+                            <td data-label="公司/地区"><span class="company-mini-title">LirOptic</span><span class="company-mini-meta">爱尔兰｜待核年份｜相邻固态路线</span></td>
+                            <td data-label="调查内容" class="company-story"> <p><strong>创立模式：</strong>相邻 tunable optics 公司，不应直接归进液晶镜片公司。</p> <p><strong>融资阶段：</strong>已读材料没有形成融资、客户或出货链条。</p> <p><strong>技术路径：</strong>公司页写 solid-state shape-shifting tunable lens，面向 CCM、AR/VR、国防、航天、汽车；但页面未确认 LC 材料路线。<a class="cite" href="#ref-34" title="见本页参考文献第34条">[34]</a></p> <p><strong>进展情况：</strong>目前只能作为相邻路线压力保留；缺专利、样品参数、客户和材料栈。</p> <p><strong>成功经验：</strong>它提醒报告不能只看 LC，应用端会拿所有可调焦方案互相比较。</p> <p><strong>失败教训：</strong>如果材料路线没有确认，就不能把它当 LC 证据。相邻路线只能作对照，不作中心结论。</p> </td>
+                        </tr>
+                        <tr>
+                            <td data-label="公司/地区"><span class="company-mini-title">Optotune</span><span class="company-mini-meta">瑞士｜成熟对照｜非 LC 产品化标尺</span></td>
+                            <td data-label="调查内容" class="company-story"> <p><strong>创立模式：</strong>成熟可调焦光学件公司，不是液晶镜片路线；这里把它放进来，是为了看真正商业化光学件应当长什么样。</p> <p><strong>融资阶段：</strong>本报告不以其融资史为中心，而以产品页、规格、应用和客户支持能力作对照。</p> <p><strong>技术路径：</strong>非 LC 液体可调焦透镜，面向机器视觉、显微、激光加工、医疗等成熟应用。<a class="cite" href="#ref-15" title="见本页参考文献第15条">[15]</a></p> <p><strong>进展情况：</strong>作为非 LC 成熟标尺保留；还需独立市场数据，但它已经说明成熟公司至少要拿出产品、规格和应用支持。</p> <p><strong>成功经验：</strong>它给 LC 公司立了一条线：不能只有论文、专利和融资，还要有可买、可测、可集成、可服务的产品。</p> <p><strong>失败教训：</strong>Optotune 不是 LC 证据。拿它作对照可以，拿它替 LC 路线背书不行。</p> </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p id="company-group-analysis"><strong>先看 PixelOptics。</strong> 这是历史上最早把液晶镜片推进消费处方眼镜、也最早花掉大量资本和产业资源的公司。它不是一个&ldquo;小样机失败&rdquo;的故事，而是完整产品化链条失败：大学 IP、TTP 制造改造、Panasonic/Aspex/US Optical/实验室渠道、融资、奖项、上市、停分销、破产和资产/IP 流向都出现过。它留下的关口是：液晶镜片一旦进入眼镜，就不再只是光学器件，而是处方加工、电子框架、充电、防水、售后、渠道和资本连续性的问题。后面的 PixelOptics 表把这条链单独拆开。<a class="cite" href="#ref-168" title="见本页参考文献第168条">[168]</a>-<a class="cite" href="#ref-187" title="见本页参考文献第187条">[187]</a></p>
+                <table class="responsive-rows">
+                    <caption>表十一 PixelOptics 个案：产品化链条拆解</caption>
+                    <thead>
+                        <tr>
+                            <th>环节</th>
+                            <th>已见事实</th>
+                            <th>证据</th>
+                            <th>追问</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="环节">源头</td>
+                            <td data-label="已见事实">University of Arizona 的 switchable LC diffractive lens 工作经 Johnson &amp; Johnson 许可链进入 Pixel Optics 商业化线索。</td>
+                            <td data-label="证据">大学新闻稿。<a class="cite" href="#ref-176" title="见本页参考文献第176条">[176]</a></td>
+                            <td data-label="追问">查 PNAS 论文、原始专利、J&amp;J 许可和 PixelOptics 购买许可文件。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="环节">器件</td>
+                            <td data-label="已见事实">emPower 是处方眼镜系统，不是单片透镜：LC/electro-active 层、近用阅读区、微芯片、加速度计、充电电池、手动/自动模式。</td>
+                            <td data-label="证据">发布稿、Ophthalmology Times、LA Times、Laser Focus World。<a class="cite" href="#ref-168" title="见本页参考文献第168条">[168]</a><a class="cite" href="#ref-169" title="见本页参考文献第169条">[169]</a><a class="cite" href="#ref-184" title="见本页参考文献第184条">[184]</a><a class="cite" href="#ref-185" title="见本页参考文献第185条">[185]</a></td>
+                            <td data-label="追问">查说明书、拆解、光学指标、控制算法、电池寿命和失效模式。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="环节">制造</td>
+                            <td data-label="已见事实">TTP 说原始曲面 ITO diffractive 结构难以规模化，后续改为塑料衍射结构 + 单 LC 层，并开发 haze/衍射效率检测和 clean room 制程。</td>
+                            <td data-label="证据">TTP 案例。<a class="cite" href="#ref-175" title="见本页参考文献第175条">[175]</a></td>
+                            <td data-label="追问">这说明&ldquo;能做样机&rdquo;和&ldquo;能做眼科级量产&rdquo;是两件事；需查 TTP 参与时间和进入哪一代产品。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="环节">渠道</td>
+                            <td data-label="已见事实">Panasonic 做 lens blanks，Aspex 做电子镜架，US Optical 和九家实验室/分销伙伴进入早期 rollout。</td>
+                            <td data-label="证据">发布稿和贸易媒体。<a class="cite" href="#ref-168" title="见本页参考文献第168条">[168]</a><a class="cite" href="#ref-169" title="见本页参考文献第169条">[169]</a><a class="cite" href="#ref-177" title="见本页参考文献第177条">[177]</a><a class="cite" href="#ref-185" title="见本页参考文献第185条">[185]</a></td>
+                            <td data-label="追问">查合同、培训材料、实际订单、返工率、验配流程和售后成本。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="环节">价格和使用</td>
+                            <td data-label="已见事实">公开报道把零售价放在约 1200-1500 美元；还要充电，且水阻/清洁方式接近消费电子而非普通眼镜。</td>
+                            <td data-label="证据">Vision Monday、PCWorld、LA Times。<a class="cite" href="#ref-178" title="见本页参考文献第178条">[178]</a><a class="cite" href="#ref-183" title="见本页参考文献第183条">[183]</a><a class="cite" href="#ref-184" title="见本页参考文献第184条">[184]</a></td>
+                            <td data-label="追问">查保险报销、消费者退货、眼镜店毛利、服务责任和对普通 progressive lenses 的真实替代性。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="环节">资本和奖项</td>
+                            <td data-label="已见事实">2011 年 4500 万美元融资，Safeguard 投入 2500 万美元；2012 年有 R&amp;D 100 和 Gold Edison 奖项。</td>
+                            <td data-label="证据">融资稿、Safeguard 年报、奖项报道。<a class="cite" href="#ref-174" title="见本页参考文献第174条">[174]</a><a class="cite" href="#ref-179" title="见本页参考文献第179条">[179]</a><a class="cite" href="#ref-181" title="见本页参考文献第181条">[181]</a><a class="cite" href="#ref-182" title="见本页参考文献第182条">[182]</a></td>
+                            <td data-label="追问">融资和奖项只能证明外部认可，不能证明可靠性、客户留存或商业闭环。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="环节">失效</td>
+                            <td data-label="已见事实">2013 年前后，Gen1 因 optics/electronics/design 问题放慢并停止分销；报道称已售超过 1000 副，准备 Gen2，但后续因财务困难未商业化。</td>
+                            <td data-label="证据">Vision Monday 两篇报道、SEC 文件、破产案卷。<a class="cite" href="#ref-171" title="见本页参考文献第171条">[171]</a><a class="cite" href="#ref-172" title="见本页参考文献第172条">[172]</a><a class="cite" href="#ref-173" title="见本页参考文献第173条">[173]</a><a class="cite" href="#ref-178" title="见本页参考文献第178条">[178]</a></td>
+                            <td data-label="追问">必须找退货率、保修记录、Gen2 测试、实验室反馈和破产案卷，才能判断主因。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="环节">资产</td>
+                            <td data-label="已见事实">破产后，Horizon/HPO 资产收购线索和专利转让记录显示部分 IP 后续流向 HPO、Mitsui、E-Vision、Carl Zeiss 等记录。</td>
+                            <td data-label="证据">M&amp;A 数据库、Google Patent。<a class="cite" href="#ref-180" title="见本页参考文献第180条">[180]</a><a class="cite" href="#ref-187" title="见本页参考文献第187条">[187]</a></td>
+                            <td data-label="追问">中国或新公司不能只说&ldquo;老公司死了&rdquo;；还要查自由实施和后续权利人。</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p><strong>再看 IXI。</strong> IXI 是当前最容易被市场拿来重新想象&ldquo;自动调焦眼镜&rdquo;的公司：2025 年融资报道把它写成 eye tracking + liquid crystal lens，面向老花和处方自动调焦；但同一材料也说明当时没有可售产品。它的热度说明老花、自动调焦和轻量眼镜这个入口仍有资本吸引力；它的弱点也清楚：现在缺样机参数、专利、制造伙伴、监管路径、临床/用户测试和可交付产品。<a class="cite" href="#ref-151" title="见本页参考文献第151条">[151]</a>&nbsp;芬兰的公司大概一百人左右，4500万美元融资额，<b>团队在和时间赛跑。无产业管线基因的亚马逊投资，Meta, Apple若没有参与，应在观望或有所保留。</b></p>
+                <p><strong>BOE 和 Huawei 要分开看。</strong> BOE 更像显示厂和制造组织的专利边界：材料里能看到&ldquo;液晶镜片/液晶眼镜&rdquo;和 display device/driving method，但还没有眼镜产品、客户、批次、检测或可靠性闭环。Huawei 更像中国系统公司从应用问题切入：电子科大/华为论文给出电调菲涅耳 LC lens，Huawei 专利把 optical defocus、近视防控和液晶透镜层写进权利要求；但这仍是论文和专利，不是出货或临床产品。<a class="cite" href="#ref-197" title="见本页参考文献第197条">[197]</a><a class="cite" href="#ref-200" title="见本页参考文献第200条">[200]</a><a class="cite" href="#ref-206" title="见本页参考文献第206条">[206]</a><a class="cite" href="#ref-209" title="见本页参考文献第209条">[209]</a></p>
+                <p><strong>Meta 和 Apple 不是普通&ldquo;公司名单&rdquo;。</strong> 它们的价值在战略思维：Meta 把 liquid lens 与 liquid crystal lens 串联，又用 hybrid tunable LC lenses 做 varifocal 系统；Apple 把 LC adjustable lens 放进 foveated lens、passive matrix electrode arrays、多层 LC cell、眼动/波前/用户特异相位这一组问题里。它们不是证明产品化成功，而是证明大厂把问题拆成系统架构、控制、校准、像差、FTO 和用户差异。<a class="cite" href="#ref-202" title="见本页参考文献第202条">[202]</a>-<a class="cite" href="#ref-205" title="见本页参考文献第205条">[205]</a>&nbsp;Apple有谣传说在内部推进。</p>
+                <p><strong>日本不能空着。</strong> Olympus 很早有 liquid crystal spectacles 专利，Casio 有 blue-phase liquid-crystal lens 和 focus-variable eyeglasses 的专利记录，大阪大学/JST START 又把大口径菲涅耳 LC lens 直接拉到度数可变眼镜。问题也同样清楚：这些材料目前分别停在专利、项目和会议论文层面，能证明日本有公司和大学早就想过，但无产品。<a class="cite" href="#ref-215" title="见本页参考文献第215条">[215]</a>-<a class="cite" href="#ref-218" title="见本页参考文献第218条">[218]</a></p>
+                <p><strong>Rokid 和 XREAL 只能写成猜测。</strong> 现有公开材料更支持它们是 AR/AI 眼镜、光学系统和量产组织线索：Rokid 公开材料强调 49g、Micro LED waveguide、AI 功能、Lens Technology 产线和预订量；XREAL 公开材料强调 Android XR、optical see-through、Google/Qualcomm 合作、AR 光学专利和专利诉讼。这里没有看到&ldquo;液晶镜片产品化&rdquo;证据。但是，基于现有的资本市场，和液晶镜片的潜在热度，他们或许会在战略规划中布局这个赛道。<a class="cite" href="#ref-210" title="见本页参考文献第210条">[210]</a>-<a class="cite" href="#ref-214" title="见本页参考文献第214条">[214]</a></p>
+                <div class="decision-highlight">
+                    <strong>主要结论</strong>
+                    <p>PixelOptics是行业中截至目前为止按照购买力评价换算，花钱最多，离产品化最近的公司。后续公司若上马项目，均可从人员，资源，技术，商业角度对比其与PixelOptics异同。现阶段因该关注IXI虽然能见度较高，谨慎乐观, BOE和Apple可密切关注，Rokid或Xreal或许会进场。</p>
+                </div>
+            </section>
+            <section id="rd-organization-history">
+                <h2>五、围绕液晶镜片建立组织</h2>
+                <p>液晶透镜的组织史比单个器件指标更重要。它说明谁付钱、谁持有专利、谁掌握工艺、谁定义应用、谁承担量产风险。技术从机构到公司的路径至少有六类：大学源头 IP、技术转移、企业赞助课题、平台公司内部化、制造平台延伸、应用创业。</p>
+                <table class="responsive-rows">
+                    <caption>表十二 技术从学校到公司的七种组织路径</caption>
+                    <thead>
+                        <tr>
+                            <th>模型</th>
+                            <th>机制</th>
+                            <th>例子</th>
+                            <th>优势</th>
+                            <th>弱点</th>
+                            <th>对中国创业的含义</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="模型">大学源头 IP 授权</td>
+                            <td data-label="机制">实验室形成方法和专利，公司拿授权或吸收团队，转为产品。</td>
+                            <td data-label="例子">Laval/COPL 到 LensVector 的 claimed route；UCF UCFRF patent 作为平行大学专利案例。<a class="cite" href="#ref-9" title="见本页参考文献第9条">[9]</a><a class="cite" href="#ref-14" title="见本页参考文献第14条">[14]</a><a class="cite" href="#ref-22" title="见本页参考文献第22条">[22]</a><a class="cite" href="#ref-31" title="见本页参考文献第31条">[31]</a></td>
+                            <td data-label="优势">IP 起点明确，容易形成技术壁垒。</td>
+                            <td data-label="弱点">若没有客户和制造证据，专利会变成纸面资产。</td>
+                            <td data-label="对中国创业的含义">必须先做 freedom-to-operate 和许可条件核查，不能只看论文复现。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="模型">技术转移待产业方接手</td>
+                            <td data-label="机制">高校发布技术包、专利和应用场景，寻找许可或合作。</td>
+                            <td data-label="例子">Kent State / CSU adaptive LC optics KSU 356；UCF STARS patent。<a class="cite" href="#ref-39" title="见本页参考文献第39条">[39]</a><a class="cite" href="#ref-22" title="见本页参考文献第22条">[22]</a></td>
+                            <td data-label="优势">合作入口清楚，谈判对象明确。</td>
+                            <td data-label="弱点">技术转移文件常偏乐观，不等于客户验证。</td>
+                            <td data-label="对中国创业的含义">可以作为合作入口，但要先看样品、专利状态和可测指标。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="模型">企业赞助的学术研发</td>
+                            <td data-label="机制">大公司把近眼、光阀、LCOS、波导、主动 LC 透镜等问题外包或联合给高校。</td>
+                            <td data-label="例子">UCF 项目页中的 Apple、Meta、GoerTek、CSOT 线索；Kent/Reality Labs 5 cm 透镜论文。<a class="cite" href="#ref-7" title="见本页参考文献第7条">[7]</a><a class="cite" href="#ref-161" title="见本页参考文献第161条">[161]</a></td>
+                            <td data-label="优势">问题更接近真实系统要求。</td>
+                            <td data-label="弱点">成果可能进入企业内部，公开材料反而稀少。</td>
+                            <td data-label="对中国创业的含义">中国公司也需要锚定客户，但要避免沦为无偿定制开发。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="模型">战略收购和内部化</td>
+                            <td data-label="机制">平台公司买下稀缺光学能力、团队、专利或制造 know-how。</td>
+                            <td data-label="例子">Meta/ImagineOptix；Himax/Liqxtal。<a class="cite" href="#ref-13" title="见本页参考文献第13条">[13]</a><a class="cite" href="#ref-154" title="见本页参考文献第154条">[154]</a><a class="cite" href="#ref-157" title="见本页参考文献第157条">[157]</a><a class="cite" href="#ref-167" title="见本页参考文献第167条">[167]</a></td>
+                            <td data-label="优势">能把关键组件绑定到系统路线。</td>
+                            <td data-label="弱点">外部市场证据会变少，技术进展可能不公开。</td>
+                            <td data-label="对中国创业的含义">若创业目标是被战略收购，核心资产应是可验证的工艺和系统能力，不只是论文。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="模型">制造平台延伸</td>
+                            <td data-label="机制">已有显示、柔性电子、驱动 IC 或光学制造能力的平台公司，把产线能力延伸到 LC optics。</td>
+                            <td data-label="例子">FlexEnable 柔性 LC optics；Himax/Liqxtal LC drivers 和 optical components。<a class="cite" href="#ref-11" title="见本页参考文献第11条">[11]</a><a class="cite" href="#ref-12" title="见本页参考文献第12条">[12]</a><a class="cite" href="#ref-29" title="见本页参考文献第29条">[29]</a><a class="cite" href="#ref-30" title="见本页参考文献第30条">[30]</a><a class="cite" href="#ref-167" title="见本页参考文献第167条">[167]</a></td>
+                            <td data-label="优势">供应链、驱动、客户和可靠性体系可能复用。</td>
+                            <td data-label="弱点">&ldquo;能做显示&rdquo;不等于&ldquo;能做高像质透镜&rdquo;。</td>
+                            <td data-label="对中国创业的含义">中国的显示供应链有帮助，但必须补上光学计量、可靠性和系统校准。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="模型">应用创业</td>
+                            <td data-label="机制">围绕一个痛点组织 LC 透镜、传感、算法和整机。</td>
+                            <td data-label="例子">IXI 老花自动调焦眼镜；Deep Optics AR/VR 和 adaptive eyewear；PixelOptics 作为早期反例。<a class="cite" href="#ref-151" title="见本页参考文献第151条">[151]</a><a class="cite" href="#ref-33" title="见本页参考文献第33条">[33]</a><a class="cite" href="#ref-168" title="见本页参考文献第168条">[168]</a><a class="cite" href="#ref-171" title="见本页参考文献第171条">[171]</a><a class="cite" href="#ref-173" title="见本页参考文献第173条">[173]</a><a class="cite" href="#ref-174" title="见本页参考文献第174条">[174]</a><a class="cite" href="#ref-178" title="见本页参考文献第178条">[178]</a><a class="cite" href="#ref-184" title="见本页参考文献第184条">[184]</a></td>
+                            <td data-label="优势">目标清楚，融资故事清楚。</td>
+                            <td data-label="弱点">法规、佩戴体验、可靠性、电池、渠道、成本和资本结构可能比透镜本身更难。</td>
+                            <td data-label="对中国创业的含义">最适合小公司，但必须选择窄入口、可测里程碑和明确止损点。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="模型">早期产品发布后的失败闭环</td>
+                            <td data-label="机制">公司已经把产品推入眼镜渠道，但源头 IP、LC 制造、可靠性、售后、处方加工、价格、债务/流动性和二代产品商业化没有闭合。</td>
+                            <td data-label="例子">PixelOptics emPower。<a class="cite" href="#ref-168" title="见本页参考文献第168条">[168]</a>-<a class="cite" href="#ref-187" title="见本页参考文献第187条">[187]</a></td>
+                            <td data-label="优势">能把抽象风险变成具体审问：到底哪一环失败。</td>
+                            <td data-label="弱点">不能简单推出&ldquo;液晶眼镜不可能&rdquo;；只能说明发布和融资不是成功证据。</td>
+                            <td data-label="对中国创业的含义">中国方案必须先把 PixelOptics 当红队案例，逐项证明自己不会重演。</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>理想公司不是&ldquo;拥有一个液晶透镜专利&rdquo;的公司，而是能把一个窄应用做成闭环的公司。它必须同时有：可测的器件指标、可重复的工艺、明确客户、驱动和算法能力、可靠性测试、专利自由度、供应链、以及愿意付费的第一个场景。最可行的起步不是泛泛做&ldquo;AR/VR 液晶透镜平台&rdquo;，而是选一个能容忍液晶缺点、又强烈需要薄型可调光学的入口。每个入口都要回答六个问题：谁买，为什么现在买，现有方案哪里不够，液晶方案哪项指标不可替代，样品怎样被客户验收，失败时能否转向相邻市场。</p>
+                <div class="decision-highlight">
+                    <strong>主要结论</strong>
+                    <p>组织史给出的重点是：液晶透镜不是从论文自然长成公司的。它需要 IP、工艺、客户、制造平台和资本节奏同时接上。中国创业不能只拿高校样机，也不能只拿显示供应链；最小可行组织应当先把一个应用、一个客户验证表、一套计量能力和一张 FTO 清单连起来。最好是已经在相邻行业交付过类似最小产品的公司。</p>
+                </div>
+            </section>
+            <section id="china-path">
+                <h2>六、中国落地条件</h2>
+                <p>液晶镜片中国可以做，但不宜一开始做消费处方自动调焦眼镜。更合理的第一形态，是液晶光学器件、可调焦模组、驱动和测试闭环组成的部件公司，先服务 XR/近眼显示、工业成像、光学检测或显微成像等专业客户。<a class="cite" href="#ref-188" title="见本页参考文献第188条">[188]</a>-<a class="cite" href="#ref-200" title="见本页参考文献第200条">[200]</a></p>
+                <table class="responsive-rows">
+                    <caption>表十三 中国路径的已见事实与不能推出的结论</caption>
+                    <thead>
+                        <tr>
+                            <th>事实</th>
+                            <th>材料</th>
+                            <th>能说明什么</th>
+                            <th>不能说明什么</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="事实">中国有相关研究连续性</td>
+                            <td data-label="材料">北航显示与成像研究室列出液晶技术方向、液晶透镜阵列成果和&ldquo;大口径高光焦度液晶透镜&rdquo;等项目。<a class="cite" href="#ref-195" title="见本页参考文献第195条">[195]</a><a class="cite" href="#ref-196" title="见本页参考文献第196条">[196]</a></td>
+                            <td data-label="能说明什么">人才、课题和实验基础并非空白。</td>
+                            <td data-label="不能说明什么">不能证明已有可量产产品，也不能替代客户验证。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="事实">大中华区已有公司样本</td>
+                            <td data-label="材料">Himax/Liqxtal 文件和网页显示液晶光学元件、特殊功能眼镜、LC Lens Driver、LC geometric phase components 等方向。<a class="cite" href="#ref-167" title="见本页参考文献第167条">[167]</a><a class="cite" href="#ref-188" title="见本页参考文献第188条">[188]</a><a class="cite" href="#ref-189" title="见本页参考文献第189条">[189]</a></td>
+                            <td data-label="能说明什么">公司化不是空想，驱动、器件和眼镜方向已有参照物。</td>
+                            <td data-label="不能说明什么">公司网页仍是公司说法，不能证明出货、良率和客户导入。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="事实">眼镜标准边界明确，但电子液晶眼镜边界更宽</td>
+                            <td data-label="材料">GB/T 10810.1-2025、GB/T 13511.1-2025、GB/T 14214-2019 分别覆盖镜片、配装眼镜和眼镜架。<a class="cite" href="#ref-191" title="见本页参考文献第191条">[191]</a>-<a class="cite" href="#ref-193" title="见本页参考文献第193条">[193]</a></td>
+                            <td data-label="能说明什么">普通眼镜质量和验配有标准入口。</td>
+                            <td data-label="不能说明什么">电池、电子、驱动、清洁、防水、EMC、软件和可能的医疗器械属性仍需单列。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="事实">监管分类要按实际用途判断</td>
+                            <td data-label="材料">医疗器械分类目录实施通告强调按产品描述、预期用途和品名举例综合判定。<a class="cite" href="#ref-194" title="见本页参考文献第194条">[194]</a></td>
+                            <td data-label="能说明什么">产品宣传&ldquo;矫正、治疗、近视控制、老花改善&rdquo;时，不能只按普通消费电子处理。</td>
+                            <td data-label="不能说明什么">该材料没有直接给液晶电子眼镜定类，必须做专项分类意见。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="事实">中国专利空间并不干净</td>
+                            <td data-label="材料">深圳和 BOE 的液晶镜片/智能眼镜专利都已覆盖电控液晶镜片、等效变焦、菲涅尔结构和不同视力问题。<a class="cite" href="#ref-199" title="见本页参考文献第199条">[199]</a><a class="cite" href="#ref-200" title="见本页参考文献第200条">[200]</a></td>
+                            <td data-label="能说明什么">本土玩家早已想到眼镜路线，FTO 要前置。</td>
+                            <td data-label="不能说明什么">专利记录不证明产品成功，也不等于权利仍有效。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="事实">失败样本比成功故事更有用</td>
+                            <td data-label="材料">PixelOptics 有发布、渠道、融资、奖项、制造改造和破产材料。<a class="cite" href="#ref-168" title="见本页参考文献第168条">[168]</a>-<a class="cite" href="#ref-187" title="见本页参考文献第187条">[187]</a></td>
+                            <td data-label="能说明什么">自动调焦眼镜的难点不是&ldquo;有没有概念&rdquo;，而是可靠性、制造、服务和现金节奏。</td>
+                            <td data-label="不能说明什么">还缺法院完整文件、退货率、售后记录和 Gen2 测试材料。</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <table class="responsive-rows">
+                    <caption>表十四 中国落地的应用切入方式筛选</caption>
+                    <thead>
+                        <tr>
+                            <th>切入方式</th>
+                            <th>判断</th>
+                            <th>理由</th>
+                            <th>第一验证</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="切入方式">消费处方自动调焦眼镜</td>
+                            <td data-label="判断">不作为首选</td>
+                            <td data-label="理由">同时触碰光学、验配、电子、防水清洁、售后、监管和用户长期佩戴；PixelOptics 已证明&ldquo;能上市&rdquo;不等于&ldquo;能活&rdquo;。</td>
+                            <td data-label="第一验证">第三方光学检测、6个月佩戴可靠性、光学门店流程、分类意见、完整标准矩阵。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="切入方式">XR/近眼显示液晶光学模组</td>
+                            <td data-label="判断">可作为第一候选</td>
+                            <td data-label="理由">客户是专业买方，验证指标可写清：孔径、焦度、响应、雾度、效率、偏振、功耗和温漂。</td>
+                            <td data-label="第一验证">2-3家客户签样品评估协议，按同一测试表反馈。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="切入方式">工业成像/显微/检测可调焦模组</td>
+                            <td data-label="判断">可作为更稳的候选</td>
+                            <td data-label="理由">避开消费眼镜的验配和零售售后，客户愿意为可测量性能付费。</td>
+                            <td data-label="第一验证">机器视觉、显微或校准场景中拿到付费样机或联合开发订单。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="切入方式">材料或裸 LC cell 供应</td>
+                            <td data-label="判断">不宜单独创业</td>
+                            <td data-label="理由">离客户痛点太远，容易成为课题组或代工环节，不能掌握系统指标。</td>
+                            <td data-label="第一验证">除非已有稳定客户和不可替代工艺，否则不要只卖材料/裸片。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="切入方式">驱动 IC/控制板</td>
+                            <td data-label="判断">可作为能力，不宜孤立成公司</td>
+                            <td data-label="理由">Liqxtal/Himax 已把 LQ001 一类驱动和 LC 光学器件放在一起讲；驱动应服务器件闭环。<a class="cite" href="#ref-189" title="见本页参考文献第189条">[189]</a></td>
+                            <td data-label="第一验证">驱动曲线、功耗、温升、EMI 和响应时间同时达标。</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <table class="responsive-rows">
+                    <caption>表十五 中国落地的工程工作流和阶段目标</caption>
+                    <thead>
+                        <tr>
+                            <th>工作流</th>
+                            <th>核心人员</th>
+                            <th>设备/场地</th>
+                            <th>0-6个月</th>
+                            <th>12-18个月验证目标</th>
+                            <th>停止条件</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="工作流">光学路线</td>
+                            <td data-label="核心人员">光学架构、液晶器件、应用工程</td>
+                            <td data-label="设备/场地">光学设计软件、波前/干涉测试、客户规格接口</td>
+                            <td data-label="0-6个月">锁定一个应用和指标，不同时讲眼镜、AR、车载、医疗。</td>
+                            <td data-label="12-18个月验证目标">完成3批样品，指标能解释取舍。</td>
+                            <td data-label="停止条件">两轮设计后仍不能满足客户最低指标。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="工作流">LC cell 和工艺</td>
+                            <td data-label="核心人员">液晶材料、工艺工程、洁净室技术员</td>
+                            <td data-label="设备/场地">ITO/电极加工、取向、封装、cell gap 测量、洁净室或合作产线</td>
+                            <td data-label="0-6个月">做小批量重复性，不追求大产线。</td>
+                            <td data-label="12-18个月验证目标">30片以上样品有可统计的良率、雾度、焦度、响应和漏液/密封记录。</td>
+                            <td data-label="停止条件">批间差异无法收敛。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="工作流">测试和数据</td>
+                            <td data-label="核心人员">光学测试、数据工程、可靠性工程</td>
+                            <td data-label="设备/场地">波前、MTF、雾度/透过率、示波器、温湿度箱、原始数据仓库</td>
+                            <td data-label="0-6个月">先建 SOP 和原始日志，再写结论。</td>
+                            <td data-label="12-18个月验证目标">每个核心指标都有方法、单位、不确定度和样本数。</td>
+                            <td data-label="停止条件">同一样品换人或换实验室不能复现。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="工作流">驱动和控制</td>
+                            <td data-label="核心人员">电子、固件、液晶器件联调</td>
+                            <td data-label="设备/场地">高压/可调频驱动、电源、热测试、EMI 预扫</td>
+                            <td data-label="0-6个月">把电压、频率、功耗、温升和响应作为同一张表。</td>
+                            <td data-label="12-18个月验证目标">驱动板和 cell 作为客户可测试模组交付。</td>
+                            <td data-label="停止条件">功耗、热、体积或EMI不能进入目标系统。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="工作流">IP/标准/客户</td>
+                            <td data-label="核心人员">专利律师、法规顾问、产品负责人、BD</td>
+                            <td data-label="设备/场地">CNIPA/USPTO/WIPO/EPO 检索、标准全文、检测机构、客户样品协议</td>
+                            <td data-label="0-6个月">先画专利和标准地图，再对外宣称应用。</td>
+                            <td data-label="12-18个月验证目标">至少一个付费或书面客户评估，FTO 和标准矩阵不阻断。</td>
+                            <td data-label="停止条件">无客户测试、无FTO、无分类意见仍继续融资扩产。</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <table class="responsive-rows">
+                    <caption>表十六 中国落地的早期风险和杀停条件</caption>
+                    <thead>
+                        <tr>
+                            <th>风险</th>
+                            <th>早期信号</th>
+                            <th>处理方式</th>
+                            <th>杀停条件</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="风险">技术路线不闭合</td>
+                            <td data-label="早期信号">孔径、焦度、雾度、响应、偏振、功耗只能满足一两个。</td>
+                            <td data-label="处理方式">同一指标表比较路线，最多两轮设计迭代。</td>
+                            <td data-label="杀停条件">仍达不到客户最低指标。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="风险">消费眼镜过早上市</td>
+                            <td data-label="早期信号">展会效果好，但清洁、防水、验配、售后和退换货不可控。</td>
+                            <td data-label="处理方式">先做专业客户模组，不做零售眼镜。</td>
+                            <td data-label="杀停条件">没有第三方可靠性和门店流程数据。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="风险">FTO 被卡</td>
+                            <td data-label="早期信号">BOE、Liqxtal、PixelOptics、LensVector、UCF 等专利覆盖核心结构。</td>
+                            <td data-label="处理方式">开题就做 CNIPA/USPTO/WIPO/EPO claim chart。</td>
+                            <td data-label="杀停条件">核心结构无法授权或绕开。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="风险">标准和监管遗漏</td>
+                            <td data-label="早期信号">只测光学样品，不测电池、EMC、清洁、防水、眼镜架和验配。</td>
+                            <td data-label="处理方式">把普通眼镜、电子产品、医疗器械可能性分成三张表。</td>
+                            <td data-label="杀停条件">无法确定产品分类和检测路径。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="风险">客户验证为空</td>
+                            <td data-label="早期信号">客户说&ldquo;有兴趣&rdquo;，但不给测试表、不付样品费、没有工程负责人。</td>
+                            <td data-label="处理方式">把书面评估协议作为融资里程碑。</td>
+                            <td data-label="杀停条件">12个月内没有付费或书面样品评估。</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>能成功的中国公司，不是&ldquo;做液晶透镜平台&rdquo;的公司，而是把一个场景拆成可测指标，并把液晶器件、驱动、封装、测试、FTO、标准和客户评估放在同一个工程闭环里的公司。高校和研究所提供原理、人才和部分实验能力；公司必须自己掌握规格、数据、客户和产品责任。</p>
+                <div class="decision-highlight">
+                    <strong>主要结论</strong>
+                    <p>中国路径的重点是先缩小入口，而不是先放大叙事。最合理的起点不是消费处方自动调焦眼镜，而是专业客户可测的 LC 光学模组。FTO、标准、监管、客户样品协议和自建计量能力没有同时出现前，不能把&ldquo;中国能做&rdquo;写成&ldquo;中国值得大规模投入&rdquo;。</p>
+                </div>
+            </section>
+            <section id="ideal-company">
+                <h2>七，最后判断：什么样的公司能做成</h2>
+                <p>最后只回答一件事：如果液晶透镜值得做，什么样的公司最可能做成。这里不再重复技术路线，而把前面几章的筛子合并成公司画像。</p>
+                <ul>
+                    <li>如果液晶透镜值得做，成功公司应当长什么样？</li>
+                    <li>它应该从哪一个应用和技术选项切入，而不是泛泛做&ldquo;液晶透镜平台&rdquo;？</li>
+                    <li>它必须自己掌握什么能力，哪些可以外包、合作或授权？</li>
+                    <li>它和高校、研究所、供应商、客户之间应该怎样组织研发？</li>
+                    <li>什么样的公司即使概念好，也大概率做不成？</li>
+                </ul>
+                <table class="responsive-rows">
+                    <caption>表十七 理想公司的能力画像和危险信号</caption>
+                    <thead>
+                        <tr>
+                            <th>维度</th>
+                            <th>成功公司应具备</th>
+                            <th>危险信号</th>
+                            <th>依据章节</th>
+                            <th>需补证据</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="维度">切入点</td>
+                            <td data-label="成功公司应具备">选择一个指标痛点明确、客户验证路径短的细分应用。</td>
+                            <td data-label="危险信号">一开始就声称覆盖手机、AR、医疗、车载、激光等所有市场。</td>
+                            <td data-label="依据章节">一、六、七</td>
+                            <td data-label="需补证据">客户书面评估协议和80行以上技术指标数据。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="维度">技术能力</td>
+                            <td data-label="成功公司应具备">掌握器件设计、驱动、封装和测试中的关键闭环，能用数据解释取舍。</td>
+                            <td data-label="危险信号">只有材料或概念样机，没有可靠性、重复性和系统测试能力。</td>
+                            <td data-label="依据章节">一、二、七、八</td>
+                            <td data-label="需补证据">波前、MTF、雾度、响应、驱动、电热和可靠性原始日志。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="维度">研发组织</td>
+                            <td data-label="成功公司应具备">和高校/研究所保持明确分工：机构供给原理和人才，公司负责工程化和客户验证。</td>
+                            <td data-label="危险信号">长期停留在课题合作，没有产品负责人、客户项目和试产节奏。</td>
+                            <td data-label="依据章节">三、五、七</td>
+                            <td data-label="需补证据">NSFC/CNKI 项目输出、合作协议、前景/背景 IP 边界。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="维度">商业验证</td>
+                            <td data-label="成功公司应具备">先拿到样品测试、设计导入或小批量验证，再扩大融资和产线投入。</td>
+                            <td data-label="危险信号">用新闻稿、展会和融资叙事代替客户验证。</td>
+                            <td data-label="依据章节">四、六、七</td>
+                            <td data-label="需补证据">客户测试表、付费样机、复购或设计导入证据。</td>
+                        </tr>
+                        <tr>
+                            <td data-label="维度">中国条件</td>
+                            <td data-label="成功公司应具备">清楚列出国内可得供应链、不可得环节、设备成本、IP风险和认证路径。</td>
+                            <td data-label="危险信号">笼统说&ldquo;国产替代空间大&rdquo;，但没有具体环节和成本表。</td>
+                            <td data-label="依据章节">七、八</td>
+                            <td data-label="需补证据">CNIPA FTO、标准全文、检测报价、监管分类意见、供应商报价。</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p><b>当前最可检验的公司假设是：一家会成功的液晶透镜公司，应先做专业客户可测的 LC 光学模组，而不是先做消费处方眼镜；它的核心资产不是单个样机，而是器件、驱动、封装、测试、FTO、标准和客户评估构成的闭环。12个月内如果没有重复样品数据、FTO 初判、标准矩阵和至少一个客户书面评估，应停止或转向。</b></p>
+                <div class="decision-highlight">
+                    <strong>主要结论</strong>
+                    <p>理想公司不是单点发明公司，而是集团型平台：能把客户规格、液晶器件、驱动、封装、测试、FTO、标准、供应链、资金节奏和售后责任接成一个闭环。它可以从小入口开始，但不能只靠小团队的单点巧思活下去。</p>
+                </div>
+            </section>
+            <section id="references">
+                <h2>参考文献</h2>
+                <p>正文内部编号只用于后台追踪；本节面向读者只保留整理后的引用行、URL 和访问日期，不显示格式标签、缺字段、阅读状态、可信度分层或许可说明。</p>
+                <ol class="reference-list">
+                    <li id="ref-2" value="2">
+                        <p class="ana-reference">Fast-Response Liquid Crystal Microlens. Available at: https://www.mdpi.com/2072-666X/5/2/300. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.mdpi.com/2072-666X/5/2/300">https://www.mdpi.com/2072-666X/5/2/300</a></p>
+                    </li>
+                    <li id="ref-3" value="3">
+                        <p class="ana-reference">Liquid crystal lens with concentric electrodes and inter-electrode resistors. Available at: https://doi.org/10.1080/21680396.2014.974697. Accessed 2026-05-23.</p>
+                        <p><a href="https://doi.org/10.1080/21680396.2014.974697">https://doi.org/10.1080/21680396.2014.974697</a></p>
+                    </li>
+                    <li id="ref-5" value="5">
+                        <p class="ana-reference">液晶变焦透镜在XR近眼显示系统中的应用（特邀）. Available at: https://www.researching.cn/ArticlePdf/m00002/2024/61/2/0211014.pdf. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.researching.cn/ArticlePdf/m00002/2024/61/2/0211014.pdf">https://www.researching.cn/ArticlePdf/m00002/2024/61/2/0211014.pdf</a></p>
+                    </li>
+                    <li id="ref-6" value="6">
+                        <p class="ana-reference">Adaptive liquid crystal lenses. Available at: https://patents.google.com/patent/US6859333B1/en. Accessed 2026-05-23.</p>
+                        <p><a href="https://patents.google.com/patent/US6859333B1/en">https://patents.google.com/patent/US6859333B1/en</a></p>
+                    </li>
+                    <li id="ref-7" value="7">
+                        <p class="ana-reference">Shin-Tson Wu - Florida ExpertNet. Available at: https://expertnet.org/index.cfm?fuseaction=experts.details&amp;id=119466. Accessed 2026-05-23.</p>
+                        <p><a href="https://expertnet.org/index.cfm?fuseaction=experts.details&amp;id=119466">https://expertnet.org/index.cfm?fuseaction=experts.details&amp;id=119466</a></p>
+                    </li>
+                    <li id="ref-8" value="8">
+                        <p class="ana-reference">Projects - 显示与成像研究室. Available at: https://idlab.buaa.edu.cn/en/Research_Areas/Projects.htm. Accessed 2026-05-23.</p>
+                        <p><a href="https://idlab.buaa.edu.cn/en/Research_Areas/Projects.htm">https://idlab.buaa.edu.cn/en/Research_Areas/Projects.htm</a></p>
+                    </li>
+                    <li id="ref-9" value="9">
+                        <p class="ana-reference">LensVector Company 2020. Available at: https://lensvector.com/company/. Accessed 2026-05-23.</p>
+                        <p><a href="https://lensvector.com/company/">https://lensvector.com/company/</a></p>
+                    </li>
+                    <li id="ref-10" value="10">
+                        <p class="ana-reference">LensVector About. Available at: https://lensvector.com/about/. Accessed 2026-05-23.</p>
+                        <p><a href="https://lensvector.com/about/">https://lensvector.com/about/</a></p>
+                    </li>
+                    <li id="ref-11" value="11">
+                        <p class="ana-reference">Liqxtal Technology Inc. Available at: https://www.himax.com.tw/products/liqxtal-technology/. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.himax.com.tw/products/liqxtal-technology/">https://www.himax.com.tw/products/liqxtal-technology/</a></p>
+                    </li>
+                    <li id="ref-12" value="12">
+                        <p class="ana-reference">Himax and Liqxtal Technology to Showcase Liquid Crystal Innovations at CES 2025. Available at: https://www.himax.com.tw/wp-content/uploads/2024/12/PR-Himax-and-Liqxtal-Technology-to-Showcase-Breakthrough-Liquid-Crystal-Innovations-at-CES-2025-Final.pdf. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.himax.com.tw/wp-content/uploads/2024/12/PR-Himax-and-Liqxtal-Technology-to-Showcase-Breakthrough-Liquid-Crystal-Innovations-at-CES-2025-Final.pdf">https://www.himax.com.tw/wp-content/uploads/2024/12/PR-Himax-and-Liqxtal-Technology-to-Showcase-Breakthrough-Liquid-Crystal-Innovations-at-CES-2025-Final.pdf</a></p>
+                    </li>
+                    <li id="ref-13" value="13">
+                        <p class="ana-reference">Meta acquires VR and AR optics technology company ImagineOptix. Available at: https://siliconangle.com/2021/12/21/meta-acquired-vr-ar-optics-technology-company-imagineoptix/. Accessed 2026-05-23.</p>
+                        <p><a href="https://siliconangle.com/2021/12/21/meta-acquired-vr-ar-optics-technology-company-imagineoptix/">https://siliconangle.com/2021/12/21/meta-acquired-vr-ar-optics-technology-company-imagineoptix/</a></p>
+                    </li>
+                    <li id="ref-14" value="14">
+                        <p class="ana-reference">WO2010006420A1 Liquid crystal lens using surface programming. Available at: https://patents.google.com/patent/WO2010006420A1/en. Accessed 2026-05-23.</p>
+                        <p><a href="https://patents.google.com/patent/WO2010006420A1/en">https://patents.google.com/patent/WO2010006420A1/en</a></p>
+                    </li>
+                    <li id="ref-15" value="15">
+                        <p class="ana-reference">Focus tunable lenses - Optotune. Available at: https://www.optotune.com/products/focus-tunable-lenses/. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.optotune.com/products/focus-tunable-lenses/">https://www.optotune.com/products/focus-tunable-lenses/</a></p>
+                    </li>
+                    <li id="ref-19" value="19">
+                        <p class="ana-reference">Dual-layer electrode-driven liquid crystal lens with electrically tunable focal length and focal plane. Available at: https://www.sciencedirect.com/science/article/pii/S0030401817311148. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.sciencedirect.com/science/article/pii/S0030401817311148">https://www.sciencedirect.com/science/article/pii/S0030401817311148</a></p>
+                    </li>
+                    <li id="ref-22" value="22">
+                        <p class="ana-reference">Adaptive Liquid Crystal Lenses - UCF STARS. Available at: https://stars.library.ucf.edu/patents/8/. Accessed 2026-05-23.</p>
+                        <p><a href="https://stars.library.ucf.edu/patents/8/">https://stars.library.ucf.edu/patents/8/</a></p>
+                    </li>
+                    <li id="ref-23" value="23">
+                        <p class="ana-reference">Development of liquid crystal multi-element wavefront correctors with modal response. Available at: https://cordis.europa.eu/project/id/INTAS-1999-00523. Accessed 2026-05-23.</p>
+                        <p><a href="https://cordis.europa.eu/project/id/INTAS-1999-00523">https://cordis.europa.eu/project/id/INTAS-1999-00523</a></p>
+                    </li>
+                    <li id="ref-26" value="26">
+                        <p class="ana-reference">Challenges, Solutions and Applications of Liquid Crystal Lenses. Available at: https://www.phys.ufl.edu/~miao/0605.pdf. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.phys.ufl.edu/~miao/0605.pdf">https://www.phys.ufl.edu/~miao/0605.pdf</a></p>
+                    </li>
+                    <li id="ref-28" value="28">
+                        <p class="ana-reference">Electrically actuated varifocal lens based on liquid-crystal-embedded dielectric metasurfaces. Available at: https://arxiv.org/abs/2101.09325. Accessed 2026-05-23.</p>
+                        <p><a href="https://arxiv.org/abs/2101.09325">https://arxiv.org/abs/2101.09325</a></p>
+                    </li>
+                    <li id="ref-29" value="29">
+                        <p class="ana-reference">Tunable Lenses for AR/VR and Smart Glasses - FlexEnable. Available at: https://www.flexenable.com/applications/tunable-lenses-for-ar-vr-and-smart-glasses/. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.flexenable.com/applications/tunable-lenses-for-ar-vr-and-smart-glasses/">https://www.flexenable.com/applications/tunable-lenses-for-ar-vr-and-smart-glasses/</a></p>
+                    </li>
+                    <li id="ref-30" value="30">
+                        <p class="ana-reference">Bioplastic tunable liquid crystal lenses for dynamic focus in virtual and augmented reality. Available at: https://www.jstage.jst.go.jp/article/transele/advpub/0/advpub_2024DIS0002/_article/-char/ja. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.jstage.jst.go.jp/article/transele/advpub/0/advpub_2024DIS0002/_article/-char/ja">https://www.jstage.jst.go.jp/article/transele/advpub/0/advpub_2024DIS0002/_article/-char/ja</a></p>
+                    </li>
+                    <li id="ref-31" value="31">
+                        <p class="ana-reference">Patents - LensVector. Available at: https://lensvector.com/patents/. Accessed 2026-05-23.</p>
+                        <p><a href="https://lensvector.com/patents/">https://lensvector.com/patents/</a></p>
+                    </li>
+                    <li id="ref-33" value="33">
+                        <p class="ana-reference">Deep Optics Shows First Demo of New AR/VR Lenses. Available at: https://www.prnewswire.com/news-releases/deep-optics-shows-first-demo-of-new-arvr-lenses-300465217.html. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.prnewswire.com/news-releases/deep-optics-shows-first-demo-of-new-arvr-lenses-300465217.html">https://www.prnewswire.com/news-releases/deep-optics-shows-first-demo-of-new-arvr-lenses-300465217.html</a></p>
+                    </li>
+                    <li id="ref-34" value="34">
+                        <p class="ana-reference">Tunable Lens Technology - LirOptic. Available at: https://liroptic.squarespace.com/lens-technology. Accessed 2026-05-23.</p>
+                        <p><a href="https://liroptic.squarespace.com/lens-technology">https://liroptic.squarespace.com/lens-technology</a></p>
+                    </li>
+                    <li id="ref-39" value="39">
+                        <p class="ana-reference">Kent State University tunable liquid crystal lens technology transfer document. Available at: https://www.csus.edu/experience/innovation-creativity/oried/innovation-technology-transfer/_internal/documents/ksu-356-ncd-final.pdf. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.csus.edu/experience/innovation-creativity/oried/innovation-technology-transfer/_internal/documents/ksu-356-ncd-final.pdf">https://www.csus.edu/experience/innovation-creativity/oried/innovation-technology-transfer/_internal/documents/ksu-356-ncd-final.pdf</a></p>
+                    </li>
+                    <li id="ref-40" value="40">
+                        <p class="ana-reference">Adaptive modally addressed liquid crystal lenses. Available at: https://doi.org/10.1117/12.562359. Accessed 2026-05-23.</p>
+                        <p><a href="https://doi.org/10.1117/12.562359">https://doi.org/10.1117/12.562359</a></p>
+                    </li>
+                    <li id="ref-96" value="96">
+                        <p class="ana-reference">Optically Controllable Transflective Fresnel Lens in Azobenzene-Doped Cholesteric Liquid Crystals Using a Sagnac Interferometer. Available at: https://doi.org/10.1143/apex.5.021701. Accessed 2026-05-23.</p>
+                        <p><a href="https://doi.org/10.1143/apex.5.021701">https://doi.org/10.1143/apex.5.021701</a></p>
+                    </li>
+                    <li id="ref-150" value="150">
+                        <p class="ana-reference">Optically controllable and focus-tunable Fresnel lens in azo-dye-doped liquid crystals using a Sagnac interferometer. Available at: https://doi.org/10.1364/ol.36.001311. Accessed 2026-05-23.</p>
+                        <p><a href="https://doi.org/10.1364/ol.36.001311">https://doi.org/10.1364/ol.36.001311</a></p>
+                    </li>
+                    <li id="ref-151" value="151">
+                        <p class="ana-reference">IXI raises $36.5M from Amazon and others to bring autofocus to prescription glasses. Available at: https://techcrunch.com/2025/04/28/ixi-raises-36-5m-from-amazon-and-more-to-bring-the-concept-of-autofocus-to-prescription-glasses/. Accessed 2026-05-23.</p>
+                        <p><a href="https://techcrunch.com/2025/04/28/ixi-raises-36-5m-from-amazon-and-more-to-bring-the-concept-of-autofocus-to-prescription-glasses/">https://techcrunch.com/2025/04/28/ixi-raises-36-5m-from-amazon-and-more-to-bring-the-concept-of-autofocus-to-prescription-glasses/</a></p>
+                    </li>
+                    <li id="ref-154" value="154">
+                        <p class="ana-reference">ImagineOptix acquired by Meta on 12/18/2021 - Gaebler M&amp;A Database. Available at: https://www.gaebler.com/VC-Funding-0FE4DDD4-531A-44E5-9C7A-3B6992866D30-ImagineOptix-12-18-2021. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.gaebler.com/VC-Funding-0FE4DDD4-531A-44E5-9C7A-3B6992866D30-ImagineOptix-12-18-2021">https://www.gaebler.com/VC-Funding-0FE4DDD4-531A-44E5-9C7A-3B6992866D30-ImagineOptix-12-18-2021</a></p>
+                    </li>
+                    <li id="ref-157" value="157">
+                        <p class="ana-reference">Exclusive: Imagine Optix Bought By Meta - KGOnTech. Available at: https://kguttag.com/2021/12/17/exclusive-imagine-optix-bought-by-meta-half-dome-3s-varifocal-tech-meta-valve-and-apple-on-collision-course/. Accessed 2026-05-23.</p>
+                        <p><a href="https://kguttag.com/2021/12/17/exclusive-imagine-optix-bought-by-meta-half-dome-3s-varifocal-tech-meta-valve-and-apple-on-collision-course/">https://kguttag.com/2021/12/17/exclusive-imagine-optix-bought-by-meta-half-dome-3s-varifocal-tech-meta-valve-and-apple-on-collision-course/</a></p>
+                    </li>
+                    <li id="ref-158" value="158">
+                        <p class="ana-reference">CES &amp; AR/VR/MR Pt. 4 - FlexEnable&rsquo;s Dimming, Electronic Lenses, &amp; Curved LCDs. Available at: https://kguttag.com/2023/02/23/ces-ar-vr-mr-pt-4-flexenables-dimming-electronic-lenses-curved-lcds/. Accessed 2026-05-23.</p>
+                        <p><a href="https://kguttag.com/2023/02/23/ces-ar-vr-mr-pt-4-flexenables-dimming-electronic-lenses-curved-lcds/">https://kguttag.com/2023/02/23/ces-ar-vr-mr-pt-4-flexenables-dimming-electronic-lenses-curved-lcds/</a></p>
+                    </li>
+                    <li id="ref-161" value="161">
+                        <p class="ana-reference">Optical performance characterization of 5 cm aperture continuous focus tunable LC lens for AR/VR/3D HMDs. Available at: https://displaydaily.com/wp-content/uploads/2022/05/16-1.pdf. Accessed 2026-05-23.</p>
+                        <p><a href="https://displaydaily.com/wp-content/uploads/2022/05/16-1.pdf">https://displaydaily.com/wp-content/uploads/2022/05/16-1.pdf</a></p>
+                    </li>
+                    <li id="ref-162" value="162">
+                        <p class="ana-reference">Advanced liquid crystal devices for AR/VR displays: principles and applications. Available at: https://www.nature.com/articles/s41377-022-00851-3. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.nature.com/articles/s41377-022-00851-3">https://www.nature.com/articles/s41377-022-00851-3</a></p>
+                    </li>
+                    <li id="ref-163" value="163">
+                        <p class="ana-reference">Achromatic diffractive liquid-crystal optics for virtual reality displays. Available at: https://www.nature.com/articles/s41377-023-01254-8. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.nature.com/articles/s41377-023-01254-8">https://www.nature.com/articles/s41377-023-01254-8</a></p>
+                    </li>
+                    <li id="ref-164" value="164">
+                        <p class="ana-reference">Optics of AR/VR using liquid crystals. Available at: https://www.tandfonline.com/doi/full/10.1080/15421406.2024.2379694. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.tandfonline.com/doi/full/10.1080/15421406.2024.2379694">https://www.tandfonline.com/doi/full/10.1080/15421406.2024.2379694</a></p>
+                    </li>
+                    <li id="ref-165" value="165">
+                        <p class="ana-reference">Adaptive modally addressed liquid crystal lenses - University of Edinburgh Research Explorer. Available at: https://www.research.ed.ac.uk/en/publications/adaptive-modally-addressed-liquid-crystal-lenses/. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.research.ed.ac.uk/en/publications/adaptive-modally-addressed-liquid-crystal-lenses/">https://www.research.ed.ac.uk/en/publications/adaptive-modally-addressed-liquid-crystal-lenses/</a></p>
+                    </li>
+                    <li id="ref-167" value="167">
+                        <p class="ana-reference">Himax Technologies 2017 Form 20-F Liqxtal acquisition note. Available at: https://www.himax.com/wp-content/uploads/2018/03/tv488580_Himax-Technologies-Inc._20-F-AS-FILED.pdf. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.himax.com/wp-content/uploads/2018/03/tv488580_Himax-Technologies-Inc._20-F-AS-FILED.pdf">https://www.himax.com/wp-content/uploads/2018/03/tv488580_Himax-Technologies-Inc._20-F-AS-FILED.pdf</a></p>
+                    </li>
+                    <li id="ref-168" value="168">
+                        <p class="ana-reference">PixelOptics Officially Launches emPower! Electronic Eyeglasses at Vision Expo East. Available at: https://www.prnewswire.com/news-releases/pixeloptics-officially-launches-empower-electronic-eyeglasses-at-vision-expo-east-118230984.html. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.prnewswire.com/news-releases/pixeloptics-officially-launches-empower-electronic-eyeglasses-at-vision-expo-east-118230984.html">https://www.prnewswire.com/news-releases/pixeloptics-officially-launches-empower-electronic-eyeglasses-at-vision-expo-east-118230984.html</a></p>
+                    </li>
+                    <li id="ref-169" value="169">
+                        <p class="ana-reference">US Optical first to manufacture PixelOptics auto-focusing eyeglasses. Available at: https://www.laserfocusworld.com/optics/article/16563115/us-optical-first-to-manufacture-pixeloptics-auto-focusing-eyeglasses. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.laserfocusworld.com/optics/article/16563115/us-optical-first-to-manufacture-pixeloptics-auto-focusing-eyeglasses">https://www.laserfocusworld.com/optics/article/16563115/us-optical-first-to-manufacture-pixeloptics-auto-focusing-eyeglasses</a></p>
+                    </li>
+                    <li id="ref-170" value="170">
+                        <p class="ana-reference">US7728949B2 Electro-active lens. Available at: https://patents.google.com/patent/US7728949B2/en. Accessed 2026-05-23.</p>
+                        <p><a href="https://patents.google.com/patent/US7728949B2/en">https://patents.google.com/patent/US7728949B2/en</a></p>
+                    </li>
+                    <li id="ref-171" value="171">
+                        <p class="ana-reference">Burdened With Debt, PixelOptics Files Chapter 7. Available at: https://www.visionmonday.com/latest-news/article/burdened-with-debt-pixeloptics-files-chapter-7. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.visionmonday.com/latest-news/article/burdened-with-debt-pixeloptics-files-chapter-7">https://www.visionmonday.com/latest-news/article/burdened-with-debt-pixeloptics-files-chapter-7</a></p>
+                    </li>
+                    <li id="ref-172" value="172">
+                        <p class="ana-reference">PixelOptics, Inc. Delaware Bankruptcy Court case 1:13-bk-12875. Available at: https://www.inforuptcy.com/browse-filings/delaware-bankruptcy-court/1%3A13-bk-12875/bankruptcy-case-pixeloptics-inc. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.inforuptcy.com/browse-filings/delaware-bankruptcy-court/1%3A13-bk-12875/bankruptcy-case-pixeloptics-inc">https://www.inforuptcy.com/browse-filings/delaware-bankruptcy-court/1%3A13-bk-12875/bankruptcy-case-pixeloptics-inc</a></p>
+                    </li>
+                    <li id="ref-173" value="173">
+                        <p class="ana-reference">Safeguard Scientifics 2015 Form 10-K PixelOptics impairment and bankruptcy note. Available at: https://www.sec.gov/Archives/edgar/data/86115/000008611516000121/sfe201510k.htm. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.sec.gov/Archives/edgar/data/86115/000008611516000121/sfe201510k.htm">https://www.sec.gov/Archives/edgar/data/86115/000008611516000121/sfe201510k.htm</a></p>
+                    </li>
+                    <li id="ref-174" value="174">
+                        <p class="ana-reference">PixelOptics Closes $45 Million Financing. Available at: https://ir.horizontechfinance.com/static-files/b70d3d0e-f276-42b7-ba6b-53d15577e8e8. Accessed 2026-05-23.</p>
+                        <p><a href="https://ir.horizontechfinance.com/static-files/b70d3d0e-f276-42b7-ba6b-53d15577e8e8">https://ir.horizontechfinance.com/static-files/b70d3d0e-f276-42b7-ba6b-53d15577e8e8</a></p>
+                    </li>
+                    <li id="ref-175" value="175">
+                        <p class="ana-reference">How TTP helped PixelOptics innovate a switchable ophthalmic lens. Available at: https://www.ttp.com/case-studies/switchable-ophthalmic-lens-with-pixeloptics. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.ttp.com/case-studies/switchable-ophthalmic-lens-with-pixeloptics">https://www.ttp.com/case-studies/switchable-ophthalmic-lens-with-pixeloptics</a></p>
+                    </li>
+                    <li id="ref-176" value="176">
+                        <p class="ana-reference">Optical Scientists Develop Switchable Focus Eyeglass Lenses. Available at: https://www.sciencedaily.com/releases/2006/04/060404203700.htm. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.sciencedaily.com/releases/2006/04/060404203700.htm">https://www.sciencedaily.com/releases/2006/04/060404203700.htm</a></p>
+                    </li>
+                    <li id="ref-177" value="177">
+                        <p class="ana-reference">PixelOptics Announces Distribution Partnership with Nine Laboratories. Available at: https://www.prnewswire.com/news-releases/pixeloptics-announces-distribution-partnership-with-nine-laboratories-well-positioned-for-successful-launch-of-empower-in-the-southeast-118230994.html. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.prnewswire.com/news-releases/pixeloptics-announces-distribution-partnership-with-nine-laboratories-well-positioned-for-successful-launch-of-empower-in-the-southeast-118230994.html">https://www.prnewswire.com/news-releases/pixeloptics-announces-distribution-partnership-with-nine-laboratories-well-positioned-for-successful-launch-of-empower-in-the-southeast-118230994.html</a></p>
+                    </li>
+                    <li id="ref-178" value="178">
+                        <p class="ana-reference">PixelOptics Re-Emerges With Plan to Introduce Second Generation of Empower Eyewear. Available at: https://www.visionmonday.com/article/pixeloptics-re-emerges-with-plan-to-introduce-second-generation-of-empower-eyewear-39550/. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.visionmonday.com/article/pixeloptics-re-emerges-with-plan-to-introduce-second-generation-of-empower-eyewear-39550/">https://www.visionmonday.com/article/pixeloptics-re-emerges-with-plan-to-introduce-second-generation-of-empower-eyewear-39550/</a></p>
+                    </li>
+                    <li id="ref-179" value="179">
+                        <p class="ana-reference">Safeguard Scientifics 2011 Form 10-K PixelOptics investment note. Available at: https://www.annualreports.com/HostedData/AnnualReportArchive/s/NYSE_SFE_2011.pdf. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.annualreports.com/HostedData/AnnualReportArchive/s/NYSE_SFE_2011.pdf">https://www.annualreports.com/HostedData/AnnualReportArchive/s/NYSE_SFE_2011.pdf</a></p>
+                    </li>
+                    <li id="ref-180" value="180">
+                        <p class="ana-reference">Horizon Technology Finance completed acquisition of substantially all assets of PixelOptics. Available at: https://www.marketscreener.com/quote/stock/THE-CARLYLE-GROUP-INC-10531255/news/Horizon-Technology-Finance-Corporation-fund-of-Horizon-Technology-Finance-Management-LLC-complete-38832529/. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.marketscreener.com/quote/stock/THE-CARLYLE-GROUP-INC-10531255/news/Horizon-Technology-Finance-Corporation-fund-of-Horizon-Technology-Finance-Management-LLC-complete-38832529/">https://www.marketscreener.com/quote/stock/THE-CARLYLE-GROUP-INC-10531255/news/Horizon-Technology-Finance-Corporation-fund-of-Horizon-Technology-Finance-Management-LLC-complete-38832529/</a></p>
+                    </li>
+                    <li id="ref-181" value="181">
+                        <p class="ana-reference">emPower! from PixelOptics, Inc. Named a 2012 R&amp;D 100 Award Winner. Available at: https://www.biospace.com/empower-from-pixeloptics-inc-named-a-2012-r-and-d-100-award-winner. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.biospace.com/empower-from-pixeloptics-inc-named-a-2012-r-and-d-100-award-winner">https://www.biospace.com/empower-from-pixeloptics-inc-named-a-2012-r-and-d-100-award-winner</a></p>
+                    </li>
+                    <li id="ref-182" value="182">
+                        <p class="ana-reference">PixelOptics&apos; emPower Wins Gold Edison Award. Available at: https://www.visionmonday.com/latest-news/article/pixeloptics-empower-wins-gold-edison-award-33908/. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.visionmonday.com/latest-news/article/pixeloptics-empower-wins-gold-edison-award-33908/">https://www.visionmonday.com/latest-news/article/pixeloptics-empower-wins-gold-edison-award-33908/</a></p>
+                    </li>
+                    <li id="ref-183" value="183">
+                        <p class="ana-reference">Push a Button, Change Your Eyeglass Prescription. Available at: https://www.pcworld.com/article/499950/push_a_button_change_your_prescription.html. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.pcworld.com/article/499950/push_a_button_change_your_prescription.html">https://www.pcworld.com/article/499950/push_a_button_change_your_prescription.html</a></p>
+                    </li>
+                    <li id="ref-184" value="184">
+                        <p class="ana-reference">Electronic eyeglasses: Touch of finger changes prescription. Available at: https://www.latimes.com/business/la-xpm-2011-oct-13-la-fi-electronic-eyeglasses-20111013-story.html. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.latimes.com/business/la-xpm-2011-oct-13-la-fi-electronic-eyeglasses-20111013-story.html">https://www.latimes.com/business/la-xpm-2011-oct-13-la-fi-electronic-eyeglasses-20111013-story.html</a></p>
+                    </li>
+                    <li id="ref-185" value="185">
+                        <p class="ana-reference">Eyewear focuses electronically. Available at: https://www.ophthalmologytimes.com/view/eyewear-focuses-electronically. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.ophthalmologytimes.com/view/eyewear-focuses-electronically">https://www.ophthalmologytimes.com/view/eyewear-focuses-electronically</a></p>
+                    </li>
+                    <li id="ref-186" value="186">
+                        <p class="ana-reference">Patents Assigned to PixelOptics Inc. Available at: https://patents.justia.com/assignee/pixeloptics-inc. Accessed 2026-05-23.</p>
+                        <p><a href="https://patents.justia.com/assignee/pixeloptics-inc">https://patents.justia.com/assignee/pixeloptics-inc</a></p>
+                    </li>
+                    <li id="ref-187" value="187">
+                        <p class="ana-reference">US20140009700A1 Electro-Active Diffractive Lens and Method for Making the Same. Available at: https://patents.google.com/patent/US20140009700. Accessed 2026-05-23.</p>
+                        <p><a href="https://patents.google.com/patent/US20140009700">https://patents.google.com/patent/US20140009700</a></p>
+                    </li>
+                    <li id="ref-188" value="188">
+                        <p class="ana-reference">Himax Technologies 2024 Annual Report. Available at: https://www.himax.com.tw/wp-content/uploads/2025/06/Himax_2024_Annual_Report.pdf. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.himax.com.tw/wp-content/uploads/2025/06/Himax_2024_Annual_Report.pdf">https://www.himax.com.tw/wp-content/uploads/2025/06/Himax_2024_Annual_Report.pdf</a></p>
+                    </li>
+                    <li id="ref-189" value="189">
+                        <p class="ana-reference">源奇科技股份有限公司 / Liqxtal Technology China product page. Available at: https://www.himax.com.cn/products/liqxtal-technology/. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.himax.com.cn/products/liqxtal-technology/">https://www.himax.com.cn/products/liqxtal-technology/</a></p>
+                    </li>
+                    <li id="ref-190" value="190">
+                        <p class="ana-reference">歌尔光学 official site. Available at: https://www.goeroptics.com/. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.goeroptics.com/">https://www.goeroptics.com/</a></p>
+                    </li>
+                    <li id="ref-191" value="191">
+                        <p class="ana-reference">GB/T 10810.1-2025 眼镜镜片 第1部分：单焦和多焦. Available at: https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D72BBD348EE78CADAFD13D0D0937E18D. Accessed 2026-05-23.</p>
+                        <p><a href="https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D72BBD348EE78CADAFD13D0D0937E18D">https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=D72BBD348EE78CADAFD13D0D0937E18D</a></p>
+                    </li>
+                    <li id="ref-192" value="192">
+                        <p class="ana-reference">GB/T 13511.1-2025 配装眼镜 第1部分：单焦和多焦定配眼镜. Available at: https://std.samr.gov.cn/gb/search/gbDetailed?id=2FF37940EB64D753E06397BE0A0A413F. Accessed 2026-05-23.</p>
+                        <p><a href="https://std.samr.gov.cn/gb/search/gbDetailed?id=2FF37940EB64D753E06397BE0A0A413F">https://std.samr.gov.cn/gb/search/gbDetailed?id=2FF37940EB64D753E06397BE0A0A413F</a></p>
+                    </li>
+                    <li id="ref-193" value="193">
+                        <p class="ana-reference">GB/T 14214-2019 眼镜架 通用要求和试验方法. Available at: https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7F91CE3C35D544F890F1448157F4E4F0. Accessed 2026-05-23.</p>
+                        <p><a href="https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7F91CE3C35D544F890F1448157F4E4F0">https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7F91CE3C35D544F890F1448157F4E4F0</a></p>
+                    </li>
+                    <li id="ref-194" value="194">
+                        <p class="ana-reference">总局关于实施《医疗器械分类目录》有关事项的通告（2017年第143号）. Available at: https://innomd.com/article/60b9805e23ce965474ffaeb7. Accessed 2026-05-23.</p>
+                        <p><a href="https://innomd.com/article/60b9805e23ce965474ffaeb7">https://innomd.com/article/60b9805e23ce965474ffaeb7</a></p>
+                    </li>
+                    <li id="ref-195" value="195">
+                        <p class="ana-reference">王琼华-显示与成像研究室. Available at: https://idlab.buaa.edu.cn/tdry/wqh/wqh.htm. Accessed 2026-05-23.</p>
+                        <p><a href="https://idlab.buaa.edu.cn/tdry/wqh/wqh.htm">https://idlab.buaa.edu.cn/tdry/wqh/wqh.htm</a></p>
+                    </li>
+                    <li id="ref-196" value="196">
+                        <p class="ana-reference">Research Project-显示与成像研究室. Research Field / Research Project, Display and Imaging Laboratory. Available at: https://idlab.buaa.edu.cn/en/Research_Field/Research_Project.htm. Accessed 2026-05-23.</p>
+                        <p><a href="https://idlab.buaa.edu.cn/en/Research_Field/Research_Project.htm">https://idlab.buaa.edu.cn/en/Research_Field/Research_Project.htm</a></p>
+                    </li>
+                    <li id="ref-197" value="197">
+                        <p class="ana-reference">黄振豪; 刘志强; 林弘峻; 叶茂. 大口径光焦度可电调菲涅耳液晶透镜. 激光与光电子学进展. 2023-10. Available at: https://www.researching.cn/ArticlePdf/m00002/2023/60/19/1923002.pdf. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.researching.cn/ArticlePdf/m00002/2023/60/19/1923002.pdf">https://www.researching.cn/ArticlePdf/m00002/2023/60/19/1923002.pdf</a></p>
+                    </li>
+                    <li id="ref-198" value="198">
+                        <p class="ana-reference">Short focal length lens array based on liquid crystal material with large &#916;n. Available at: https://cjlcd.lightpublishing.cn/en/article/doi/10.37188/CJLCD.2020-0288/. Accessed 2026-05-23.</p>
+                        <p><a href="https://cjlcd.lightpublishing.cn/en/article/doi/10.37188/CJLCD.2020-0288/">https://cjlcd.lightpublishing.cn/en/article/doi/10.37188/CJLCD.2020-0288/</a></p>
+                    </li>
+                    <li id="ref-199" value="199">
+                        <p class="ana-reference">CN104407478A Liquid crystal lens and intelligent glasses. Available at: https://patents.google.com/patent/CN104407478A/en. Accessed 2026-05-23.</p>
+                        <p><a href="https://patents.google.com/patent/CN104407478A/en">https://patents.google.com/patent/CN104407478A/en</a></p>
+                    </li>
+                    <li id="ref-200" value="200">
+                        <p class="ana-reference">CN107085316A 液晶镜片和液晶眼镜. Available at: https://patents.google.com/patent/CN107085316A/zh. Accessed 2026-05-23.</p>
+                        <p><a href="https://patents.google.com/patent/CN107085316A/zh">https://patents.google.com/patent/CN107085316A/zh</a></p>
+                    </li>
+                    <li id="ref-201" value="201">
+                        <p class="ana-reference">The advantages of metalenses over diffractive lenses. Available at: https://www.nature.com/articles/s41467-020-15972-9. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.nature.com/articles/s41467-020-15972-9">https://www.nature.com/articles/s41467-020-15972-9</a></p>
+                    </li>
+                    <li id="ref-202" value="202">
+                        <p class="ana-reference">Miikka M. Kangas; Yu Horie; Ehsan Arbabi; Patrick R. Gill; Jeffrey G. Koller. US11221488B1 Tunable and foveated lens systems. Google Patents. 2022-01-11. Available at: https://patents.google.com/patent/US11221488B1/en. Accessed 2026-05-23.</p>
+                        <p><a href="https://patents.google.com/patent/US11221488B1/en">https://patents.google.com/patent/US11221488B1/en</a></p>
+                    </li>
+                    <li id="ref-203" value="203">
+                        <p class="ana-reference">Yu Horie; Patrick R. Gill. US12306472B1 Tunable lens systems with passive matrix electrode arrays. Google Patents. 2025-05-20. Available at: https://patents.google.com/patent/US12306472B1/en. Accessed 2026-05-23.</p>
+                        <p><a href="https://patents.google.com/patent/US12306472B1/en">https://patents.google.com/patent/US12306472B1/en</a></p>
+                    </li>
+                    <li id="ref-204" value="204">
+                        <p class="ana-reference">Lu Lu; Scott Charles McEldowney; Pasi Saarikko. US10248001B1 Varifocal structure comprising a liquid lens structure in optical series with a liquid crystal lens in a head-mounted display. Google Patents. 2019-04-02. Available at: https://patents.google.com/patent/US10248001B1/en. Accessed 2026-05-23.</p>
+                        <p><a href="https://patents.google.com/patent/US10248001B1/en">https://patents.google.com/patent/US10248001B1/en</a></p>
+                    </li>
+                    <li id="ref-205" value="205">
+                        <p class="ana-reference">Lu Lu; Fenglin Peng; Douglas Robert Lanman. US11880113B2 Varifocal system using hybrid tunable liquid crystal lenses. Google Patents. 2024-01-23. Available at: https://patents.google.com/patent/US11880113B2/en. Accessed 2026-05-23.</p>
+                        <p><a href="https://patents.google.com/patent/US11880113B2/en">https://patents.google.com/patent/US11880113B2/en</a></p>
+                    </li>
+                    <li id="ref-206" value="206">
+                        <p class="ana-reference">Zhongxiao Li; Wenqing Zhao; Kuanjun Peng; Jing Yu. US12092919B2 Liquid crystal lens, display device and driving method therefor. Google Patents. 2024-09-17. Available at: https://patents.google.com/patent/US12092919B2/en. Accessed 2026-05-23.</p>
+                        <p><a href="https://patents.google.com/patent/US12092919B2/en">https://patents.google.com/patent/US12092919B2/en</a></p>
+                    </li>
+                    <li id="ref-207" value="207">
+                        <p class="ana-reference">Hae-Young Yun; Hee-Seop Kim; Kyung-Ho Jung; Seung-Hoon Lee; Hwi Kim; Jung-Hwan Yi. US8279362B2 Liquid crystal lens panel, method of manufacturing the same and display device having the liquid crystal lens panel. Google Patents. 2012-10-02. Available at: https://patents.google.com/patent/US8279362B2/en. Accessed 2026-05-23.</p>
+                        <p><a href="https://patents.google.com/patent/US8279362B2/en">https://patents.google.com/patent/US8279362B2/en</a></p>
+                    </li>
+                    <li id="ref-208" value="208">
+                        <p class="ana-reference">Hyun Seung Seo; Seung Jun Jeong; Jung-hyun Cho. US20160266447A1 Liquid crystal lens panel and display device including liquid crystal lens panel. Google Patents. 2016-09-15. Available at: https://patents.google.com/patent/US20160266447A1/en. Accessed 2026-05-23.</p>
+                        <p><a href="https://patents.google.com/patent/US20160266447A1/en">https://patents.google.com/patent/US20160266447A1/en</a></p>
+                    </li>
+                    <li id="ref-209" value="209">
+                        <p class="ana-reference">Youming Zhang; Zhixiang Fan; Lifeng Sun. US12259598B2 Optical defocus lens and method for implementing optical defocus. Google Patents. 2025-03-25. Available at: https://patents.google.com/patent/US12259598B2/en. Accessed 2026-05-23.</p>
+                        <p><a href="https://patents.google.com/patent/US12259598B2/en">https://patents.google.com/patent/US12259598B2/en</a></p>
+                    </li>
+                    <li id="ref-210" value="210">
+                        <p class="ana-reference">Rokid. Rokid Officially Launches Rokid Glasses: The World&apos;s Lightest Full-Function AI &amp; AR Smart Glasses. PRNewswire. 2025-08-27. Available at: https://www.prnewswire.com/news-releases/rokid-officially-launches-rokid-glasses-the-worlds-lightest-full-function-ai--ar-smart-glasses-302539782.html. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.prnewswire.com/news-releases/rokid-officially-launches-rokid-glasses-the-worlds-lightest-full-function-ai--ar-smart-glasses-302539782.html">https://www.prnewswire.com/news-releases/rokid-officially-launches-rokid-glasses-the-worlds-lightest-full-function-ai--ar-smart-glasses-302539782.html</a></p>
+                    </li>
+                    <li id="ref-211" value="211">
+                        <p class="ana-reference">eHangzhou.gov.cn. World&apos;s first mass-produced Rokid glasses roll off the line in China. eHangzhou.gov.cn. 2025-06-26. Available at: https://www.ehangzhou.gov.cn/2025-06/26/c_294116.htm. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.ehangzhou.gov.cn/2025-06/26/c_294116.htm">https://www.ehangzhou.gov.cn/2025-06/26/c_294116.htm</a></p>
+                    </li>
+                    <li id="ref-212" value="212">
+                        <p class="ana-reference">XREAL. XREAL Unveils Project Aura at Google I/O -- An Optical See-Through XR Device for Android XR. PRNewswire. 2025-05-20. Available at: https://www.prnewswire.com/news-releases/xreal-unveils-project-aura-at-google-io--an-optical-see-through-xr-device-for-android-xr-302460123.html. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.prnewswire.com/news-releases/xreal-unveils-project-aura-at-google-io--an-optical-see-through-xr-device-for-android-xr-302460123.html">https://www.prnewswire.com/news-releases/xreal-unveils-project-aura-at-google-io--an-optical-see-through-xr-device-for-android-xr-302460123.html</a></p>
+                    </li>
+                    <li id="ref-213" value="213">
+                        <p class="ana-reference">Bing Xiao; Xiaobin Liang; Chi Xu. US11988839B2 Augmented reality apparatus and optical system therefor. Google Patents. 2024-05-21. Available at: https://patents.google.com/patent/US11988839B2/en. Accessed 2026-05-23.</p>
+                        <p><a href="https://patents.google.com/patent/US11988839B2/en">https://patents.google.com/patent/US11988839B2/en</a></p>
+                    </li>
+                    <li id="ref-214" value="214">
+                        <p class="ana-reference">Nicholas Sutrich. Xreal takes legal battle with Viture to the US over patent infringement claims. Android Central. 2026-01-15. Available at: https://www.androidcentral.com/wearables/xreals-legal-battles-with-viture-head-to-us-shores. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.androidcentral.com/wearables/xreals-legal-battles-with-viture-head-to-us-shores">https://www.androidcentral.com/wearables/xreals-legal-battles-with-viture-head-to-us-shores</a></p>
+                    </li>
+                    <li id="ref-215" value="215">
+                        <p class="ana-reference">Takao Okada; Takeaki Nakamura; Kimihiko Nishioka; Hiroyuki Yamamoto; Toshihito Kouchi; Hideo Tomabechi. US4756605A Liquid crystal spectacles. Google Patents. 1988-07-12. Available at: https://patents.google.com/patent/US4756605A/en. Accessed 2026-05-23.</p>
+                        <p><a href="https://patents.google.com/patent/US4756605A/en">https://patents.google.com/patent/US4756605A/en</a></p>
+                    </li>
+                    <li id="ref-216" value="216">
+                        <p class="ana-reference">Mamoru Yoshida. 液晶レンズと、それを用いた焦点距離可変眼鏡、光ピックアップ装置、光スイッチ、液晶レンズアレイ、3次元表示装置、及び指向性制御表示装置. J-GLOBAL / Japan Science and Technology Agency. 2011-06-16. Available at: https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201103016805078550. Accessed 2026-05-23.</p>
+                        <p><a href="https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201103016805078550">https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201103016805078550</a></p>
+                    </li>
+                    <li id="ref-217" value="217">
+                        <p class="ana-reference">Japan Science and Technology Agency. フレネル型大口径液晶レンズを用いた度数可変型眼鏡の開発. Japan Science and Technology Agency. 2019-12-25. Available at: https://projectdb.jst.go.jp/grant/JST-PROJECT-16815542/. Accessed 2026-05-23.</p>
+                        <p><a href="https://projectdb.jst.go.jp/grant/JST-PROJECT-16815542/">https://projectdb.jst.go.jp/grant/JST-PROJECT-16815542/</a></p>
+                    </li>
+                    <li id="ref-218" value="218">
+                        <p class="ana-reference">Giichi Shibuya; Shohei Yamano; Hiroyuki Yoshida; Masanori Ozaki. 焦点距離を可変できるフレネル型大口径液晶レンズ. J-STAGE / The Japanese Liquid Crystal Society. 2017-06-01. doi:10.11538/ekitou.2016.0_3C07. Available at: https://www.jstage.jst.go.jp/article/ekitou/2016/0/2016_3C07/_article/-char/ja. Accessed 2026-05-23.</p>
+                        <p><a href="https://www.jstage.jst.go.jp/article/ekitou/2016/0/2016_3C07/_article/-char/ja">https://www.jstage.jst.go.jp/article/ekitou/2016/0/2016_3C07/_article/-char/ja</a></p>
+                    </li>
+                </ol>
+            </section>
+        </main>
+    </body>
+</html>

@@ -1,0 +1,11 @@
+metric	value	contents
+total_queue_rows	201	Rows in source_download_queue.tsv.
+opened_read	67	Sources marked opened_read.
+previewed	5	Sources only previewed.
+blocked	6	Sources with blocked_* read status.
+not_read	123	Sources not yet opened/read.
+downloaded	21	Sources with local download or snapshot status.
+vetting_rows	78	Rows in source_vetting_matrix.tsv.
+promoted_primary_limited_comparator	40	Sources promoted for cautious report use.
+metric_rows	22	Rows in phase8_metric_extraction.tsv.
+generated_figures	5	SVG figures generated for report assembly.

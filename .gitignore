@@ -1,0 +1,19 @@
+# Private or consent-controlled material
+private/
+
+# Local environments
+.venv/
+venv/
+env/
+__pycache__/
+.ipynb_checkpoints/
+
+# OS and editor files
+.DS_Store
+*.swp
+
+# Generated caches and temporary outputs
+.cache/
+tmp/
+*.tmp
+

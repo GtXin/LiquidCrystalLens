@@ -1,0 +1,13 @@
+{
+  "title": "寻乌调查",
+  "contents": "Local PDF generated from the official 共产党员网 full-text web page for use as source material when studying Xunwu-style report structure.",
+  "author": "Mao Zedong",
+  "source_url": "https://www.12371.cn/2012/08/10/ARTI1344591479783873.shtml",
+  "source_site": "共产党员网",
+  "access_date": "2026-05-23",
+  "local_file": "data/raw/source_texts/xunwudiaocha_12371_2026-05-23.pdf",
+  "format": "pdf",
+  "pages_observed": 66,
+  "generation_method": "Printed official web page to PDF with local headless Chrome.",
+  "license_note": "The source page is publicly accessible but no explicit reuse license was found. Treat as research/source material; confirm rights before redistribution or publication."
+}

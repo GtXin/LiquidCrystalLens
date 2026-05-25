@@ -1,0 +1,13 @@
+dimension	row_label	refractive_grin	fresnel_diffractive_segmented_phase	lc_embedded_metasurface	electrode_voltage_drive	multi_zone_fresnel_drive	pb_alignment_geometric_phase	optical_write_control	hybrid_calibration_feedback	nematic_high_birefringence	dual_frequency_fast_response	blue_phase_polymer_stabilized	flexible_lightweight_substrate	packaging_reliability_materials
+spatial_distribution	technology_essence	连续折射率或相位梯度形成透镜波前	Fresnel phase reset、衍射级次或取向图案形成折叠/分段相位	超表面单元承担相位，LC 作为可调介质	-	-	-	-	-	-	-	-	-	-
+spatial_distribution	core_question	目标孔径、光焦度、响应时间和像质能否同时成立？	相位折叠带来的薄、快和轻，能否抵得过雾度、色差、鬼像、效率、偏振依赖和多区校准？	小口径前沿样机能否走向有效率、可制造、可连续变焦的产品级器件？	-	-	-	-	-	-	-	-	-	-
+spatial_distribution	first_evidence_to_check	孔径、光焦度、响应、电压、边缘场、像质	厘米级样机、MTF、雾度、相位边界、多区驱动、宽谱效率、色差、ghost image、偏振效率、FOV	实验口径、效率、焦距状态、切换方式、制造方法	-	-	-	-	-	-	-	-	-	-
+spatial_distribution	main_risk	口径放大会放大光程差、响应和像差矛盾	薄和快换来衍射/级次效率、雾度、色差、鬼像、相位断点、校准和制造公差	口径、效率和制造放大不足以判断	-	-	-	-	-	-	-	-	-	-
+control	technology_essence	-	-	-	透明电极、电压、频率和波形改变分子方向	分区电压、多路驱动和标定逼近目标相位	取向图案和偏振态写入 PB/几何相位	光敏染料、胆甾相或光致异构改变取向	预写取向、电控切换、软件校准和检测闭环	-	-	-	-	-
+control	core_question	-	-	-	驱动复杂度、功耗、热、校准和温漂能否进入产品系统？	通道数、串扰、相位误差和批量标定能否收敛？	取向精度、偏振转换效率、宽谱效率和可切换性是否够用？	光照控制是系统优势，还是只能停在实验和特殊显示结构？	制造、检测、返修、客户验收和售后责任能否闭合？	-	-	-	-	-
+control	first_evidence_to_check	-	-	-	电压、功耗、响应、热、驱动 IC、透明电极电阻	通道数、相位误差、串扰、校准和边缘视场	偏振转换效率、取向精度、宽谱效率、多层堆叠	曝光条件、重复性、可逆性、热/光稳定性	检测设备、标定时间、良率、返修、客户验收	-	-	-	-	-
+control	main_risk	-	-	-	大孔径、多区和低功耗容易冲突	相位误差和校准复杂度吞掉薄型优势	PB 不自动解决色差、效率和量产取向精度	产品控制证据弱，暂不作产业化中心路线	论文常省略这一层，但公司交付绕不开	-	-	-	-	-
+material	technology_essence	-	-	-	-	-	-	-	-	普通向列相和高双折射材料提供相位延迟	双频、低粘滞或快响应材料缩短响应	蓝相、聚合物稳定或 LC-聚合物复合争取快响应/稳形态	TAC、生物塑料或柔性薄膜服务头戴形态	对准层、密封、胶材、洁净制程和检测窗口
+material	core_question	-	-	-	-	-	-	-	-	材料能否在相位延迟、响应、电压、温度窗口和雾度之间取到可用平衡？	更快响应是否用更高电压、更窄温区、更难工艺或更小孔径换来？	快响应和稳定形态能否同时满足低压、大口径、低雾度和长寿命？	柔性是否只解决形态，还是同时满足像质、密封、寿命和批量一致性？	材料和工艺能否从单片样机变成批量可测、可返修、可担责的产品？
+material	first_evidence_to_check	-	-	-	-	-	-	-	-	相位延迟、温度窗口、粘滞、电压、雾度	目标孔径和光焦度下的响应，而非小样片速度	驱动电压、滞后、温度稳定、连续可调性	弯折后对准、密封、雾度、寿命、独立测试	良率、湿热、热循环、批间一致性、售后失效
+material	main_risk	-	-	-	-	-	-	-	-	相位够了，响应和电压可能不够	快可能用高电压、窄温区或小孔径换来	论文速度快不等于低压大口径长寿命	柔性先解决形态，不自动解决像质	制造闭环可能决定成败

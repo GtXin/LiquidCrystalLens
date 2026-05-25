@@ -1,0 +1,8 @@
+asset_id	src	exists	alt_present	used_in_report	status
+A10-001	assets/media/figures/mdpi_fast_response_lc_microlens_fig1.png	True	True	true	ok
+A10-002	assets/media/figures/nature_metalens_refractive_diffractive_fig1.png	True	True	true	ok
+A10-003	assets/media/figures/phase9_rd_timeline.svg	True	True	true	ok
+A10-004	assets/media/figures/phase9_china_path_matrix.svg	True	True	true	ok
+A10-005	assets/media/figures/phase9_risk_heatmap.svg	True	True	true	ok
+A10-006	assets/media/figures/phase9_ideal_company_loop.svg	True	True	true	ok
+A10-007	assets/media/figures/phase9_source_funnel.svg	True	True	true	ok

@@ -1,0 +1,300 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">图9-4 技术与组织时间线</title>
+<desc id="desc">同一张图放技术里程碑、公司化、资助和失败事件，避免只看论文年份。</desc>
+<rect width="1200" height="780" fill="#ffffff"/>
+<text x="40" y="48" font-size="28" font-weight="700" fill="#222222">图9-4 技术与组织时间线</text>
+<text x="40" y="78" font-size="15" fill="#6f6f6f">同一张图放技术里程碑、公司化、资助和失败事件，避免只看论文年份。</text>
+<line x1="90" y1="390" x2="1110" y2="390" stroke="#222222" stroke-width="2"/>
+<line x1="0" y1="382" x2="0" y2="398" stroke="#d9d9d9"/>
+<text x="-16" y="424" font-size="12" fill="#6f6f6f">1975</text>
+<line x1="112" y1="382" x2="112" y2="398" stroke="#d9d9d9"/>
+<text x="96" y="424" font-size="12" fill="#6f6f6f">1980</text>
+<line x1="226" y1="382" x2="226" y2="398" stroke="#d9d9d9"/>
+<text x="210" y="424" font-size="12" fill="#6f6f6f">1985</text>
+<line x1="339" y1="382" x2="339" y2="398" stroke="#d9d9d9"/>
+<text x="323" y="424" font-size="12" fill="#6f6f6f">1990</text>
+<line x1="452" y1="382" x2="452" y2="398" stroke="#d9d9d9"/>
+<text x="436" y="424" font-size="12" fill="#6f6f6f">1995</text>
+<line x1="566" y1="382" x2="566" y2="398" stroke="#d9d9d9"/>
+<text x="550" y="424" font-size="12" fill="#6f6f6f">2000</text>
+<line x1="679" y1="382" x2="679" y2="398" stroke="#d9d9d9"/>
+<text x="663" y="424" font-size="12" fill="#6f6f6f">2005</text>
+<line x1="792" y1="382" x2="792" y2="398" stroke="#d9d9d9"/>
+<text x="776" y="424" font-size="12" fill="#6f6f6f">2010</text>
+<line x1="906" y1="382" x2="906" y2="398" stroke="#d9d9d9"/>
+<text x="890" y="424" font-size="12" fill="#6f6f6f">2015</text>
+<line x1="1019" y1="382" x2="1019" y2="398" stroke="#d9d9d9"/>
+<text x="1003" y="424" font-size="12" fill="#6f6f6f">2020</text>
+<line x1="90" y1="390" x2="90" y2="310" stroke="#2f6f9f" stroke-width="1.5"/>
+<circle cx="90" cy="390" r="5" fill="#2f6f9f"/>
+<rect x="40" y="282" width="150" height="50" rx="4" fill="#ffffff" stroke="#2f6f9f"/>
+<text x="48" y="299" font-size="10" fill="#222222">1979 早期液晶透镜发明线索</text>
+<line x1="543" y1="390" x2="543" y2="524" stroke="#b68a2e" stroke-width="1.5"/>
+<circle cx="543" cy="390" r="5" fill="#b68a2e"/>
+<rect x="463" y="524" width="150" height="50" rx="4" fill="#ffffff" stroke="#b68a2e"/>
+<text x="471" y="541" font-size="10" fill="#222222">1999CORDISINTAS</text>
+<text x="471" y="554" font-size="10" fill="#222222">consortium/</text>
+<text x="471" y="567" font-size="10" fill="#222222">UniversityofDurham</text>
+<text x="471" y="580" font-size="10" fill="#222222">/Delft/Russian</text>
+<text x="471" y="593" font-size="10" fill="#222222">Academy/Samara</text>
+<text x="471" y="606" font-size="10" fill="#222222">State/CORDIS</text>
+<text x="471" y="619" font-size="10" fill="#222222">INTAS-1999-00523</text>
+<text x="471" y="632" font-size="10" fill="#222222">fundsliquidcrystal</text>
+<text x="471" y="645" font-size="10" fill="#222222">multi-element</text>
+<text x="471" y="658" font-size="10" fill="#222222">wavefront</text>
+<text x="471" y="671" font-size="10" fill="#222222">correctorswith</text>
+<text x="471" y="684" font-size="10" fill="#222222">modalresponse.</text>
+<line x1="588" y1="390" x2="588" y2="578" stroke="#b68a2e" stroke-width="1.5"/>
+<circle cx="588" cy="390" r="5" fill="#b68a2e"/>
+<rect x="508" y="578" width="150" height="50" rx="4" fill="#ffffff" stroke="#b68a2e"/>
+<text x="516" y="595" font-size="10" fill="#222222">2001Universityof</text>
+<text x="516" y="608" font-size="10" fill="#222222">Arizona/Johnson&amp;</text>
+<text x="516" y="621" font-size="10" fill="#222222">Johnson/Pixel</text>
+<text x="516" y="634" font-size="10" fill="#222222">Optics/University</text>
+<text x="516" y="647" font-size="10" fill="#222222">ofArizonasource</text>
+<text x="516" y="660" font-size="10" fill="#222222">saysswitchableflat</text>
+<text x="516" y="673" font-size="10" fill="#222222">LCdiffractivelens</text>
+<text x="516" y="686" font-size="10" fill="#222222">workbeganaround</text>
+<text x="516" y="699" font-size="10" fill="#222222">2001,Johnson&amp;</text>
+<text x="516" y="712" font-size="10" fill="#222222">Johnson</text>
+<text x="516" y="725" font-size="10" fill="#222222">sponsored/licensed</text>
+<text x="516" y="738" font-size="10" fill="#222222">thework,andPixel</text>
+<text x="516" y="751" font-size="10" fill="#222222">Opticslaterbought</text>
+<text x="516" y="764" font-size="10" fill="#222222">patentlicensesto</text>
+<text x="516" y="777" font-size="10" fill="#222222">commercializeit.</text>
+<line x1="656" y1="390" x2="656" y2="470" stroke="#b68a2e" stroke-width="1.5"/>
+<circle cx="656" cy="390" r="5" fill="#b68a2e"/>
+<rect x="576" y="470" width="150" height="50" rx="4" fill="#ffffff" stroke="#b68a2e"/>
+<text x="584" y="487" font-size="10" fill="#222222">2004UCFCREOL/UCFRF</text>
+<text x="584" y="500" font-size="10" fill="#222222">/UCFfilesadaptive</text>
+<text x="584" y="513" font-size="10" fill="#222222">LClenspatentin2004</text>
+<text x="584" y="526" font-size="10" fill="#222222">;US6859333issuesin</text>
+<text x="584" y="539" font-size="10" fill="#222222">2005withUCFRF</text>
+<text x="584" y="552" font-size="10" fill="#222222">assignee-at-filing.</text>
+<line x1="656" y1="390" x2="656" y2="524" stroke="#b68a2e" stroke-width="1.5"/>
+<circle cx="656" cy="390" r="5" fill="#b68a2e"/>
+<rect x="576" y="524" width="150" height="50" rx="4" fill="#ffffff" stroke="#b68a2e"/>
+<text x="584" y="541" font-size="10" fill="#222222">2004Universityof</text>
+<text x="584" y="554" font-size="10" fill="#222222">Durham/University</text>
+<text x="584" y="567" font-size="10" fill="#222222">ofEdinburgh/</text>
+<text x="584" y="580" font-size="10" fill="#222222">Peer-reviewedSPIE</text>
+<text x="584" y="593" font-size="10" fill="#222222">chapterreports</text>
+<text x="584" y="606" font-size="10" fill="#222222">modalLClenseswith</text>
+<text x="584" y="619" font-size="10" fill="#222222">variablefocal</text>
+<text x="584" y="632" font-size="10" fill="#222222">lengthfrominfinity</text>
+<text x="584" y="645" font-size="10" fill="#222222">to70cmandabout1s</text>
+<text x="584" y="658" font-size="10" fill="#222222">switching.</text>
+<line x1="747" y1="390" x2="747" y2="578" stroke="#b68a2e" stroke-width="1.5"/>
+<circle cx="747" cy="390" r="5" fill="#b68a2e"/>
+<rect x="667" y="578" width="150" height="50" rx="4" fill="#ffffff" stroke="#b68a2e"/>
+<text x="675" y="595" font-size="10" fill="#222222">2008LensVector/</text>
+<text x="675" y="608" font-size="10" fill="#222222">TigranGalstian/</text>
+<text x="675" y="621" font-size="10" fill="#222222">Laval-originline/</text>
+<text x="675" y="634" font-size="10" fill="#222222">WO2010006420A1</text>
+<text x="675" y="647" font-size="10" fill="#222222">LensVectorpatent</text>
+<text x="675" y="660" font-size="10" fill="#222222">familyforLClens</text>
+<text x="675" y="673" font-size="10" fill="#222222">usingsurface</text>
+<text x="675" y="686" font-size="10" fill="#222222">programming;</text>
+<text x="675" y="699" font-size="10" fill="#222222">LensVectorsays</text>
+<text x="675" y="712" font-size="10" fill="#222222">originaltechnology</text>
+<text x="675" y="725" font-size="10" fill="#222222">camefromUniversite</text>
+<text x="675" y="738" font-size="10" fill="#222222">Lavalandwas</text>
+<text x="675" y="751" font-size="10" fill="#222222">exclusively</text>
+<text x="675" y="764" font-size="10" fill="#222222">licensed.</text>
+<line x1="815" y1="390" x2="815" y2="470" stroke="#b68a2e" stroke-width="1.5"/>
+<circle cx="815" cy="390" r="5" fill="#b68a2e"/>
+<rect x="735" y="470" width="150" height="50" rx="4" fill="#ffffff" stroke="#b68a2e"/>
+<text x="743" y="487" font-size="10" fill="#222222">2011PixelOptics/</text>
+<text x="743" y="500" font-size="10" fill="#222222">Panasonic/Aspex/US</text>
+<text x="743" y="513" font-size="10" fill="#222222">Optical/ninelabs/</text>
+<text x="743" y="526" font-size="10" fill="#222222">Safeguard/</text>
+<text x="743" y="539" font-size="10" fill="#222222">PixelOptics</text>
+<text x="743" y="552" font-size="10" fill="#222222">launchedemPower,</text>
+<text x="743" y="565" font-size="10" fill="#222222">announced</text>
+<text x="743" y="578" font-size="10" fill="#222222">Panasonic/Aspex/US</text>
+<text x="743" y="591" font-size="10" fill="#222222">Optical/nine-lab</text>
+<text x="743" y="604" font-size="10" fill="#222222">channelsupport,and</text>
+<text x="743" y="617" font-size="10" fill="#222222">raised$45Mwith</text>
+<text x="743" y="630" font-size="10" fill="#222222">Safeguardleading</text>
+<text x="743" y="643" font-size="10" fill="#222222">andHorizonventure</text>
+<text x="743" y="656" font-size="10" fill="#222222">debt.</text>
+<line x1="838" y1="390" x2="838" y2="524" stroke="#b68a2e" stroke-width="1.5"/>
+<circle cx="838" cy="390" r="5" fill="#b68a2e"/>
+<rect x="758" y="524" width="150" height="50" rx="4" fill="#ffffff" stroke="#b68a2e"/>
+<text x="766" y="541" font-size="10" fill="#222222">2012PixelOptics/</text>
+<text x="766" y="554" font-size="10" fill="#222222">opticaland</text>
+<text x="766" y="567" font-size="10" fill="#222222">innovationpress/</text>
+<text x="766" y="580" font-size="10" fill="#222222">emPowerreceivedR&amp;D</text>
+<text x="766" y="593" font-size="10" fill="#222222">100andGoldEdison</text>
+<text x="766" y="606" font-size="10" fill="#222222">recognitionwhile</text>
+<text x="766" y="619" font-size="10" fill="#222222">consumer/trade</text>
+<text x="766" y="632" font-size="10" fill="#222222">pressframeditas</text>
+<text x="766" y="645" font-size="10" fill="#222222">premiumelectronic</text>
+<text x="766" y="658" font-size="10" fill="#222222">eyewear.</text>
+<line x1="860" y1="390" x2="860" y2="578" stroke="#b68a2e" stroke-width="1.5"/>
+<circle cx="860" cy="390" r="5" fill="#b68a2e"/>
+<rect x="780" y="578" width="150" height="50" rx="4" fill="#ffffff" stroke="#b68a2e"/>
+<text x="788" y="595" font-size="10" fill="#222222">2013PixelOptics/</text>
+<text x="788" y="608" font-size="10" fill="#222222">DelawareBankruptcy</text>
+<text x="788" y="621" font-size="10" fill="#222222">Court/Safeguard/</text>
+<text x="788" y="634" font-size="10" fill="#222222">PixelOpticsfiled</text>
+<text x="788" y="647" font-size="10" fill="#222222">Chapter7on</text>
+<text x="788" y="660" font-size="10" fill="#222222">2013-11-04;</text>
+<text x="788" y="673" font-size="10" fill="#222222">Safeguardlatertied</text>
+<text x="788" y="686" font-size="10" fill="#222222">impairmentto</text>
+<text x="788" y="699" font-size="10" fill="#222222">inabilitytoraise</text>
+<text x="788" y="712" font-size="10" fill="#222222">capitalandlikely</text>
+<text x="788" y="725" font-size="10" fill="#222222">non-recovery.</text>
+<line x1="860" y1="390" x2="860" y2="470" stroke="#b68a2e" stroke-width="1.5"/>
+<circle cx="860" cy="390" r="5" fill="#b68a2e"/>
+<rect x="780" y="470" width="150" height="50" rx="4" fill="#ffffff" stroke="#b68a2e"/>
+<text x="788" y="487" font-size="10" fill="#222222">2013PixelOptics/</text>
+<text x="788" y="500" font-size="10" fill="#222222">VisionMonday/</text>
+<text x="788" y="513" font-size="10" fill="#222222">opticallabs/Vision</text>
+<text x="788" y="526" font-size="10" fill="#222222">MondayreportsGen1</text>
+<text x="788" y="539" font-size="10" fill="#222222">optics/electronics/design</text>
+<text x="788" y="552" font-size="10" fill="#222222">issues,stopped</text>
+<text x="788" y="565" font-size="10" fill="#222222">distributionafter</text>
+<text x="788" y="578" font-size="10" fill="#222222">morethan1,000units</text>
+<text x="788" y="591" font-size="10" fill="#222222">,servicesupportfor</text>
+<text x="788" y="604" font-size="10" fill="#222222">existingcustomers,</text>
+<text x="788" y="617" font-size="10" fill="#222222">andplanto</text>
+<text x="788" y="630" font-size="10" fill="#222222">internalize</text>
+<text x="788" y="643" font-size="10" fill="#222222">surfacing,</text>
+<text x="788" y="656" font-size="10" fill="#222222">finishing,coating,</text>
+<text x="788" y="669" font-size="10" fill="#222222">andassemblyfor</text>
+<text x="788" y="682" font-size="10" fill="#222222">Gen2.</text>
+<line x1="883" y1="390" x2="883" y2="256" stroke="#2f6f9f" stroke-width="1.5"/>
+<circle cx="883" cy="390" r="5" fill="#2f6f9f"/>
+<rect x="803" y="228" width="150" height="50" rx="4" fill="#ffffff" stroke="#2f6f9f"/>
+<text x="811" y="245" font-size="10" fill="#222222">2014Fast-response</text>
+<text x="811" y="258" font-size="10" fill="#222222">LCmicrolensreview总</text>
+<text x="811" y="271" font-size="10" fill="#222222">结响应慢和偏振依赖</text>
+<line x1="883" y1="390" x2="883" y2="578" stroke="#b68a2e" stroke-width="1.5"/>
+<circle cx="883" cy="390" r="5" fill="#b68a2e"/>
+<rect x="803" y="578" width="150" height="50" rx="4" fill="#ffffff" stroke="#b68a2e"/>
+<text x="811" y="595" font-size="10" fill="#222222">2014Horizon/HPO</text>
+<text x="811" y="608" font-size="10" fill="#222222">Assets/Mitsui/</text>
+<text x="811" y="621" font-size="10" fill="#222222">E-Vision/CarlZeiss</text>
+<text x="811" y="634" font-size="10" fill="#222222">/MarketScreener</text>
+<text x="811" y="647" font-size="10" fill="#222222">reportsHorizon/HPO</text>
+<text x="811" y="660" font-size="10" fill="#222222">acquisitionof</text>
+<text x="811" y="673" font-size="10" fill="#222222">substantiallyall</text>
+<text x="811" y="686" font-size="10" fill="#222222">assets;Google</text>
+<text x="811" y="699" font-size="10" fill="#222222">Patentassignment</text>
+<text x="811" y="712" font-size="10" fill="#222222">trailfora</text>
+<text x="811" y="725" font-size="10" fill="#222222">PixelOptics</text>
+<text x="811" y="738" font-size="10" fill="#222222">electro-active</text>
+<text x="811" y="751" font-size="10" fill="#222222">diffractivelens</text>
+<text x="811" y="764" font-size="10" fill="#222222">latershowsHPO,</text>
+<text x="811" y="777" font-size="10" fill="#222222">Mitsui,E-Vision,</text>
+<text x="811" y="790" font-size="10" fill="#222222">andCarlZeiss</text>
+<text x="811" y="803" font-size="10" fill="#222222">records.</text>
+<line x1="883" y1="390" x2="883" y2="310" stroke="#2f6f9f" stroke-width="1.5"/>
+<circle cx="883" cy="390" r="5" fill="#2f6f9f"/>
+<rect x="803" y="282" width="150" height="50" rx="4" fill="#ffffff" stroke="#2f6f9f"/>
+<text x="811" y="299" font-size="10" fill="#222222">2014KentState</text>
+<text x="811" y="312" font-size="10" fill="#222222">concentric</text>
+<text x="811" y="325" font-size="10" fill="#222222">electrode/inter-electrode</text>
+<text x="811" y="338" font-size="10" fill="#222222">resistorreview</text>
+<line x1="906" y1="390" x2="906" y2="524" stroke="#b68a2e" stroke-width="1.5"/>
+<circle cx="906" cy="390" r="5" fill="#b68a2e"/>
+<rect x="826" y="524" width="150" height="50" rx="4" fill="#ffffff" stroke="#b68a2e"/>
+<text x="834" y="541" font-size="10" fill="#222222">2015Himax/Liqxtal/</text>
+<text x="834" y="554" font-size="10" fill="#222222">Himax2017Form20-F</text>
+<text x="834" y="567" font-size="10" fill="#222222">records$1.78M</text>
+<text x="834" y="580" font-size="10" fill="#222222">infusionfor64</text>
+<text x="834" y="593" font-size="10" fill="#222222">percentofLiqxtal</text>
+<text x="834" y="606" font-size="10" fill="#222222">andsaysLiqxtal</text>
+<text x="834" y="619" font-size="10" fill="#222222">mainlydevelopsLC</text>
+<text x="834" y="632" font-size="10" fill="#222222">Lenstechnology.</text>
+<line x1="951" y1="390" x2="951" y2="578" stroke="#b68a2e" stroke-width="1.5"/>
+<circle cx="951" cy="390" r="5" fill="#b68a2e"/>
+<rect x="871" y="578" width="150" height="50" rx="4" fill="#ffffff" stroke="#b68a2e"/>
+<text x="879" y="595" font-size="10" fill="#222222">2017DeepOptics/</text>
+<text x="879" y="608" font-size="10" fill="#222222">Companypress</text>
+<text x="879" y="621" font-size="10" fill="#222222">releaseannounces</text>
+<text x="879" y="634" font-size="10" fill="#222222">AR/VRLCelectronic</text>
+<text x="879" y="647" font-size="10" fill="#222222">lensdemoatAWE2017</text>
+<text x="879" y="660" font-size="10" fill="#222222">andadaptiveeyewear</text>
+<text x="879" y="673" font-size="10" fill="#222222">ambition.</text>
+<line x1="974" y1="390" x2="974" y2="310" stroke="#2f6f9f" stroke-width="1.5"/>
+<circle cx="974" cy="390" r="5" fill="#2f6f9f"/>
+<rect x="894" y="282" width="150" height="50" rx="4" fill="#ffffff" stroke="#2f6f9f"/>
+<text x="902" y="299" font-size="10" fill="#222222">2018双层电极驱动LClens展示</text>
+<text x="902" y="312" font-size="10" fill="#222222">焦距和焦平面可控</text>
+<line x1="1042" y1="390" x2="1042" y2="256" stroke="#2f6f9f" stroke-width="1.5"/>
+<circle cx="1042" cy="390" r="5" fill="#2f6f9f"/>
+<rect x="962" y="228" width="150" height="50" rx="4" fill="#ffffff" stroke="#2f6f9f"/>
+<text x="970" y="245" font-size="10" fill="#222222">2021LC-embedded</text>
+<text x="970" y="258" font-size="10" fill="#222222">dielectric</text>
+<text x="970" y="271" font-size="10" fill="#222222">metasurface展示低电压</text>
+<text x="970" y="284" font-size="10" fill="#222222">bifocalswitching</text>
+<line x1="1042" y1="390" x2="1042" y2="578" stroke="#b68a2e" stroke-width="1.5"/>
+<circle cx="1042" cy="390" r="5" fill="#b68a2e"/>
+<rect x="962" y="578" width="150" height="50" rx="4" fill="#ffffff" stroke="#b68a2e"/>
+<text x="970" y="595" font-size="10" fill="#222222">2021Meta/</text>
+<text x="970" y="608" font-size="10" fill="#222222">ImagineOptix/</text>
+<text x="970" y="621" font-size="10" fill="#222222">Multiplesecondary</text>
+<text x="970" y="634" font-size="10" fill="#222222">sourcesreportMeta</text>
+<text x="970" y="647" font-size="10" fill="#222222">acquired</text>
+<text x="970" y="660" font-size="10" fill="#222222">ImagineOptix;</text>
+<text x="970" y="673" font-size="10" fill="#222222">Gaeblerrecords</text>
+<text x="970" y="686" font-size="10" fill="#222222">2021-12-18</text>
+<text x="970" y="699" font-size="10" fill="#222222">transaction;</text>
+<text x="970" y="712" font-size="10" fill="#222222">SiliconANGLEcites</text>
+<text x="970" y="725" font-size="10" fill="#222222">confirmationtoThe</text>
+<text x="970" y="738" font-size="10" fill="#222222">Information.</text>
+<line x1="1064" y1="390" x2="1064" y2="310" stroke="#2f6f9f" stroke-width="1.5"/>
+<circle cx="1064" cy="390" r="5" fill="#2f6f9f"/>
+<rect x="984" y="282" width="150" height="50" rx="4" fill="#ffffff" stroke="#2f6f9f"/>
+<text x="992" y="299" font-size="10" fill="#222222">20225cmaperture</text>
+<text x="992" y="312" font-size="10" fill="#222222">continuousfocusLC</text>
+<text x="992" y="325" font-size="10" fill="#222222">lensforAR/VR/3D</text>
+<text x="992" y="338" font-size="10" fill="#222222">HMDs</text>
+<line x1="1064" y1="390" x2="1064" y2="524" stroke="#b68a2e" stroke-width="1.5"/>
+<circle cx="1064" cy="390" r="5" fill="#b68a2e"/>
+<rect x="984" y="524" width="150" height="50" rx="4" fill="#ffffff" stroke="#b68a2e"/>
+<text x="992" y="541" font-size="10" fill="#222222">2022KentState/</text>
+<text x="992" y="554" font-size="10" fill="#222222">RealityLabsatMeta/</text>
+<text x="992" y="567" font-size="10" fill="#222222">SID-stylepaper</text>
+<text x="992" y="580" font-size="10" fill="#222222">reports5cmaperture</text>
+<text x="992" y="593" font-size="10" fill="#222222">continuous-focusLC</text>
+<text x="992" y="606" font-size="10" fill="#222222">lensforAR/VR/3D</text>
+<text x="992" y="619" font-size="10" fill="#222222">HMDswith0-1.6D</text>
+<text x="992" y="632" font-size="10" fill="#222222">tuningand</text>
+<text x="992" y="645" font-size="10" fill="#222222">phase-reset</text>
+<text x="992" y="658" font-size="10" fill="#222222">tradeoffs.</text>
+<line x1="1087" y1="390" x2="1087" y2="202" stroke="#2f6f9f" stroke-width="1.5"/>
+<circle cx="1087" cy="390" r="5" fill="#2f6f9f"/>
+<rect x="1007" y="174" width="150" height="50" rx="4" fill="#ffffff" stroke="#2f6f9f"/>
+<text x="1015" y="191" font-size="10" fill="#222222">2023Achromatic</text>
+<text x="1015" y="204" font-size="10" fill="#222222">diffractiveLC</text>
+<text x="1015" y="217" font-size="10" fill="#222222">opticsforVR</text>
+<text x="1015" y="230" font-size="10" fill="#222222">displays</text>
+<line x1="1087" y1="390" x2="1087" y2="470" stroke="#b68a2e" stroke-width="1.5"/>
+<circle cx="1087" cy="390" r="5" fill="#b68a2e"/>
+<rect x="1007" y="470" width="150" height="50" rx="4" fill="#ffffff" stroke="#b68a2e"/>
+<text x="1015" y="487" font-size="10" fill="#222222">2023FlexEnable/</text>
+<text x="1015" y="500" font-size="10" fill="#222222">KGOnTechobserves</text>
+<text x="1015" y="513" font-size="10" fill="#222222">FlexEnabledemosand</text>
+<text x="1015" y="526" font-size="10" fill="#222222">raisesAR/VR</text>
+<text x="1015" y="539" font-size="10" fill="#222222">feasibility</text>
+<text x="1015" y="552" font-size="10" fill="#222222">questionsaround</text>
+<text x="1015" y="565" font-size="10" fill="#222222">electronic</text>
+<text x="1015" y="578" font-size="10" fill="#222222">lenses/dimming/curved</text>
+<text x="1015" y="591" font-size="10" fill="#222222">LCDs.</text>
+<line x1="1110" y1="390" x2="1110" y2="256" stroke="#2f6f9f" stroke-width="1.5"/>
+<circle cx="1110" cy="390" r="5" fill="#2f6f9f"/>
+<rect x="1030" y="228" width="150" height="50" rx="4" fill="#ffffff" stroke="#2f6f9f"/>
+<text x="1038" y="245" font-size="10" fill="#222222">2024Cambridge/NCTU</text>
+<text x="1038" y="258" font-size="10" fill="#222222">holographic</text>
+<text x="1038" y="271" font-size="10" fill="#222222">projectionLClens</text>
+<text x="1038" y="284" font-size="10" fill="#222222">PDF</text>
+<line x1="1110" y1="390" x2="1110" y2="202" stroke="#2f6f9f" stroke-width="1.5"/>
+<circle cx="1110" cy="390" r="5" fill="#2f6f9f"/>
+<rect x="1030" y="174" width="150" height="50" rx="4" fill="#ffffff" stroke="#2f6f9f"/>
+<text x="1038" y="191" font-size="10" fill="#222222">2024Chineseinvited</text>
+<text x="1038" y="204" font-size="10" fill="#222222">reviewonXRnear-eye</text>
+<text x="1038" y="217" font-size="10" fill="#222222">LCzoomlenses</text>
+</svg>

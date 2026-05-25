@@ -1,0 +1,137 @@
+[
+  {
+    "title": "Fast-Response Liquid Crystal Microlens",
+    "contents": "Review-style paper focused on LC microlens response-time barriers and fast-response approaches.",
+    "url": "https://www.mdpi.com/2072-666X/5/2/300",
+    "access_date": "2026-05-23",
+    "source_type": "paper",
+    "language": "en",
+    "candidate_reason": "Useful for technology options, response-time bottlenecks, and route comparison."
+  },
+  {
+    "title": "Liquid crystal lens with concentric electrodes and inter-electrode resistors",
+    "contents": "Review of high-quality tunable LC lenses using concentric electrodes, including fabrication, evaluation, and limiting factors.",
+    "url": "https://doi.org/10.1080/21680396.2014.974697",
+    "access_date": "2026-05-23",
+    "source_type": "paper",
+    "language": "en",
+    "candidate_reason": "Good candidate for route taxonomy and performance-limitation analysis."
+  },
+  {
+    "title": "Recent Advances in Adaptive Liquid Crystal Lenses",
+    "contents": "Review of adaptive-focus LC lenses, reported technologies, advantages, disadvantages, challenges, and prospects.",
+    "url": "https://www.mdpi.com/2073-4352/9/5/272",
+    "access_date": "2026-05-23",
+    "source_type": "paper",
+    "language": "en",
+    "candidate_reason": "Broad review for technology options and unresolved bottlenecks."
+  },
+  {
+    "title": "液晶变焦透镜在XR近眼显示系统中的应用（特邀）",
+    "contents": "Chinese invited review on varifocal LC lenses in XR near-eye displays, including production challenges and comparison of voltage-controlled and PB LC lenses.",
+    "url": "https://www.researching.cn/ArticlePdf/m00002/2024/61/2/0211014.pdf",
+    "access_date": "2026-05-23",
+    "source_type": "paper",
+    "language": "zh-CN",
+    "candidate_reason": "Directly relevant to productization, XR applications, and China-facing report language."
+  },
+  {
+    "title": "Adaptive liquid crystal lenses",
+    "contents": "UCF Research Foundation patent for adaptive liquid crystal lenses by Hongwen Ren, Yun-Hsing Fan, and Shin-Tson Wu.",
+    "url": "https://patents.google.com/patent/US6859333B1/en",
+    "access_date": "2026-05-23",
+    "source_type": "patent",
+    "language": "en",
+    "candidate_reason": "Useful for institute-to-IP history and early LC lens patent control."
+  },
+  {
+    "title": "Shin-Tson Wu - Florida ExpertNet",
+    "contents": "Research profile showing projects including Active Liquid Crystal Lens with China Star Optoelectronics Technology.",
+    "url": "https://expertnet.org/index.cfm?fuseaction=experts.details&id=119466",
+    "access_date": "2026-05-23",
+    "source_type": "institute_profile",
+    "language": "en",
+    "candidate_reason": "Useful for institute/company R&D organization and sponsored-project tracing."
+  },
+  {
+    "title": "Projects - 显示与成像研究室",
+    "contents": "BUAA display and imaging lab project list including NSFC project '大口径高光焦度液晶透镜' and other 3D/display grants.",
+    "url": "https://idlab.buaa.edu.cn/en/Research_Areas/Projects.htm",
+    "access_date": "2026-05-23",
+    "source_type": "grant_project_page",
+    "language": "zh-CN/en",
+    "candidate_reason": "Key candidate for China institutes/grants section."
+  },
+  {
+    "title": "LensVector Company 2020",
+    "contents": "Company page describing LensVector's Université Laval origin, exclusive licensing, Quebec R&D group, products, markets, and patent count.",
+    "url": "https://lensvector.com/company/",
+    "access_date": "2026-05-23",
+    "source_type": "company",
+    "language": "en",
+    "candidate_reason": "Strong candidate for company survey and company-institute R&D organization history."
+  },
+  {
+    "title": "LensVector About",
+    "contents": "Company page describing liquid-crystal-cell-based solid-state optics and manufacturing on existing LCD production lines.",
+    "url": "https://lensvector.com/about/",
+    "access_date": "2026-05-23",
+    "source_type": "company",
+    "language": "en",
+    "candidate_reason": "Useful for company claims, manufacturability claims, and productization hypotheses."
+  },
+  {
+    "title": "Liqxtal Technology Inc.",
+    "contents": "Himax page for Taiwan-based Liqxtal, describing liquid crystal optical components, adaptive optics design, precision manufacturing, and LC lens products.",
+    "url": "https://www.himax.com.tw/products/liqxtal-technology/",
+    "access_date": "2026-05-23",
+    "source_type": "company",
+    "language": "en",
+    "candidate_reason": "Candidate for company survey and Greater China supply-chain/productization analysis."
+  },
+  {
+    "title": "Himax and Liqxtal Technology to Showcase Liquid Crystal Innovations at CES 2025",
+    "contents": "Company press release/PDF about liquid crystal optical products including LC lens and LC driver mentions.",
+    "url": "https://www.himax.com.tw/wp-content/uploads/2024/12/PR-Himax-and-Liqxtal-Technology-to-Showcase-Breakthrough-Liquid-Crystal-Innovations-at-CES-2025-Final.pdf",
+    "access_date": "2026-05-23",
+    "source_type": "vendor_press_release",
+    "language": "en",
+    "candidate_reason": "Useful but needs independent verification because it is a company source."
+  },
+  {
+    "title": "Meta acquires VR and AR optics technology company ImagineOptix",
+    "contents": "News report that Meta acquired ImagineOptix, with details on AR/VR optics applications and roll-to-roll LCP optics capability.",
+    "url": "https://siliconangle.com/2021/12/21/meta-acquired-vr-ar-optics-technology-company-imagineoptix/",
+    "access_date": "2026-05-23",
+    "source_type": "news",
+    "language": "en",
+    "candidate_reason": "Candidate for company consolidation and R&D organization history; needs stronger primary confirmation."
+  },
+  {
+    "title": "US6859333B1 Adaptive liquid crystal lenses",
+    "contents": "Google Patents record for UCF adaptive LC lens patent, with priority/assignment timeline.",
+    "url": "https://patents.google.com/patent/US6859333B1/en",
+    "access_date": "2026-05-23",
+    "source_type": "patent",
+    "language": "en",
+    "candidate_reason": "Patent timeline for institution-origin technology."
+  },
+  {
+    "title": "WO2010006420A1 Liquid crystal lens using surface programming",
+    "contents": "Google Patents record for LensVector/Tigran Galstian LC lens using surface programming.",
+    "url": "https://patents.google.com/patent/WO2010006420A1/en",
+    "access_date": "2026-05-23",
+    "source_type": "patent",
+    "language": "en",
+    "candidate_reason": "Patent candidate for LensVector control position and Laval-origin R&D path."
+  },
+  {
+    "title": "Focus tunable lenses - Optotune",
+    "contents": "Vendor product page for non-LC liquid focus tunable lenses; useful comparator for market/productization benchmarks.",
+    "url": "https://www.optotune.com/products/focus-tunable-lenses/",
+    "access_date": "2026-05-23",
+    "source_type": "vendor",
+    "language": "en",
+    "candidate_reason": "Comparator source for substitute technologies and market-entry thresholds."
+  }
+]

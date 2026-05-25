@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="760" viewBox="0 0 1050 760" role="img" aria-labelledby="title desc">
+<title id="title">图9-7 理想公司的工程闭环</title>
+<desc id="desc">成功公司不是单点材料公司，而是把器件、驱动、封装、测试、FTO、标准和客户验证闭合。</desc>
+<rect width="1050" height="760" fill="#ffffff"/>
+<text x="40" y="48" font-size="28" font-weight="700" fill="#222222">图9-7 理想公司的工程闭环</text>
+<text x="40" y="78" font-size="15" fill="#6f6f6f">成功公司不是单点材料公司，而是把器件、驱动、封装、测试、FTO、标准和客户验证闭合。</text>
+<line x1="525.0" y1="150.0" x2="682.4829643732021" y2="207.31911143585037" stroke="#d9d9d9" stroke-width="2"/>
+<line x1="682.4829643732021" y1="207.31911143585037" x2="766.2778994879909" y2="352.4561964716021" stroke="#d9d9d9" stroke-width="2"/>
+<line x1="766.2778994879909" y1="352.4561964716021" x2="737.1762239271875" y2="517.5" stroke="#d9d9d9" stroke-width="2"/>
+<line x1="737.1762239271875" y1="517.5" x2="608.7949351147888" y2="625.2246920925476" stroke="#d9d9d9" stroke-width="2"/>
+<line x1="608.7949351147888" y1="625.2246920925476" x2="441.2050648852112" y2="625.2246920925476" stroke="#d9d9d9" stroke-width="2"/>
+<line x1="441.2050648852112" y1="625.2246920925476" x2="312.82377607281256" y2="517.5000000000001" stroke="#d9d9d9" stroke-width="2"/>
+<line x1="312.82377607281256" y1="517.5000000000001" x2="283.722100512009" y2="352.45619647160214" stroke="#d9d9d9" stroke-width="2"/>
+<line x1="283.722100512009" y1="352.45619647160214" x2="367.5170356267978" y2="207.3191114358504" stroke="#d9d9d9" stroke-width="2"/>
+<line x1="367.5170356267978" y1="207.3191114358504" x2="525.0" y2="150.0" stroke="#d9d9d9" stroke-width="2"/>
+<circle cx="525" cy="395" r="120" fill="#f7f7f7" stroke="#222222" stroke-width="1.5"/>
+<text x="455" y="375" font-size="18" fill="#222222">客户规格 + 可复现数据</text>
+<text x="463" y="419" font-size="15" fill="#6f6f6f">决定是否继续</text>
+<circle cx="525.0" cy="150.0" r="48" fill="#2f6f9f" opacity="0.95"/>
+<text x="489.0" y="140.0" font-size="11" fill="#ffffff">Optical</text>
+<text x="489.0" y="154.0" font-size="11" fill="#ffffff">architecture</text>
+<text x="489.0" y="168.0" font-size="11" fill="#ffffff">androute</text>
+<circle cx="682.4829643732021" cy="207.31911143585037" r="48" fill="#4d8f67" opacity="0.95"/>
+<text x="646.4829643732021" y="197.31911143585037" font-size="11" fill="#ffffff">LCcell</text>
+<text x="646.4829643732021" y="211.31911143585037" font-size="11" fill="#ffffff">and</text>
+<text x="646.4829643732021" y="225.31911143585037" font-size="11" fill="#ffffff">process</text>
+<circle cx="766.2778994879909" cy="352.4561964716021" r="48" fill="#b68a2e" opacity="0.95"/>
+<text x="730.2778994879909" y="342.4561964716021" font-size="11" fill="#ffffff">Metrology</text>
+<text x="730.2778994879909" y="356.4561964716021" font-size="11" fill="#ffffff">anddata</text>
+<text x="730.2778994879909" y="370.4561964716021" font-size="11" fill="#ffffff">system</text>
+<circle cx="737.1762239271875" cy="517.5" r="48" fill="#b9524a" opacity="0.95"/>
+<text x="701.1762239271875" y="507.5" font-size="11" fill="#ffffff">Driver</text>
+<text x="701.1762239271875" y="521.5" font-size="11" fill="#ffffff">and</text>
+<text x="701.1762239271875" y="535.5" font-size="11" fill="#ffffff">firmware</text>
+<circle cx="608.7949351147888" cy="625.2246920925476" r="48" fill="#6f5b9a" opacity="0.95"/>
+<text x="572.7949351147888" y="615.2246920925476" font-size="11" fill="#ffffff">Mechanical</text>
+<text x="572.7949351147888" y="629.2246920925476" font-size="11" fill="#ffffff">package</text>
+<text x="572.7949351147888" y="643.2246920925476" font-size="11" fill="#ffffff">and</text>
+<circle cx="441.2050648852112" cy="625.2246920925476" r="48" fill="#5c8f91" opacity="0.95"/>
+<text x="405.2050648852112" y="615.2246920925476" font-size="11" fill="#ffffff">IPandFTO</text>
+<circle cx="312.82377607281256" cy="517.5000000000001" r="48" fill="#7a7a7a" opacity="0.95"/>
+<text x="276.82377607281256" y="507.5000000000001" font-size="11" fill="#ffffff">Standards</text>
+<text x="276.82377607281256" y="521.5000000000001" font-size="11" fill="#ffffff">and</text>
+<text x="276.82377607281256" y="535.5000000000001" font-size="11" fill="#ffffff">regulatory</text>
+<circle cx="283.722100512009" cy="352.45619647160214" r="48" fill="#9a5a3c" opacity="0.95"/>
+<text x="247.72210051200898" y="342.45619647160214" font-size="11" fill="#ffffff">Customer</text>
+<text x="247.72210051200898" y="356.45619647160214" font-size="11" fill="#ffffff">discovery</text>
+<text x="247.72210051200898" y="370.45619647160214" font-size="11" fill="#ffffff">and</text>
+<circle cx="367.5170356267978" cy="207.3191114358504" r="48" fill="#4a7c59" opacity="0.95"/>
+<text x="331.5170356267978" y="197.3191114358504" font-size="11" fill="#ffffff">Finance</text>
+<text x="331.5170356267978" y="211.3191114358504" font-size="11" fill="#ffffff">and</text>
+<text x="331.5170356267978" y="225.3191114358504" font-size="11" fill="#ffffff">operating</text>
+<text x="40" y="700" font-size="13" fill="#6f6f6f">图中每个节点都对应phase7_resource_plan.tsv的一个工作流；任何一个节点长期缺失，报告结论都必须降级。</text>
+</svg>

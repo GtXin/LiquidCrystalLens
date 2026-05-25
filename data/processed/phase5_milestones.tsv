@@ -1,0 +1,12 @@
+year	milestone	route_or_topic	evidence_strength	source_ids	note
+1979	早期液晶透镜发明线索	LC lens origin	secondary_reference	S164	2024 AR/VR LC optics 文章页面称 LC lenses 自 1979 年发明以来发展；需补 Sato 原文。
+2014	Fast-response LC microlens review 总结响应慢和偏振依赖	材料/快响应	B+	S002	用于说明商业化障碍并非近期才出现。
+2014	Kent State concentric electrode/inter-electrode resistor review	同心环电极/高质量连续透镜	B+	S003	目前只读到官方摘要，需全文。
+2018	双层电极驱动 LC lens 展示焦距和焦平面可控	电极设计	B+	S019	官方摘要给出 15-40 V 和 1.41-0.29 cm 焦距范围。
+2021	LC-embedded dielectric metasurface 展示低电压 bifocal switching	超表面	B+	S028	低电压和超薄方向有吸引力，但规模化和口径未证明。
+2022	5 cm aperture continuous focus LC lens for AR/VR/3D HMDs	大孔径/Fresnel 相位重置	A-	S161	0 D 到 1.6 D，28 phase resets，明确暴露 diffraction/haze 问题。
+2023	Achromatic diffractive LC optics for VR displays	衍射/PB 消色差	A	S163	证明薄型衍射 LC 系统可抑制色差，但仍有 ghost image 和效率问题。
+2024	Chinese invited review on XR near-eye LC zoom lenses	XR 产品化/中国语境	B+	S005	适合中国报告语境，但产业成熟度判断需独立核验。
+2024	Optics of AR/VR using liquid crystals reviews HMD needs and LC routes	AR/VR LC optics	B+	S164	当前只预览页面/摘要，需全文提取。
+2024	FlexEnable-affiliated bioplastic tunable LC lens article page	柔性/轻薄 LC Fresnel	B	S030	能支持公司技术路线线索，不能支持客户/量产结论。
+2024	Cambridge/NCTU holographic projection LC lens PDF	应用系统	S038	说明 LC lens 在 XR 以外也有系统用途，但不代表通用市场成熟。
